@@ -28,7 +28,9 @@ await pg.waitForFunction(() => window.saleTuttePronte, null, { timeout: 300000 }
 const foto = async n => { await pg.evaluate(() => window.museo.passo(1)); await pg.waitForTimeout(700); await pg.evaluate(() => window.museo.passo(1)); await pg.screenshot({ path: path.join(usc, n + '.png') }); };
 for (const k of sale) {
   const r = risultati[k] = {};
-  await pg.evaluate(k => window.museo.chiediLivello(k), k);
+  // si entra nella sala come un visitatore: la memoria tiene solo questa sala e le vicine
+  await pg.evaluate(async k => { const M = window.museo, D = M.DATI; const x = D.sale ? D.sale[k][0] + 10 : 12; M.metti(x, D.sale ? 17 : 12, 0, 0, D.livelli[k]);
+    for (let i = 0; i < 6; i++) { M.passo(1); await new Promise(r => setTimeout(r, 550)); } await M.alza(k); M.chiediLivello(k); }, k);
   await pg.waitForFunction(k => window['vettureCaricateL' + k], k, { timeout: 300000 }).catch(() => err.push('vetture L' + k + ' non arrivate'));
   // ---- joystick contro ogni ostacolo dell'arredo: si parte a 2 m e si spinge contro; alla fine si deve restare fuori
   r.joystick = await pg.evaluate(k => {
@@ -53,17 +55,19 @@ for (const k of sale) {
     const M = window.museo, D = M.DATI, ost = (D.ostacoli || {})[k] || [];
     const tappe = M.schede ? M.schede.map((s, i) => [s, i]).filter(([s]) => s.livello === k) : [];
     let colpi = 0, voli = 0, finite = 0;
+    { const x = D.sale ? D.sale[k][0] + 23 : 15; M.metti(x, D.sale ? 17 : 12, 0, 0, D.livelli[k]); const s = M.sistema(x, D.sale ? 17 : 12, D.livelli[k]); M.metti(s[0], s[1], 0, 0, D.livelli[k]); }
     for (const [, i] of tappe) {
       M.vaiGuida(i); voli++;
       for (let t = 0; t < 160 && M.stato === 'volo'; t++) {
         M.passo(1, 1 / 30); const p = M.camera;
-        if (p[1] - D.livelli[k] < 2.2) for (const [ox, oz, orr] of ost) if (orr > 0.3 && Math.hypot(p[0] - ox, p[2] - oz) < orr - 0.05) { colpi++; break; }
+        if (p[1] - D.livelli[k] < 2.2) for (const [ox, oz, orr] of ost) if (orr > 0.3 && Math.hypot(p[0] - ox, p[2] - oz) < orr - 0.05) { colpi++; (window.__colpi = window.__colpi || []).push([i, M.schede[i].ped || M.schede[i].id, p.map(v => +v.toFixed(2)), [ox, oz, orr]]); break; }
       }
       if (M.stato === 'osserva' || M.stato === 'giro') finite++;
     }
     M.tornaAlMuseo(); M.salta(6);
-    return { voli, finite, colpi };
+    return { voli, finite, colpi, dove: (window.__colpi || []).slice(0, 12) };
   }, k);
+  if (process.env.SOLO_GUIDA) continue;
   // ---- vista HD: vicino a ogni panorama della sala compare il tasto; aperto, niente etichette
   r.vista = await pg.evaluate(async k => {
     const M = window.museo, D = M.DATI, out = [];
@@ -83,6 +87,7 @@ for (const k of sale) {
   // ---- foto di controllo della sala
   for (const [n, v] of Object.entries(await pg.evaluate(k => (window.FOTO_PROVA || {})[k] || {}, k))) { await pg.evaluate(v); await foto(`L${k}_${n}`); }
 }
+risultati.memoria = await pg.evaluate(() => ({ hd: Object.entries(window.museo.LUCE_LIV).filter(([k, r]) => r.stato === 'hd').map(([k]) => +k), arredo: Object.entries(window.museo.ARR).filter(([k, a]) => a.stato === 'si').map(([k]) => +k), mem: performance.memory ? Math.round(performance.memory.usedJSHeapSize / 1048576) : null }));
 console.log(JSON.stringify(risultati, null, 1));
 console.log('ERRORI:', err.length ? err.join('\n') : 'nessuno');
 console.log(log.filter(l => /error|warn/i.test(l) && !l.includes('GPU stall')).slice(0, 30).join('\n'));

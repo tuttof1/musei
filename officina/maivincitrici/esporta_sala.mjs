@@ -14,12 +14,24 @@ await rotta('three@0.170.0', 'three'); await rotta('postprocessing@6.39.6', 'pos
 const pezzi = [];
 await pg.exposeFunction('pezzo', s => { pezzi.push(Buffer.from(s, 'base64')); });
 await pg.goto(`http://localhost:${port}/index.html?prova&pr=1&q=alta`);
+console.log('carico');
 await pg.waitForFunction(() => window.museoPronto, null, { timeout: 240000 });
 await pg.evaluate(k => window.museo.apriSubito(0), K);
 await pg.waitForFunction(() => window.saleTuttePronte || window.museo.DATI.livelli.length === 1, null, { timeout: 300000 });
-await pg.evaluate(k => window.museo.chiediLivello(k), K);
+console.log('sale pronte');
+await pg.evaluate(async k => { const M = window.museo, D = M.DATI; const x = D.sale ? D.sale[k][0] + 10 : 12; M.metti(x, D.sale ? 17 : 12, 0, 0, D.livelli[k]);
+  for (let i = 0; i < 6; i++) { M.passo(1); await new Promise(r => setTimeout(r, 550)); } await M.alza(k); M.chiediLivello(k); }, K);
 await pg.waitForFunction(k => window['vettureCaricateL' + k], K, { timeout: 300000 });
+console.log('vetture ok');
+await pg.evaluate(k => { const M = window.museo; for (let j = 0; j < M.DATI.livelli.length; j++) if (j !== k) { M.scarica(j); M.abbassa(j); } }, K);
 await pg.waitForTimeout(3000);
+await pg.evaluate(([p, sa, mt]) => { window.__parte = p; window.__salta = sa; window.__maxtex = +mt; }, [process.env.PARTE || '', process.env.SALTA || '', process.env.MAXTEX || '2048']);
+if (process.env.DIAG2) { pg.on('console', m => { if (/^(esporto|ok)/.test(m.text())) console.log('C', m.text()); }); await pg.evaluate(async (K) => { const THREE = await import('three'); const { GLTFExporter } = await import('three/addons/exporters/GLTFExporter.js');
+  const D = window.museo.DATI, [xa, xb] = D.sale[K], box = new THREE.Box3(); const lista = [];
+  window.museo.scene.traverse(o => { if (!o.isMesh) return; box.setFromObject(o); if (box.max.x < xa - 1.5 || box.min.x > xb + 1.5) return; lista.push(o); });
+  for (const o of lista) { console.log('esporto ' + o.name + ' ' + (o.material && o.material.name)); await new Promise(r => setTimeout(r, 30)); const b = await new GLTFExporter().parseAsync(o, { binary: true, maxTextureSize: 1024 }); } console.log('ok tutti ' + lista.length); }, K); process.exit(0); }
+if (process.env.DIAG) { pg.on('console', m => console.log('C', m.text())); await pg.evaluate(async () => { const THREE = await import('three'); const { GLTFExporter } = await import('three/addons/exporters/GLTFExporter.js');
+  for (const [n, a] of Object.entries(window.museo.AUTO)) { if ((window.__salta || '').includes(n)) continue; console.log('esporto ' + n); await new Promise(r => setTimeout(r, 200)); const b = await new GLTFExporter().parseAsync(a, { binary: true, maxTextureSize: 1024 }); console.log('ok ' + n + ' ' + b.byteLength); } }); process.exit(0); }
 const info = await pg.evaluate(async (K) => {
   const THREE = await import('three');
   const { GLTFExporter } = await import('three/addons/exporters/GLTFExporter.js');
@@ -27,9 +39,16 @@ const info = await pg.evaluate(async (K) => {
   const [xa, xb] = D.sale ? D.sale[K] : [-50, 50];
   const box = new THREE.Box3(), c = new THREE.Vector3();
   sc.updateMatrixWorld(true);
+  const auto = new Set(); for (const a of Object.values(window.museo.AUTO || {})) a.traverse(o => auto.add(o));
+  const PARTE = window.__parte || '';
+  const SALTA = (window.__salta || '').split(',').filter(Boolean), fuoriAuto = [];
+  for (const ped of SALTA) { const a = window.museo.AUTO[ped]; if (!a) continue; const root = a.children[0]; root.updateMatrixWorld(true);
+    fuoriAuto.push({ ped, file: (window.museo.schede.find(s => s.ped === ped) || {}).file, m: root.matrixWorld.elements.slice() }); a.traverse(o => { o.userData.salta = true; }); }
   sc.traverse(o => { if (!o.isMesh) return; const m = Array.isArray(o.material) ? o.material[0] : o.material;
     box.setFromObject(o); box.getCenter(c);
     const fuori = D.sale && (box.max.x < xa - 1.5 || box.min.x > xb + 1.5);
+    if (o.userData.salta) { o.visible = false; return; }
+    if ((PARTE === 'senza_auto' && auto.has(o)) || (PARTE === 'auto' && !auto.has(o))) { o.visible = false; return; }
     if (fuori || o.userData.ombra || (m && (m.visible === false || (m.transparent && m.opacity < 0.02)))) o.visible = false; });
   let i = 0; const visti = new Map();
   sc.traverse(o => {
@@ -49,15 +68,16 @@ const info = await pg.evaluate(async (K) => {
     }
   });
   const ex = new GLTFExporter();
-  const buf = await ex.parseAsync(sc, { binary: true, onlyVisible: true, maxTextureSize: 2048 });
+  const buf = await ex.parseAsync(sc, { binary: true, onlyVisible: true, maxTextureSize: window.__maxtex || 2048 });
   const u8 = new Uint8Array(buf), N = 4 << 20;
   for (let k = 0; k < u8.length; k += N) {
     let s = ''; const p = u8.subarray(k, k + N);
     for (let j = 0; j < p.length; j += 32768) s += String.fromCharCode.apply(null, p.subarray(j, j + 32768));
     await window.pezzo(btoa(s));
   }
-  return { byte: u8.length, materiali: i };
+  return { byte: u8.length, materiali: i, fuoriAuto };
 }, K);
 fs.writeFileSync(uscita, Buffer.concat(pezzi));
-console.log('esportato', uscita, info);
+if (info.fuoriAuto.length) fs.writeFileSync(uscita + '.auto.json', JSON.stringify(info.fuoriAuto));
+console.log('esportato', uscita, { byte: info.byte, materiali: info.materiali, fuori: info.fuoriAuto.map(a => a.ped) });
 await b.close(); srv.close();

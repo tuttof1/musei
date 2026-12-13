@@ -14,17 +14,28 @@ livelli = sorted(int(os.path.basename(f)[1:].split('_')[0]) for f in glob.glob(f
 for k in livelli:
     gt('meshopt', f'{COTT}/L{k}_sala_grezza.glb', f'{V2}/sala_L{k}.glb')
     t = f'/tmp/arr_{MUSEO}_{k}'
-    gt('resize', f'{COTT}/L{k}_arredo_grezzo.glb', t + 'a.glb', '--width', '1024', '--height', '1024')
+    gt('resize', f'{COTT}/L{k}_arredo_grezzo.glb', t + 'a.glb', '--width', str(imp.get('tex_arredo', 1024)), '--height', str(imp.get('tex_arredo', 1024)))
     gt('webp', t + 'a.glb', t + 'b.glb', '--quality', '85')
     gt('meshopt', t + 'b.glb', f'{V2}/L{k}_arredo.glb')
 # ---- mappe di luce: stessa scala per tutte le sale del museo (così la luce è uguale passando da una sala all'altra)
 env = dict(os.environ)
-if imp.get('scala'): env['SCALA'] = str(imp['scala'])
-if OIDN: env['OIDN'] = ','.join(f'L{k}' for k in livelli)
-sale = ','.join(f'L{k}' for k in livelli)
-subprocess.run(['python3', os.path.join(OFF, 'script', 'luce_in_webp.py'), COTT, f'{COTT}/webp', sale], check=True, env=env)
-info = json.load(open(f'{COTT}/webp/luce_info.json'))
-for f in glob.glob(f'{COTT}/webp/L*_lm_*.webp'): shutil.copy(f, V2)
+import numpy as np
+if imp.get('scala'): scala = float(imp['scala'])
+else:   # una scala sola per tutte le sale (così la luce è uguale passando da una sala all'altra)
+    v = np.concatenate([p[p.sum(2) > 1e-6].ravel() for p in (np.load(f'{COTT}/L{k}_lm_pavimento.npy') for k in livelli)])
+    scala = 0.92 / float(np.percentile(v, 99.6)); del v
+env['SCALA'] = str(scala)
+for k in livelli:   # una sala per processo: OpenImageDenoise libera la memoria a ogni sala
+    if OIDN: env['OIDN'] = f'L{k}'
+    subprocess.run(['python3', os.path.join(OFF, 'script', 'luce_in_webp.py'), COTT, f'{COTT}/webp', f'L{k}'], check=True, env=env)
+    os.replace(f'{COTT}/webp/luce_info.json', f'{COTT}/webp/luce_info_L{k}.json')
+info = {'scala': scala}
+
+import cv2
+for f in glob.glob(f'{COTT}/webp/L*_lm_*.webp'):
+    shutil.copy(f, V2)
+    if len(livelli) > 1 and '_arredo' not in f:   # luce leggera (512) per le sale lontane
+        a = cv2.imread(f); cv2.imwrite(os.path.join(V2, os.path.basename(f)[:-5] + '_p.webp'), cv2.resize(a, (512, 512), interpolation=cv2.INTER_AREA), [cv2.IMWRITE_WEBP_QUALITY, 85])
 # ---- materiali veri (Poly Haven, CC0) e vetture della v1
 for n, f in imp['pbr'].items(): shutil.copy(f, f'{V2}/{n}')
 for f in glob.glob(f'{V1}/auto_*.glb'): shutil.copy(f, V2)

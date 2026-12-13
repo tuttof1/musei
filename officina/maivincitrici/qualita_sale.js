@@ -72,7 +72,76 @@ async function arredoLivello(k) {
     cache[n] = m; o.material = m;
   }
   g.scene.traverse(o => { if (o.isMesh) { o.userData.arredo = true; o.userData.noRay = true; } });
+  g.scene.userData.lmArredo = lm;
   sala.add(g.scene);
+  return g.scene;
+}
+
+// ---------------------------------------------------------------- memoria (telefono): luce in alta definizione e arredo solo nella sala dove si è e nelle vicine;
+// le sale lontane restano con la luce leggera (512) e senza arredo. Con una sola sala si carica tutto subito.
+const LUCE_LIV = {}, ARR = {};
+const LMSUF = (QUALITA_ATTIVA && NL > 1) ? '_p' : '';
+function registraLuce(k, LM, mats) {
+  const r = LUCE_LIV[k] = { mats: [], piccole: LM, hd: null, stato: LMSUF ? 'piccola' : 'hd' };
+  for (const m of mats) for (const [c, t] of Object.entries(LM)) if (m.lightMap === t) { r.mats.push([m, c]); break; }
+}
+function liberaGruppo(gr, k) {
+  const via = new Set();
+  gr.traverse(o => {
+    if (o.geometry) o.geometry.dispose();
+    for (const m of (o.material ? (Array.isArray(o.material) ? o.material : [o.material]) : [])) {
+      via.add(m);
+      for (const v of Object.values(m)) if (v && v.isTexture && !Object.values(SCHERMI).some(S => S.t === v) && !(typeof SIM !== 'undefined' && SIM.includes(v))) v.dispose();
+      m.dispose();
+    }
+  });
+  const L = 'L' + k; if (matLiv[L]) matLiv[L] = matLiv[L].filter(m => !via.has(m));
+}
+async function alzaLivello(k, soloArredo) {
+  const r = LUCE_LIV[k], L = 'L' + k, compiti = [];
+  if (r && r.stato === 'piccola' && !soloArredo) compiti.push((async () => {
+    r.stato = 'arriva';
+    try {
+      const nomi = ['pavimento', 'pareti', 'pedane', 'soffitto'];
+      const tex = await Promise.all(nomi.map(n => caricaTex('./' + L + '_lm_' + n + '.webp')));
+      if (r.stato !== 'arriva') { tex.forEach(t => t.dispose()); return; }
+      const hd = {};
+      nomi.forEach((n, i) => { const t = tex[i]; t.channel = 1; t.flipY = false; t.colorSpace = THREE.SRGBColorSpace; t.generateMipmaps = true; t.minFilter = THREE.LinearMipmapLinearFilter; t.anisotropy = ANISO; hd[n] = t; });
+      hd.colonne = hd.pareti; r.hd = hd;
+      for (const [m, c] of r.mats) m.lightMap = hd[c];
+      r.stato = 'hd'; sporco = true;
+    } catch (e) { r.stato = 'piccola'; console.error('Luce HD non arrivata:', L, e); }
+  })());
+  const a = ARR[k] || (ARR[k] = { stato: 'no' });
+  if (a.stato === 'no' && DATI.arredo && DATI.arredo[k]) compiti.push((async () => {
+    a.stato = 'arriva';
+    try {
+      const gr = await arredoLivello(k);
+      if (a.stato !== 'arriva') { sala.remove(gr); liberaGruppo(gr, k); return; }
+      a.gruppo = gr; a.stato = 'si'; sporco = true;
+      for (const m of matLiv[L] || []) if (envLiv[k]) { m.envMap = envLiv[k]; m.needsUpdate = true; }
+    } catch (e) { a.stato = 'no'; console.error('Arredo non arrivato:', L, e); }
+  })());
+  await Promise.all(compiti);
+}
+function abbassaLivello(k, soloLuce) {
+  const r = LUCE_LIV[k];
+  if (r && LMSUF) {
+    if (r.stato === 'hd') { for (const [m, c] of r.mats) m.lightMap = r.piccole[c]; for (const [n, t] of Object.entries(r.hd)) if (n !== 'colonne') t.dispose(); r.hd = null; sporco = true; }
+    r.stato = 'piccola';
+  }
+  const a = ARR[k];
+  if (a && NL > 1 && !soloLuce) {
+    if (a.stato === 'si') { sala.remove(a.gruppo); liberaGruppo(a.gruppo, k); a.gruppo = null; sporco = true; console.log('Arredo della sala ' + (k + 1) + ' tolto dalla memoria'); }
+    a.stato = 'no';
+  }
+}
+function gestisciMemoria(k, tappa) {
+  for (let j = 0; j < NL; j++) {
+    const d = Math.abs(j - k), serve = tappa && tappa.livello === j;
+    // luce in alta definizione solo nella sala dove si è; arredo anche nelle vicine (si vede dai varchi)
+    if (d === 0 || serve) alzaLivello(j); else if (d === 1) { abbassaLivello(j, true); alzaLivello(j, true); } else abbassaLivello(j);
+  }
 }
 function senzaVuoti(o) { for (const k of Object.keys(o)) if (o[k] === undefined || o[k] === null) delete o[k]; return o; }
 function a_capo_c(g, t, x, y, maxW, lh) {

@@ -30,13 +30,19 @@ sost('</style>', '#btnHD b{font-family:"Barlow Condensed";font-weight:700;font-s
 m = re.search(r'\nconst DATI = (\{.*?\});\n', s)
 D = json.loads(m.group(1)); D.update(extra.get('DATI', {}))
 s = s[:m.start()] + '\nconst DATI = ' + json.dumps(D, ensure_ascii=False, separators=(',', ':')) + ';\n' + s[m.end():]
+# ---- le scritte disegnate su canvas restano in memoria normale (le canvas accelerate possono perdere il disegno quando la memoria scarseggia)
+sost("import * as THREE from 'three';\n", "import * as THREE from 'three';\n{ const g = HTMLCanvasElement.prototype.getContext; HTMLCanvasElement.prototype.getContext = function (t, o) { if (t === '2d') o = Object.assign({ willReadFrequently: true }, o || {}); return g.call(this, t, o); }; }\n")
 # ---- le parti nuove, prima della seconda parte del motore
 qual = open(os.path.join(QUI, 'qualita_sale.js'), encoding='utf8').read()
 cont = open(cont_f, encoding='utf8').read()
 sost('// =================================================================== MOTORE (parte 2)', qual + '\n' + cont + '\n// =================================================================== MOTORE (parte 2)')
 # ---- materiali veri prima del primo livello; arredo di ogni livello; effetti al caricamento
 sost("    const k0 = MUSEO.primoLivello || 0;\n", "    const k0 = MUSEO.primoLivello || 0;\n    await preparaPBR();\n")
-sost("  sala.add(g.scene);\n  for (const [nome, p] of Object.entries(DATI.posti)) {", "  sala.add(g.scene);\n  await arredoLivello(k);\n  for (const [nome, p] of Object.entries(DATI.posti)) {")
+sost("  sala.add(g.scene);\n  for (const [nome, p] of Object.entries(DATI.posti)) {", "  sala.add(g.scene);\n  registraLuce(k, LM, Object.values(cache));\n  if (NL === 1) await alzaLivello(k);\n  for (const [nome, p] of Object.entries(DATI.posti)) {")
+for n in ('pavimento', 'pareti', 'pedane', 'soffitto'): sost(f"caricaTex(f('lm_{n}.webp'))", f"caricaTex(f('lm_{n}' + LMSUF + '.webp'))")
+sost("    await costruisciLivello(k0, k => avanz(16 + k * 30));\n", "    await costruisciLivello(k0, k => avanz(16 + k * 30));\n    if (NL > 1) { avanz(40, 'Arredo e luce in alta definizione…'); await alzaLivello(k0); if (k0 + 1 < NL) alzaLivello(k0 + 1, true); }\n")
+sost("    if (d > MUSEO.vicini + 1 && coda['L' + j] && !serve) scaricaLivello(j);", "    if (d > MUSEO.vicini && coda['L' + j] && !serve) scaricaLivello(j);   // v2: in memoria solo le vetture della sala e delle vicine")
+sost("  if (k !== livAttuale && envLiv[k]) { livAttuale = k;", "  gestisciMemoria(k, tappa);\n  if (k !== livAttuale && envLiv[k]) { livAttuale = k;")
 sost("if (!PROVA) requestAnimationFrame(ciclo);\navvia();", "if (!PROVA) requestAnimationFrame(ciclo);\navvia().then(() => avviaQualita());")
 # ---- disegno con gli effetti e il riflesso; dimensioni; vernice lucida; metallo mai oltre 0,5
 sost("  piazzaEtichetta();\n  renderer.render(scene, camera);", "  piazzaEtichetta();\n  renderizza();")
@@ -55,8 +61,11 @@ if "      pts.push(b.clone());\n      return new THREE.CatmullRomCurve3(pts, fal
          "      pts.push(b.clone());\n      return new THREE.CatmullRomCurve3(aggira(pts, qa), false, 'centripetal');")
 sost("  return new THREE.CatmullRomCurve3([a.clone(), m, b.clone()], false, 'centripetal');\n}",
      "  return new THREE.CatmullRomCurve3(aggira([a.clone(), m, b.clone()], qa), false, 'centripetal');\n}")
+# ---- la telecamera di «osserva» si ferma prima dell'arredo (lavagne, schermi, vetrine...)
+sost("    for (const n of peds) if (n !== ped && bordoPedana(n, px, pz) < 0.25) return t - 0.15;\n  }\n  return 14;",
+     "    for (const n of peds) if (n !== ped && bordoPedana(n, px, pz) < 0.25) return t - 0.15;\n    for (const c of CERCHI) if (c[2] >= 0.35 && quota > c[3] - 0.4 && quota < c[4] + 0.4 && Math.hypot(px - c[0], pz - c[1]) < c[2] + 0.35) return t - 0.15;\n  }\n  return 14;")
 # ---- per le prove: le tappe della visita, la telecamera, gli ostacoli
-sost("  joy(x, y) { joy.x = x; joy.y = y; }\n};", "  joy(x, y) { joy.x = x; joy.y = y; },\n  schede: SCHEDE, CERCHI, get camera() { return [camera.position.x, camera.position.y, camera.position.z]; }\n};")
+sost("  joy(x, y) { joy.x = x; joy.y = y; }\n};", "  joy(x, y) { joy.x = x; joy.y = y; },\n  schede: SCHEDE, CERCHI, alza: alzaLivello, scarica: scaricaLivello, abbassa: abbassaLivello, LUCE_LIV, ARR, get camera() { return [camera.position.x, camera.position.y, camera.position.z]; }\n};")
 # ---- crediti e titolo
 for v, n in extra.get('sostituzioni', []): sost(v, n)
 s = s.replace('<title>', '<title>', 1)

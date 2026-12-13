@@ -133,5 +133,20 @@
    "La luce delle sale è calcolata in Blender (Cycles, 64 campioni).</p>",
    "La luce delle sale è calcolata in Blender (Cycles, 128 campioni, mappe 2048 pulite con OpenImageDenoise).</p><p><b>Arredo d\\'epoca, stendardi, lavagne, pannelli e schermi</b>: Tutto F1, con i dati veri delle squadre. <b>Parquet di rovere (Oak Wood Planks di Dimitrios Savva), intonaco, attrezzi, carrelli, divani, tavoli, portatili, televisori, sgabelli e piante</b>: Poly Haven (polyhaven.com), licenza CC0.</p>"
   ]
- ]
+ ],
+ "copia": [
+  "/home/claude/lavoro/cottura/mv/pano_s1a.webp",
+  "/home/claude/lavoro/cottura/mv/pano_s1b.webp",
+  "/home/claude/lavoro/cottura/mv/pano_s2a.webp",
+  "/home/claude/lavoro/cottura/mv/pano_s2b.webp",
+  "/home/claude/lavoro/cottura/mv/pano_s3a.webp",
+  "/home/claude/lavoro/cottura/mv/pano_s3b.webp",
+  "/home/claude/lavoro/cottura/mv/pano_s4a.webp",
+  "/home/claude/lavoro/cottura/mv/pano_s4b.webp",
+  "/home/claude/lavoro/cottura/mv/pano_s5a.webp",
+  "/home/claude/lavoro/cottura/mv/pano_s5b.webp",
+  "/home/claude/lavoro/cottura/mv/pano_s6a.webp",
+  "/home/claude/lavoro/cottura/mv/pano_s6b.webp"
+ ],
+ "tex_arredo": 512
 }

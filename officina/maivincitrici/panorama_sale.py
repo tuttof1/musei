@@ -13,10 +13,12 @@ sc = bpy.context.scene
 def B(x, y, z): return Vector((x, -z, y))
 
 # json del glb (per i colori dei materiali "diffusi", che nel sito erano MeshBasic)
-with open(GLB, 'rb') as f:
-    f.read(12); ln, _ = struct.unpack('<II', f.read(8)); J = json.loads(f.read(ln))
-MJ = {m.get('name', ''): m for m in J.get('materials', [])}
-bpy.ops.import_scene.gltf(filepath=GLB)
+MJ = {}
+for _g in GLB.split('+'):
+    with open(_g, 'rb') as f:
+        f.read(12); ln, _ = struct.unpack('<II', f.read(8)); J = json.loads(f.read(ln))
+    MJ.update({m.get('name', ''): m for m in J.get('materials', [])})
+for _g in GLB.split('+'): bpy.ops.import_scene.gltf(filepath=_g)
 
 def nodo_immagine(nt):
     for n in nt.nodes:
@@ -61,6 +63,20 @@ for m in list(bpy.data.materials):
         tr = nt.nodes.new('ShaderNodeBsdfTransparent'); mx = nt.nodes.new('ShaderNodeMixShader')
         nt.links.new(alpha, mx.inputs[0]); nt.links.new(tr.outputs[0], mx.inputs[1]); nt.links.new(sh.outputs[0], mx.inputs[2]); sh = mx
     nt.links.new(sh.outputs[0], out.inputs['Surface'])
+
+# vetture che il sito non riesce a esportare: si caricano da sole (glb decompresso) con la loro posizione nel sito (file <scena>.auto.json)
+from mathutils import Matrix
+for _g in GLB.split('+'):
+    if not os.path.exists(_g + '.auto.json'): continue
+    C = Matrix(((1, 0, 0, 0), (0, 0, -1, 0), (0, 1, 0, 0), (0, 0, 0, 1)))
+    for a in json.load(open(_g + '.auto.json')):
+        prima = set(bpy.data.objects)
+        bpy.ops.import_scene.gltf(filepath=os.path.join(os.environ['AUTO_DIR'], os.path.basename(a['file'])))
+        e = a['m']; M3 = Matrix([[e[0], e[4], e[8], e[12]], [e[1], e[5], e[9], e[13]], [e[2], e[6], e[10], e[14]], [0, 0, 0, 1]])
+        T = C @ M3 @ C.inverted()
+        for o in set(bpy.data.objects) - prima:
+            if o.parent is None: o.matrix_world = T @ o.matrix_world
+        print('VETTURA AGGIUNTA', a['ped'], flush=True)
 
 # ------------------------------------------------------------------ luci come nella cottura della sala (cuoci.py)
 MUSEO = os.environ.get('MUSEO', 'mv'); K = int(os.environ.get('SALA', '0'))
