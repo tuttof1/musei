@@ -1,0 +1,56 @@
+[
+ {
+  "id": "ingresso",
+  "sala": "s1",
+  "x": 0,
+  "z": 13.5,
+  "file": "pano_s1_ingresso.webp",
+  "giro": -1.5707963267948966,
+  "nome": "Sala 1 · ingresso"
+ },
+ {
+  "id": "sala1",
+  "sala": "s1",
+  "x": -4.6,
+  "z": -1.0,
+  "file": "pano_s1_centro.webp",
+  "giro": -1.5707963267948966,
+  "nome": "Sala 1 · centro"
+ },
+ {
+  "id": "podio",
+  "sala": "s2",
+  "x": 3.6,
+  "z": -28.2,
+  "file": "pano_s2_podio.webp",
+  "giro": -1.5707963267948966,
+  "nome": "Sala 2 · podio"
+ },
+ {
+  "id": "box2",
+  "sala": "s2",
+  "x": -2.5,
+  "z": -45.2,
+  "file": "pano_s2_fondo.webp",
+  "giro": -1.5707963267948966,
+  "nome": "Sala 2 · fondo"
+ },
+ {
+  "id": "oggi",
+  "sala": "s3",
+  "x": 0,
+  "z": -60.5,
+  "file": "pano_s3_ingresso.webp",
+  "giro": -1.5707963267948966,
+  "nome": "Sala 3 · ingresso"
+ },
+ {
+  "id": "onore",
+  "sala": "s3",
+  "x": 0,
+  "z": -92.0,
+  "file": "pano_s3_onore.webp",
+  "giro": -1.5707963267948966,
+  "nome": "Sala 3 · parete d'onore"
+ }
+]

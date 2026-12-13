@@ -1,0 +1,20 @@
+[
+ {
+  "id": "ingresso",
+  "sala": "sala",
+  "x": 0,
+  "z": 14.0,
+  "file": "pano_ingresso.webp",
+  "giro": -1.5707963267948966,
+  "nome": "Ingresso"
+ },
+ {
+  "id": "centro",
+  "sala": "sala",
+  "x": 0,
+  "z": 0.5,
+  "file": "pano_centro.webp",
+  "giro": -1.5707963267948966,
+  "nome": "Centro della sala"
+ }
+]
