@@ -78,6 +78,10 @@ for _g in GLB.split('+'):
             if o.parent is None: o.matrix_world = T @ o.matrix_world
         print('VETTURA AGGIUNTA', a['ped'], flush=True)
 
+# il «cielo» disegnato dal sito sopra i lucernari non serve: in Blender c'è il cielo vero
+for o in list(bpy.data.objects):
+    if o.type == 'MESH' and (o.matrix_world @ o.data.vertices[0].co).z > 15 and any(s.material and '|luce|' in s.material.name for s in o.material_slots): bpy.data.objects.remove(o)
+
 # ------------------------------------------------------------------ luci come nella cottura della sala (cuoci.py)
 MUSEO = os.environ.get('MUSEO', 'mv'); K = int(os.environ.get('SALA', '0'))
 def scatola_luce(nome, cx, cy, cz, w, h, d, forza):

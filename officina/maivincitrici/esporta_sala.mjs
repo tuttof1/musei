@@ -13,15 +13,15 @@ const rotta = (pk, dir) => pg.route(`https://cdn.jsdelivr.net/npm/${pk}/**`, r =
 await rotta('three@0.170.0', 'three'); await rotta('postprocessing@6.39.6', 'postprocessing'); await rotta('n8ao@2.1.1', 'n8ao');
 const pezzi = [];
 await pg.exposeFunction('pezzo', s => { pezzi.push(Buffer.from(s, 'base64')); });
-await pg.goto(`http://localhost:${port}/index.html?prova&pr=1&q=alta`);
+await pg.goto(`http://localhost:${port}/index.html?prova&pr=1&q=${process.env.QE || "alta"}`);
 console.log('carico');
 await pg.waitForFunction(() => window.museoPronto, null, { timeout: 240000 });
 await pg.evaluate(k => window.museo.apriSubito(0), K);
-await pg.waitForFunction(() => window.saleTuttePronte || window.museo.DATI.livelli.length === 1, null, { timeout: 300000 });
+if (!process.env.SUBITO) await pg.waitForFunction(() => window.saleTuttePronte || window.museo.DATI.livelli.length === 1, null, { timeout: 300000 }); else await pg.waitForFunction(k => window.museo.LIVELLO_PRONTO['L' + k], K, { timeout: 300000 });
 console.log('sale pronte');
 await pg.evaluate(async k => { const M = window.museo, D = M.DATI; const x = D.sale ? D.sale[k][0] + 10 : 12; M.metti(x, D.sale ? 17 : 12, 0, 0, D.livelli[k]);
   for (let i = 0; i < 6; i++) { M.passo(1); await new Promise(r => setTimeout(r, 550)); } await M.alza(k); M.chiediLivello(k); }, K);
-await pg.waitForFunction(k => window['vettureCaricateL' + k], K, { timeout: 300000 });
+if (!process.env.SUBITO) await pg.waitForFunction(k => window['vettureCaricateL' + k], K, { timeout: 300000 });
 console.log('vetture ok');
 await pg.evaluate(k => { const M = window.museo; for (let j = 0; j < M.DATI.livelli.length; j++) if (j !== k) { M.scarica(j); M.abbassa(j); } }, K);
 await pg.waitForTimeout(3000);
@@ -50,6 +50,12 @@ const info = await pg.evaluate(async (K) => {
     if (o.userData.salta) { o.visible = false; return; }
     if ((PARTE === 'senza_auto' && auto.has(o)) || (PARTE === 'auto' && !auto.has(o))) { o.visible = false; return; }
     if (fuori || o.userData.ombra || (m && (m.visible === false || (m.transparent && m.opacity < 0.02)))) o.visible = false; });
+  // le scritte disegnate su canvas diventano immagini vere (l'esportatore a volte le scriveva bianche)
+  const fatte = new Map(), attese = [];
+  sc.traverse(o => { if (!o.isMesh || !o.visible) return; for (const m of (Array.isArray(o.material) ? o.material : [o.material])) for (const k of ['map', 'emissiveMap']) {
+    const t = m && m[k]; if (!t || !t.image || !t.image.toDataURL || fatte.has(t)) continue; fatte.set(t, true);
+    attese.push(new Promise(ok => { const im = new Image(); im.onload = () => { t.image = im; t.needsUpdate = true; ok(); }; im.onerror = ok; im.src = t.image.toDataURL('image/png'); })); } });
+  await Promise.all(attese);
   let i = 0; const visti = new Map();
   sc.traverse(o => {
     if (!o.isMesh || !o.visible) return;

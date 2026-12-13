@@ -41,3 +41,21 @@ Con le mappe 2048 in tutte le 6 sale il telefono si sarebbe bloccato. Per questo
 
 ## Verifiche
 Vedi «Risultati delle verifiche» qui sotto (computer 1280×720 e telefono 390×844).
+
+## Risultati delle verifiche (13/12/2026 sera)
+- Joystick spinto contro l'arredo di ogni sala, da quattro lati: mai dentro, in nessuna delle 6 sale.
+- Visita guidata, tutte le tappe di ogni sala: nessun volo dentro l'arredo.
+  - All'inizio la telecamera di «osserva» finiva dentro la lavagna della sala 2 e vicino alla panca della sala 3. L'ho corretto: ora la telecamera si ferma prima dell'arredo.
+- Vista HD: in ogni sala compare il tasto vicino ai 2 punti, la vista si apre e le etichette delle vetture sono nascoste.
+- Computer 1280×720 e telefono 390×844 (sale 1 e 6): nessun errore della pagina.
+- Il computer di prova (grafica software, senza scheda video) a volte perde la grafica dopo aver caricato molte sale. Due materiali di vetture già presenti nella v1 (Force India VJM01, Sauber C29) danno un avviso sugli shader solo su questa grafica software.
+- Le scritte sulle canvas restano in memoria normale, così non spariscono quando la memoria scarseggia.
+- I panorami delle sale 2, 3 e 4 erano usciti con i pannelli bianchi (esportazione fatta con poca memoria): li ho rifatti esportando una sala alla volta.
+- Foto in officina/rapporti/maivincitrici_v2/.
+
+## Pesi
+96 MB in tutto (la v1 ne aveva 75; quasi tutto sono le 39 vetture della v1). Per ogni sala:
+- arredo 1,5-3 MB;
+- 5 mappe di luce HD e 4 leggere;
+- 2 panorami (circa 130 KB l'uno).
+- 13/12 sera: i 6 panorami delle sale 2, 3 e 4 sono stati rifatti con i pannelli e gli stendardi giusti. La sala 3 aveva le scritte bianche perché le canvas si svuotavano durante l'esportazione: ora viene esportata subito, prima delle vetture, che si esportano a parte.
