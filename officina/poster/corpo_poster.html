@@ -1,0 +1,631 @@
+/* ---------- negozio dei poster ---------- */
+:root{--verdeN:#1b3d2f;--crema:#f5e6c8;--ottone:#d4af37}
+#carica{background:#f5ecd9}#carica .bar i{background:var(--verdeN)}
+#btnLuce svg{width:21px;height:21px}
+#btnSfoglia{right:calc(14px + var(--sa-r));bottom:calc(34px + var(--sa-b))}
+#btnEntra{background:var(--verdeN);border-color:var(--verdeN)}
+/* poster aperto */
+#vp{position:fixed;inset:0;z-index:26;background:#15130f;display:flex;flex-direction:column;touch-action:none}
+#vpTesta{display:flex;align-items:center;gap:10px;padding:calc(10px + var(--sa-t)) 12px 8px 16px;color:#f5ecd9}
+#vpTit{flex:1;min-width:0;font-family:"Barlow Condensed";font-weight:700;font-size:22px;letter-spacing:.02em;line-height:1.1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#vpTit small{display:block;font-family:"Barlow";font-weight:500;font-size:14px;color:#c9bfa8;letter-spacing:0}
+#vpPalco{position:relative;flex:1;overflow:hidden;display:flex;align-items:center;justify-content:center;touch-action:none}
+#vpImg{max-width:96vw;max-height:100%;box-shadow:0 10px 40px rgba(0,0,0,.6);transform-origin:center;transition:transform .25s;user-select:none;-webkit-user-drag:none}
+#vpImg.zoom{transition:none}
+#vpAttesa{position:absolute;color:#c9bfa8;font-size:15px}
+#vpPiede{display:flex;align-items:center;justify-content:center;gap:12px;padding:10px 12px calc(14px + var(--sa-b))}
+#vpPiede .freccia{background:#2c2822}
+#vpSalva{font-family:"Barlow Condensed";font-weight:700;font-size:18px;letter-spacing:.05em;text-transform:uppercase;background:var(--ottone);color:#1b1b1b;border:0;border-radius:999px;padding:11px 22px;display:flex;align-items:center;gap:8px;cursor:pointer}
+#vpSalva svg{width:20px;height:20px}
+#vpNum{color:#c9bfa8;font-size:13px;min-width:64px;text-align:center}
+#vp .tondo{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.2);color:#f5ecd9}
+/* sfoglia */
+#sf{position:fixed;inset:0;z-index:24;background:#f5ecd9;display:flex;flex-direction:column}
+#sfTesta{padding:calc(12px + var(--sa-t)) 12px 6px 16px;display:flex;align-items:center;gap:10px}
+#sfTit{flex:1;font-family:"Barlow Condensed";font-weight:700;font-size:24px;letter-spacing:.03em;line-height:1.05;text-transform:uppercase}
+#sfTit small{display:block;font-family:"Barlow";font-weight:500;font-size:14px;letter-spacing:0;text-transform:none;color:#6d6a63}
+#sfFiltri{display:flex;gap:7px;overflow-x:auto;padding:4px 14px 10px;flex:none;-webkit-overflow-scrolling:touch;touch-action:pan-x}
+#sfFiltri button{flex:none;font-family:"Barlow Condensed";font-weight:600;font-size:15px;letter-spacing:.04em;text-transform:uppercase;border:1px solid #cdbf9f;background:#fffaf0;border-radius:999px;padding:7px 14px;cursor:pointer}
+#sfFiltri button.on{background:var(--verdeN);color:#fff;border-color:var(--verdeN)}
+#sfFiltri select{flex:none;font:600 15px "Barlow Condensed";border:1px solid #cdbf9f;background:#fffaf0;border-radius:999px;padding:6px 10px}
+#sfGriglia{flex:1;overflow-y:auto;padding:4px 12px calc(16px + var(--sa-b));display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;align-content:start;-webkit-overflow-scrolling:touch;touch-action:pan-y}
+.sfp{border:0;padding:0;background:none;cursor:pointer;text-align:left}
+.sfp i{display:block;aspect-ratio:2/1;background:#e6dcc6 center/cover no-repeat;border:5px solid #3a2414;box-shadow:0 3px 10px rgba(0,0,0,.18)}
+.sfp b{display:block;font-family:"Barlow Condensed";font-weight:700;font-size:16px;line-height:1.1;margin-top:6px}
+.sfp span{display:block;font-size:13px;color:#6d6a63}
+#sfNota{grid-column:1/-1;font-family:"Source Serif 4";font-style:italic;font-size:15px;color:#5b5850;margin:6px 2px 0}
+</style>
+</head>
+<body>
+<canvas id="scena"></canvas>
+<div id="testata"><span class="marchio">TUTTO F1</span><span class="titolo">Il negozio dei poster</span><span class="spazio"></span>
+  <button class="tondo" id="btnLuce" aria-label="Giorno o sera" hidden></button><button class="tondo" id="btnFoto" aria-label="Scatta una foto" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></button><button class="tondo" id="btnHD" aria-label="Qualità alta" hidden><b>HD</b></button><button class="tondo" id="btnCrediti" aria-label="Crediti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v6"/><circle cx="12" cy="7.6" r=".6" fill="currentColor"/></svg></button>
+</div>
+<div id="piccola"></div>
+<div id="sugg"></div>
+<button class="pillola" id="btnEntra" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4h11v17M9 12h1M16 21h3"/></svg>Entra nel negozio</button>
+<button class="pillola" id="btnVista" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>Vista HD</button><button class="pillola" id="btnChiudiVista" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>Chiudi vista HD</button>
+<button class="pillola" id="btnSfoglia" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="13" height="15" rx="1"/><path d="M7 5V3h13v15h-4"/></svg>Sfoglia i poster</button>
+<div id="joy" hidden><svg class="segni" viewBox="0 0 120 120" fill="currentColor"><path d="M60 9l7 9H53zM60 111l-7-9h14zM9 60l9-7v14zM111 60l-9 7V53z"/></svg><div id="pomello"></div></div>
+<button id="etichetta"><span class="e"><span class="n" id="eNome"></span><span class="t" id="eAzione">Tocca per aprire</span></span></button>
+<div id="vp" hidden>
+  <div id="vpTesta"><div id="vpTit"></div><button class="tondo" id="vpChiudi" aria-label="Chiudi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div id="vpPalco"><span id="vpAttesa">Arriva il poster…</span><img id="vpImg" alt=""></div>
+  <div id="vpPiede"><button class="freccia" id="vpPrec" aria-label="Poster precedente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><span id="vpNum"></span><button id="vpSalva"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Salva</button><button class="freccia" id="vpSucc" aria-label="Poster successivo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button></div>
+</div>
+<div id="sf" hidden>
+  <div id="sfTesta"><div id="sfTit">Sfoglia i poster<small id="sfConta"></small></div><button class="tondo" id="sfChiudi" aria-label="Chiudi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div id="sfFiltri"></div>
+  <div id="sfGriglia"></div>
+</div>
+<div id="finestra"><div class="f" id="finestraCorpo"></div></div>
+<div id="carica"><div class="m">NEGOZIO DEI POSTER</div><div class="righe"><i style="background:#1b3d2f"></i><i style="background:#c62828"></i><i style="background:#d4af37"></i></div><div class="s">Tutto il fascino della Formula 1, su carta</div><div class="bar"><i id="barraCarica"></i></div><div id="caricaTesto">Preparazione…</div><div id="chiave" hidden><p>Il negozio usa la stessa password dell'archivio <b>Tutto F1</b>. Se su questo telefono hai già aperto l'archivio con il QR del libro, entra da solo.</p><input type="password" id="chiaveIn" autocomplete="current-password" placeholder="Password dell'archivio"><button id="chiaveOk">Entra</button><div id="chiaveErr"></div></div></div>
+<div id="errore"></div>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
+
+// Negozio dei poster (Tutto F1), v1. Stesso metodo dei musei: luce cotta in Blender (giorno e sera), trame vere di Poly Haven,
+// file cifrati con la chiave dell'archivio. I poster sono le vetture del garage dell'archivio (dati.jsonx dice quali ci sono):
+// dove il disegno manca la cornice resta vuota con «in preparazione».
+const DATI = /*@DATI@*/;
+const $ = id => document.getElementById(id);
+const pausa = () => new Promise(r => setTimeout(r, 0));
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const lerp = (a, b, k) => a + (b - a) * k;
+const morbido = k => k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+const E = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+let quota = 0;
+const avanz = (p, t) => { quota = Math.max(quota, p); $('barraCarica').style.width = quota + '%'; if (t) $('caricaTesto').textContent = t; };
+
+// ------------------------------------------------------------------ renderer
+const canvas = $('scena');
+const mobile = matchMedia('(pointer:coarse)').matches;
+const parametri = new URLSearchParams(location.search);
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance', preserveDrawingBuffer: false }); }
+catch (e) { $('errore').style.display = 'flex'; $('errore').textContent = 'Questo telefono non riesce a mostrare il negozio in 3D (WebGL non disponibile).'; throw e; }
+let pr = Math.min(devicePixelRatio || 1, mobile ? 1.5 : 2);
+if (parametri.get('pr')) pr = parseFloat(parametri.get('pr'));
+renderer.setPixelRatio(pr); renderer.setSize(innerWidth, innerHeight, false);
+renderer.toneMapping = THREE.NeutralToneMapping; renderer.toneMappingExposure = parseFloat(parametri.get('esp') || '1.0');
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+const ANISO = Math.min(8, renderer.capabilities.getMaxAnisotropy());
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(64, innerWidth / innerHeight, 0.03, 200);
+camera.rotation.order = 'YXZ';
+let sporco = true;
+
+// ------------------------------------------------------------------ file cifrati (stessa chiave dell'archivio Tutto F1, come i musei)
+let CHIAVE = null;
+const SALE_ARCHIVIO = DATI.sale;
+async function decifra(buf) {
+  const u = new Uint8Array(buf);
+  if (!(u[0] === 84 && u[1] === 70 && u[2] === 49 && u[3] === 67)) return buf;
+  if (!CHIAVE) throw new Error('chiave mancante');
+  return crypto.subtle.decrypt({ name: 'AES-GCM', iv: u.subarray(4, 16) }, CHIAVE, u.subarray(16));
+}
+async function scarica(url, prog, mb) {
+  const r = await fetch(url); if (!r.ok) throw new Error('HTTP ' + r.status + ' ' + url);
+  const tot = (+r.headers.get('content-length')) || (mb ? mb * 1048576 : 0);
+  if (!r.body || !r.body.getReader) { const b = await r.arrayBuffer(); if (prog) prog(1); return b; }
+  const rd = r.body.getReader(), parti = []; let n = 0;
+  for (;;) { const { done, value } = await rd.read(); if (done) break; parti.push(value); n += value.length; if (prog && tot) prog(Math.min(0.99, n / tot)); }
+  const out = new Uint8Array(n); let o = 0; for (const p of parti) { out.set(p, o); o += p.length; }
+  return out.buffer;
+}
+const loader = new GLTFLoader(); loader.setMeshoptDecoder(MeshoptDecoder);
+function caricaGLB(url, prog, mb) { return scarica(url, prog, mb).then(decifra).then(buf => new Promise((ok, ko) => loader.parse(buf, './', ok, ko))); }
+async function caricaBlob(url) { const buf = await scarica(url).then(decifra); return new Blob([buf], { type: 'image/webp' }); }
+async function caricaImg(url, capovolta) { return createImageBitmap(await caricaBlob(url), { imageOrientation: capovolta ? 'flipY' : 'none', premultiplyAlpha: 'none', colorSpaceConversion: 'none' }); }
+function trama(bmp, srgb = true) { const t = new THREE.Texture(bmp); t.flipY = false; t.colorSpace = srgb ? THREE.SRGBColorSpace : THREE.NoColorSpace; t.anisotropy = ANISO; t.needsUpdate = true; return t; }
+async function caricaJSON(url) { const b = await scarica(url).then(decifra); return JSON.parse(new TextDecoder().decode(b)); }
+const esa = b => Array.from(new Uint8Array(b), x => x.toString(16).padStart(2, '0')).join('');
+async function pbkdf2(pw, it, h) { const k = await crypto.subtle.importKey('raw', new TextEncoder().encode(pw), 'PBKDF2', false, ['deriveBits']); return esa(await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: h, iterations: it, salt: new TextEncoder().encode(SALE_ARCHIVIO) }, k, 256)); }
+async function macina(pw) { let x = await pbkdf2(pw, 1000, 'SHA-1'); x = await pbkdf2(x, 14000, 'SHA-256'); return pbkdf2(x, 585000, 'SHA-256'); }
+async function provaChiave(hex) {
+  try {
+    CHIAVE = await crypto.subtle.importKey('raw', new Uint8Array(hex.match(/../g).map(h => parseInt(h, 16))), 'AES-GCM', false, ['decrypt']);
+    const t = new TextDecoder().decode(await decifra(await scarica('./chiave.bin')));
+    if (t === 'Tutto F1 · musei') return true;
+  } catch (e) { }
+  CHIAVE = null; return false;
+}
+function ricorda(hex) { try { localStorage.setItem('staticrypt_passphrase', hex); } catch (e) { } }
+async function chiediChiave() {
+  const m = location.hash.match(/staticrypt_pwd=([0-9a-f]{64})/);
+  let salvata = null; try { salvata = localStorage.getItem('staticrypt_passphrase'); } catch (e) { }
+  for (const hex of [m && m[1], salvata]) if (hex && /^[0-9a-f]{64}$/.test(hex) && await provaChiave(hex)) { ricorda(hex); if (m) history.replaceState(null, '', location.pathname + location.search); return; }
+  $('chiave').hidden = false; $('caricaTesto').textContent = 'Serve la password dell\'archivio';
+  await new Promise(fine => {
+    const vai = async () => {
+      const pw = $('chiaveIn').value; if (!pw) return;
+      $('chiaveOk').disabled = true; $('chiaveErr').textContent = 'Controllo…';
+      const hex = await macina(pw);
+      if (await provaChiave(hex)) { ricorda(hex); $('chiave').hidden = true; fine(); }
+      else { $('chiaveErr').textContent = 'Password sbagliata: riprova.'; $('chiaveOk').disabled = false; }
+    };
+    $('chiaveOk').onclick = vai; $('chiaveIn').onkeydown = e => { if (e.key === 'Enter') vai(); };
+  });
+}
+
+// ------------------------------------------------------------------ giorno o sera: segue l'ora vera, il tasto cambia a mano
+let MOMENTO = (() => { const p = parametri.get('luce'); if (p === 'giorno' || p === 'sera') return p; const h = new Date().getHours() + new Date().getMinutes() / 60; return (h >= 7 && h < 17.5) ? 'giorno' : 'sera'; })();
+const LM = { giorno: null, sera: null };
+const MAT_LUCE = [];          // [materiale, gruppo, fattore]
+async function caricaLuce(momento, prog) {
+  if (LM[momento]) return LM[momento];
+  const gruppi = ['pavimento', 'pareti', 'tetto', 'arredo', 'fondi'], out = {}; let n = 0;
+  await Promise.all(gruppi.map(async g => { const t = trama(await caricaImg('./lm_' + momento + '_' + g + '.webpx')); t.channel = 1; t.generateMipmaps = true; t.minFilter = THREE.LinearMipmapLinearFilter; out[g] = t; n++; if (prog) prog(n / gruppi.length); }));
+  LM[momento] = out; return out;
+}
+function kLuce() { return DATI.luce[MOMENTO].k * (parseFloat(parametri.get('lk') || '1') || 1); }
+const LAMPADINE = new THREE.Group(), FUORI = { mat: [], cielo: null };
+const emi = new THREE.HemisphereLight(0xffffff, 0x6b4a2c, 1.0);
+function applicaLuce() {
+  const L = LM[MOMENTO], K = kLuce();
+  for (const [m, g, f] of MAT_LUCE) { m.lightMap = L[g]; m.lightMapIntensity = K * f; m.needsUpdate = true; }
+  const sera = MOMENTO === 'sera';
+  LAMPADINE.visible = sera;
+  scene.background = new THREE.Color(sera ? 0x0d1626 : 0xd6e4f2);
+  for (const [m, giorno, notte] of FUORI.mat) m.color.setHex(sera ? notte : giorno);
+  emi.color.setHex(sera ? 0xffd7a8 : 0xfff6ea); emi.groundColor.setHex(sera ? 0x3a2414 : 0x6b4a2c); emi.intensity = sera ? 0.9 : 1.25;
+  $('btnLuce').innerHTML = sera
+    ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg>'
+    : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>';
+  $('btnLuce').title = sera ? 'Sera: tocca per il giorno' : 'Giorno: tocca per la sera';
+  if (PANO.attivo) chiudiPanorama();
+  catturaAmbiente(); sporco = true;
+}
+async function cambiaLuce() {
+  const nuovo = MOMENTO === 'giorno' ? 'sera' : 'giorno';
+  if (!LM[nuovo]) { piccola(nuovo === 'sera' ? 'Accendo le lampade…' : 'Arriva la luce del giorno…'); await caricaLuce(nuovo); piccola(''); }
+  MOMENTO = nuovo; applicaLuce();
+  piccola(MOMENTO === 'sera' ? 'Sera: lampade accese' : 'Giorno: luce dalle vetrine'); setTimeout(() => piccola(''), 1800);
+}
+
+// ------------------------------------------------------------------ la bottega
+const sala = new THREE.Group(); scene.add(sala, LAMPADINE, emi);
+const CLIC = [];
+const TR = {};
+function ripeti(t, r) { t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(r, r); t.generateMipmaps = true; t.minFilter = THREE.LinearMipmapLinearFilter; return t; }
+async function costruisciSala(prog) {
+  const [g] = await Promise.all([caricaGLB('./sala.glbx', k => prog(k * 0.5), DATI.mb_sala), caricaLuce(MOMENTO, k => prog(0.5 + k * 0.3))]);
+  const nomiTrame = ['parquet', 'intonaco', 'tavole_tetto', 'travi', 'legno'];
+  await Promise.all(nomiTrame.map(async n => { TR[n] = trama(await caricaImg('./t_' + n + '.webpx', true)); }));
+  prog(0.95);
+  const C = DATI.colori, cache = {};
+  const radice = o => { let p = o; while (p && !/^(pavimento|pareti|tetto|arredo|vetri|esterno|esterno_fronte|poster_.+)$/.test(p.name)) p = p.parent; return p ? p.name : ''; };
+  function materiale(r, nome) {
+    const k = r + '|' + nome; if (cache[k]) return cache[k];
+    const gruppo = r.startsWith('poster_') ? 'fondi' : r;
+    let m;
+    if (nome === 'ottone' || nome === 'filetto') {
+      m = new THREE.MeshStandardMaterial({ color: C[nome], metalness: 0.5, roughness: nome === 'ottone' ? 0.32 : 0.38, envMapIntensity: 1.0 });
+      MAT_LUCE.push([m, gruppo, 0.55]);
+    } else {
+      const d = DATI.trame[nome];
+      m = new THREE.MeshBasicMaterial({ color: C[nome] ?? 0xffffff });
+      if (d) { m.map = ripeti(TR[d.trama].clone(), d.rep); m.map.needsUpdate = true; }
+      MAT_LUCE.push([m, gruppo, 1.0]);
+    }
+    cache[k] = m; return m;
+  }
+  const lista = []; g.scene.traverse(o => { if (o.isMesh) lista.push(o); });
+  const mVetro = new THREE.MeshStandardMaterial({ color: 0xdfeceb, transparent: true, opacity: 0.12, roughness: 0.04, metalness: 0, depthWrite: false, side: THREE.DoubleSide, envMapIntensity: 1.2 });
+  for (const o of lista) {
+    const r = radice(o), n = (o.material && o.material.name || '').replace(/\.\d+$/, '');
+    if (r === 'vetri') { o.material = mVetro; o.renderOrder = 5; continue; }
+    if (r === 'esterno' || r === 'esterno_fronte') {
+      const giorno = n === 'strada' ? 0x9a978f : n === 'travi' ? 0x5a3c22 : 0xe9e0cc, notte = n === 'strada' ? 0x1c1f27 : n === 'travi' ? 0x120c08 : 0x2a2c36;
+      const m = new THREE.MeshBasicMaterial({ color: giorno }); FUORI.mat.push([m, giorno, notte]); o.material = m; continue;
+    }
+    if (r.startsWith('poster_')) { o.userData.posto = r.slice(7); POSTER_MESH[r.slice(7)] = o; o.material = materiale(r, 'poster_' + r.slice(7)); CLIC.push(o); continue; }
+    o.material = materiale(r, n);
+  }
+  sala.add(g.scene);
+  // lampadine (solo di sera): un globo caldo dentro ogni cupola d'ottone
+  const gl = new THREE.MeshBasicMaterial({ color: new THREE.Color(1.0, 0.82, 0.55).multiplyScalar(2.2), toneMapped: true });
+  for (const l of DATI.posti.lampade) { const s = new THREE.Mesh(new THREE.SphereGeometry(0.075, 16, 10), gl); s.position.set(l.x, l.y - 0.01, l.z); LAMPADINE.add(s); }
+}
+async function modelli() {
+  const pronti = {};
+  for (const m of DATI.posti.modelli) {
+    if (!pronti[m.nome]) pronti[m.nome] = caricaGLB('./mod_' + m.nome + '.glbx').catch(e => { console.warn(e); return null; });
+    const g = await pronti[m.nome]; if (!g) continue;
+    const o = g.scene.clone(true); o.position.set(m.x, m.y, m.z); o.rotation.y = m.rot; o.scale.setScalar(m.s);
+    o.traverse(c => { if (c.isMesh && c.material) { c.material = c.material.clone(); if ('metalness' in c.material) c.material.metalness = Math.min(c.material.metalness, 0.5); c.material.envMapIntensity = 0.8; } });
+    sala.add(o);
+  }
+}
+
+// ------------------------------------------------------------------ i poster: catalogo, cornici, espositori
+let CONT = null, CATALOGO = [], PER_ID = {};
+const POSTER_MESH = {}, TRAME_POSTER = {};
+function tramaInPreparazione(nome, anno) {
+  const c = document.createElement('canvas'); c.width = 1024; c.height = 512; const x = c.getContext('2d');
+  x.fillStyle = '#efe6d2'; x.fillRect(0, 0, 1024, 512);
+  x.strokeStyle = '#8b7c5c'; x.lineWidth = 6; x.setLineDash([22, 14]); x.strokeRect(40, 40, 944, 432); x.setLineDash([]);
+  x.fillStyle = '#5b5040'; x.textAlign = 'center';
+  x.font = '700 64px "Barlow Condensed"'; x.fillText('IN PREPARAZIONE', 512, 232);
+  x.font = '500 34px "Barlow"'; x.fillText((nome || '') + (anno ? ' · ' + anno : ''), 512, 300);
+  const t = new THREE.CanvasTexture(c); t.flipY = false; t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = ANISO; return t;
+}
+async function tramaPoster(id) {
+  if (!TRAME_POSTER[id]) TRAME_POSTER[id] = caricaImg('./poster/' + id + '_p.webpx', false).then(b => trama(b));
+  return TRAME_POSTER[id];
+}
+async function vestiCornici(prog) {
+  const posti = Object.keys(POSTER_MESH); let n = 0;
+  await Promise.all(posti.map(async k => {
+    const o = POSTER_MESH[k], a = CONT.posti[k] || {};
+    let t;
+    if (a.poster && PER_ID[a.poster]) { try { t = await tramaPoster(a.poster); } catch (e) { t = null; } }
+    if (!t) t = tramaInPreparazione(a.nome, a.anno);
+    o.material.map = t; o.material.color.setHex(0xffffff); o.material.needsUpdate = true;
+    o.userData.poster = a.poster && PER_ID[a.poster] ? a.poster : null; o.userData.attesa = a;
+    n++; if (prog) prog(n / posti.length);
+  }));
+}
+// aree da toccare sugli espositori (aprono «Sfoglia i poster»)
+function areeEspositori() {
+  for (const e of DATI.posti.espositori) {
+    const a = new THREE.Mesh(new THREE.BoxGeometry(1.25, 1.1, 0.85), new THREE.MeshBasicMaterial({ visible: false }));
+    a.position.set(e.x, 0.55, e.z); a.rotation.y = e.rot; a.userData.espositore = e.id; CLIC.push(a); scene.add(a);
+  }
+}
+function nomePoster(p) { return p.nome + ' · ' + (p.anni.length > 1 ? p.anni[0] + '–' + p.anni[p.anni.length - 1] : p.anni[0]); }
+
+// ------------------------------------------------------------------ stato e movimento
+const OCCHI = 1.62;
+let stato = 'carica', yaw = 0, pitch = 0;
+const pos = new THREE.Vector3(0, OCCHI, 5.15);
+let anim = null, volo = null;
+const RAGGIO = 0.28;
+function sistema(q) {
+  for (let it = 0; it < 3; it++) {
+    q.x = clamp(q.x, -DATI.lim.x, DATI.lim.x); q.z = clamp(q.z, DATI.lim.z0, DATI.lim.z1);
+    for (const o of DATI.ostacoli) {
+      if (o.r) { const dx = q.x - o.x, dz = q.z - o.z, d = Math.hypot(dx, dz), m = o.r + RAGGIO; if (d < m) { q.x = o.x + dx / (d || 1e-4) * m; q.z = o.z + dz / (d || 1e-4) * m; } }
+      else {
+        const x0 = o.x0 - RAGGIO, x1 = o.x1 + RAGGIO, z0 = o.z0 - RAGGIO, z1 = o.z1 + RAGGIO;
+        if (q.x > x0 && q.x < x1 && q.z > z0 && q.z < z1) { const p = [q.x - x0, x1 - q.x, q.z - z0, z1 - q.z], i = p.indexOf(Math.min(...p)); if (i === 0) q.x = x0; else if (i === 1) q.x = x1; else if (i === 2) q.z = z0; else q.z = z1; }
+      }
+    }
+  }
+}
+function davanti() { pos.set(0, OCCHI, 5.15); yaw = 0; pitch = 0.0; stato = 'fuori'; $('joy').hidden = true; $('btnSfoglia').hidden = true; $('btnEntra').hidden = false; sporco = true; }
+function entra() { if (stato !== 'fuori') return; $('btnEntra').hidden = true; stato = 'entrata'; anim = { t: 0, z0: pos.z }; }
+function entraLibero(primaVolta) {
+  stato = 'libero'; volo = null; $('joy').hidden = false; $('btnSfoglia').hidden = false; canvas.style.cursor = 'grab';
+  if (primaVolta) sugg(mobile ? 'Muovi il cerchio per camminare · trascina il dito per guardarti intorno · tocca un poster per aprirlo' : 'W A S D o frecce per camminare · trascina per guardarti intorno · clic su un poster per aprirlo', 7000);
+  sporco = true;
+}
+// poster vicino: etichetta «Tocca per aprire»
+let vicina = null;
+function cercaVicina() {
+  if (stato !== 'libero') return null;
+  const fx = -Math.sin(yaw), fz = -Math.cos(yaw); let best = null, bs = 1e9;
+  for (const c of DATI.posti.cornici) {
+    const dx = c.x - pos.x, dz = c.z - pos.z, D = Math.hypot(dx, dz); if (D > 3.0) continue;
+    const dot = (fx * dx + fz * dz) / D; if (dot < 0.72) continue;
+    const sc = D - dot * 2; if (sc < bs) { bs = sc; best = { tipo: 'cornice', c }; }
+  }
+  for (const e of DATI.posti.espositori) {
+    const dx = e.x - pos.x, dz = e.z - pos.z, D = Math.hypot(dx, dz); if (D > 2.4) continue;
+    const dot = (fx * dx + fz * dz) / D; if (dot < 0.6) continue;
+    const sc = D - dot * 2 - 0.3; if (sc < bs) { bs = sc; best = { tipo: 'espositore', e }; }
+  }
+  return best;
+}
+function mostraEtichetta(v) {
+  vicina = v; if (!v) { $('etichetta').classList.remove('vis'); return; }
+  if (v.tipo === 'cornice') { const o = POSTER_MESH[v.c.id], p = o && o.userData.poster && PER_ID[o.userData.poster]; $('eNome').textContent = p ? nomePoster(p) : 'In preparazione'; $('eAzione').textContent = p ? 'Tocca per aprire' : 'Poster in arrivo'; }
+  else { $('eNome').textContent = 'Espositore a sfogliare'; $('eAzione').textContent = 'Tocca per sfogliare'; }
+  $('etichetta').classList.add('vis');
+}
+const PR = new THREE.Vector3();
+function piazzaEtichetta() {
+  if (!vicina) return;
+  if (vicina.tipo === 'cornice') PR.set(vicina.c.x, vicina.c.y + vicina.c.h / 2 + 0.12, vicina.c.z); else PR.set(vicina.e.x, 1.25, vicina.e.z);
+  PR.project(camera);
+  let sx = (PR.x * 0.5 + 0.5) * innerWidth, sy = (-PR.y * 0.5 + 0.5) * innerHeight;
+  if (PR.z > 1) sy = innerHeight * 0.4;
+  $('etichetta').style.left = clamp(sx, 100, innerWidth - 100) + 'px'; $('etichetta').style.top = clamp(sy, 130, innerHeight - 170) + 'px';
+}
+$('etichetta').addEventListener('click', () => { if (!vicina) return; if (vicina.tipo === 'cornice') apriDaCornice(vicina.c.id); else apriSfoglia(); });
+
+// ------------------------------------------------------------------ comandi: joystick, tastiera, dita
+const joy = { id: null, x: 0, y: 0, cx: 0, cy: 0 }, JR = 46;
+function muoviJoy(e) { let dx = e.clientX - joy.cx, dy = e.clientY - joy.cy; const L = Math.hypot(dx, dy); if (L > JR) { dx *= JR / L; dy *= JR / L; } $('pomello').style.transform = 'translate(' + dx + 'px,' + dy + 'px)'; joy.x = dx / JR; joy.y = -dy / JR; }
+$('joy').addEventListener('pointerdown', e => { e.preventDefault(); e.stopPropagation(); if (joy.id !== null) return; try { $('joy').setPointerCapture(e.pointerId); } catch (_) { } const r = $('joy').getBoundingClientRect(); joy.cx = r.left + r.width / 2; joy.cy = r.top + r.height / 2; joy.id = e.pointerId; $('joy').classList.add('usato'); muoviJoy(e); nascondiSugg(); });
+$('joy').addEventListener('pointermove', e => { if (e.pointerId === joy.id) { e.preventDefault(); muoviJoy(e); } });
+const lasciaJoy = e => { if (e.pointerId !== joy.id) return; joy.id = null; joy.x = joy.y = 0; $('pomello').style.transform = ''; $('joy').classList.remove('usato'); };
+$('joy').addEventListener('pointerup', lasciaJoy); $('joy').addEventListener('pointercancel', lasciaJoy);
+const tasti = new Set();
+addEventListener('keydown', e => {
+  const k = e.key.length === 1 ? e.key.toLowerCase() : e.key; tasti.add(k);
+  if (k === 'Escape') { if (!$('vp').hidden) chiudiPoster(); else if (!$('sf').hidden) chiudiSfoglia(); else if (PANO.attivo) chiudiPanorama(); }
+  if (!$('vp').hidden && (k === 'ArrowLeft' || k === 'ArrowRight')) { passoPoster(k === 'ArrowLeft' ? -1 : 1); e.preventDefault(); return; }
+  if (stato === 'fuori' && (k === 'Enter' || k === ' ')) entra();
+  if (['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', ' '].includes(k)) e.preventDefault();
+});
+addEventListener('keyup', e => tasti.delete(e.key.length === 1 ? e.key.toLowerCase() : e.key));
+addEventListener('blur', () => tasti.clear());
+const ray = new THREE.Raycaster(), ndc = new THREE.Vector2(), dita = new Map();
+canvas.addEventListener('pointerdown', e => { e.preventDefault(); try { canvas.setPointerCapture(e.pointerId); } catch (_) { } dita.set(e.pointerId, { x: e.clientX, y: e.clientY, x0: e.clientX, y0: e.clientY, t0: performance.now(), mosso: false }); });
+canvas.addEventListener('pointermove', e => {
+  const d = dita.get(e.pointerId);
+  if (!d) { if (e.pointerType === 'mouse' && stato === 'libero') canvas.style.cursor = colpisci(e.clientX, e.clientY) ? 'pointer' : 'grab'; return; }
+  const dx = e.clientX - d.x, dy = e.clientY - d.y; d.x = e.clientX; d.y = e.clientY;
+  if (!d.mosso && Math.hypot(e.clientX - d.x0, e.clientY - d.y0) > 9) d.mosso = true;
+  if (!d.mosso || dita.size > 1) return;
+  if (stato === 'libero' || stato === 'fuori' || stato === 'pano') { const k = (camera.fov * Math.PI / 180) / innerHeight * 1.05; yaw += dx * k; pitch = clamp(pitch + dy * k, stato === 'pano' ? -1.1 : -0.75, stato === 'pano' ? 1.1 : 0.95); sporco = true; }
+});
+const fine = e => {
+  const d = dita.get(e.pointerId); if (!d) return; dita.delete(e.pointerId);
+  if (!d.mosso && e.type === 'pointerup' && performance.now() - d.t0 < 600) tocco(e.clientX, e.clientY);
+  if (dita.size === 0) canvas.style.cursor = 'grab'; sporco = true;
+};
+canvas.addEventListener('pointerup', fine); canvas.addEventListener('pointercancel', fine); canvas.addEventListener('contextmenu', e => e.preventDefault());
+function colpisci(cx, cy) { ndc.set(cx / innerWidth * 2 - 1, -(cy / innerHeight) * 2 + 1); ray.setFromCamera(ndc, camera); const h = ray.intersectObjects(CLIC, false)[0]; return h && h.distance < 14 ? h.object : null; }
+function tocco(cx, cy) {
+  if (stato === 'fuori') { entra(); return; }
+  if (stato !== 'libero') return;
+  const o = colpisci(cx, cy); if (!o) return;
+  if (o.userData.espositore) apriSfoglia(); else if (o.userData.posto) apriDaCornice(o.userData.posto);
+}
+$('btnEntra').onclick = entra;
+
+// ------------------------------------------------------------------ il poster aperto grande: si guarda, si ingrandisce, si salva in PNG
+const VP = { lista: [], i: 0, url: null, zoom: 1, tx: 0, ty: 0, drag: null };
+function apriDaCornice(id) {
+  const o = POSTER_MESH[id]; if (!o) return;
+  if (!o.userData.poster) { const a = o.userData.attesa || {}; piccola('«' + (a.nome || 'Questo poster') + '» è in preparazione: arriverà presto'); setTimeout(() => piccola(''), 2600); return; }
+  const lista = DATI.posti.cornici.map(c => POSTER_MESH[c.id] && POSTER_MESH[c.id].userData.poster).filter(Boolean);
+  apriPoster(lista, lista.indexOf(o.userData.poster));
+}
+function apriPoster(lista, i) { VP.lista = lista; VP.i = i; $('vp').hidden = false; mostraPoster(); }
+async function mostraPoster() {
+  const id = VP.lista[VP.i], p = PER_ID[id];
+  $('vpTit').innerHTML = E(p.nome) + '<small>' + E(p.squadra || '') + ' · ' + E(p.anni.length > 1 ? p.anni[0] + '–' + p.anni[p.anni.length - 1] : p.anni[0]) + '</small>';
+  $('vpNum').textContent = (VP.i + 1) + ' di ' + VP.lista.length;
+  $('vpImg').style.visibility = 'hidden'; $('vpAttesa').hidden = false; zoomPoster(1);
+  try {
+    const b = await caricaBlob('./poster/' + id + '_g.webpx'); if (VP.lista[VP.i] !== id) return;
+    if (VP.url) URL.revokeObjectURL(VP.url); VP.url = URL.createObjectURL(b);
+    $('vpImg').onload = () => { $('vpImg').style.visibility = 'visible'; $('vpAttesa').hidden = true; };
+    $('vpImg').src = VP.url;
+  } catch (e) { $('vpAttesa').textContent = 'Il poster non si riesce a caricare'; }
+}
+function passoPoster(d) { if (!VP.lista.length) return; VP.i = (VP.i + d + VP.lista.length) % VP.lista.length; mostraPoster(); }
+function chiudiPoster() { $('vp').hidden = true; sporco = true; }
+function zoomPoster(z) { VP.zoom = z; if (z === 1) { VP.tx = VP.ty = 0; } $('vpImg').style.transform = 'translate(' + VP.tx + 'px,' + VP.ty + 'px) scale(' + z + ')'; }
+$('vpChiudi').onclick = chiudiPoster; $('vpPrec').onclick = () => passoPoster(-1); $('vpSucc').onclick = () => passoPoster(1);
+$('vpPalco').addEventListener('pointerdown', e => { VP.drag = { x: e.clientX, y: e.clientY, x0: e.clientX, y0: e.clientY, t: performance.now() }; try { $('vpPalco').setPointerCapture(e.pointerId); } catch (_) { } });
+$('vpPalco').addEventListener('pointermove', e => {
+  if (!VP.drag) return; const dx = e.clientX - VP.drag.x, dy = e.clientY - VP.drag.y; VP.drag.x = e.clientX; VP.drag.y = e.clientY;
+  if (VP.zoom > 1) { VP.tx += dx; VP.ty += dy; $('vpImg').classList.add('zoom'); zoomPoster(VP.zoom); }
+});
+$('vpPalco').addEventListener('pointerup', e => {
+  const d = VP.drag; VP.drag = null; $('vpImg').classList.remove('zoom'); if (!d) return;
+  const mx = e.clientX - d.x0, my = e.clientY - d.y0;
+  if (Math.hypot(mx, my) < 10 && performance.now() - d.t < 500) zoomPoster(VP.zoom > 1 ? 1 : 2.4);       // tocco: ingrandisci / torna
+  else if (VP.zoom === 1 && Math.abs(mx) > 60 && Math.abs(mx) > Math.abs(my)) passoPoster(mx < 0 ? 1 : -1);   // scorri: poster accanto
+});
+$('vpSalva').onclick = async () => {
+  const id = VP.lista[VP.i], p = PER_ID[id]; if (!VP.url) return;
+  const img = new Image(); img.src = VP.url; await img.decode();
+  const c = document.createElement('canvas'); c.width = img.naturalWidth; c.height = img.naturalHeight; c.getContext('2d').drawImage(img, 0, 0);
+  const blob = await new Promise(r => c.toBlob(r, 'image/png'));
+  const nome = ('tutto-f1-poster-' + p.nome + '-' + p.anni[0]).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/-+$/, '') + '.png';
+  const file = new File([blob], nome, { type: 'image/png' });
+  if (mobile && navigator.canShare && navigator.canShare({ files: [file] })) { try { await navigator.share({ files: [file], title: p.nome }); return; } catch (e) { if (e.name === 'AbortError') return; } }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = nome; document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  piccola('Poster salvato'); setTimeout(() => piccola(''), 1800);
+};
+
+// ------------------------------------------------------------------ sfoglia: tutti i poster, per decennio o per squadra
+const SF = { filtro: 'tutti', squadra: '', obs: null, url: [] };
+const DECENNI = [['tutti', 'Tutti'], ['1950', 'Anni \'50'], ['1960', 'Anni \'60'], ['1970', 'Anni \'70'], ['1980', 'Anni \'80'], ['1990', 'Anni \'90'], ['2000', '2000'], ['2010', '2010'], ['2020', 'Oggi']];
+function apriSfoglia() {
+  $('sf').hidden = false;
+  if (!$('sfFiltri').children.length) {
+    $('sfFiltri').innerHTML = DECENNI.map(([k, t]) => '<button data-k="' + k + '">' + t + '</button>').join('') +
+      '<select id="sfSquadra"><option value="">Tutte le squadre</option>' + [...new Set(CATALOGO.map(p => squadraBreve(p.squadra)))].sort().map(s => '<option>' + E(s) + '</option>').join('') + '</select>';
+    $('sfFiltri').querySelectorAll('button').forEach(b => b.onclick = () => { SF.filtro = b.dataset.k; disegnaSfoglia(); });
+    $('sfSquadra').onchange = e => { SF.squadra = e.target.value; disegnaSfoglia(); };
+  }
+  disegnaSfoglia();
+}
+function squadraBreve(s) { return (s || '').replace(/-(Ford|Climax|Repco|BRM|Maserati|Alfa Romeo)$/, '').replace(/ F1$/, ''); }
+function filtrati() { return CATALOGO.filter(p => (SF.filtro === 'tutti' || String(Math.floor(+p.anni[0] / 10) * 10) === SF.filtro || (SF.filtro === '1950' && +p.anni[0] < 1960)) && (!SF.squadra || squadraBreve(p.squadra) === SF.squadra)); }
+function disegnaSfoglia() {
+  $('sfFiltri').querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.k === SF.filtro));
+  const L = filtrati();
+  $('sfConta').textContent = L.length + ' poster' + (CONT.mancano ? ' · altri ' + CONT.mancano + ' in preparazione' : '');
+  for (const u of SF.url) URL.revokeObjectURL(u); SF.url = [];
+  if (SF.obs) SF.obs.disconnect();
+  $('sfGriglia').innerHTML = L.map((p, i) => '<button class="sfp" data-i="' + i + '" data-id="' + p.id + '"><i></i><b>' + E(p.nome) + '</b><span>' + E(p.squadra || '') + ' · ' + (p.anni.length > 1 ? p.anni[0] + '–' + p.anni[p.anni.length - 1] : p.anni[0]) + '</span></button>').join('') +
+    '<p id="sfNota">' + E(CONT.nota_sfoglia) + '</p>';
+  $('sfGriglia').scrollTop = 0;
+  const ids = L.map(p => p.id);
+  $('sfGriglia').querySelectorAll('.sfp').forEach(b => b.onclick = () => apriPoster(ids, +b.dataset.i));
+  SF.obs = new IntersectionObserver(es => es.forEach(async x => {
+    if (!x.isIntersecting) return; SF.obs.unobserve(x.target);
+    try { const u = URL.createObjectURL(await caricaBlob('./poster/' + x.target.dataset.id + '_p.webpx')); SF.url.push(u); x.target.querySelector('i').style.backgroundImage = 'url(' + u + ')'; } catch (e) { }
+  }), { root: $('sfGriglia'), rootMargin: '300px' });
+  $('sfGriglia').querySelectorAll('.sfp').forEach(b => SF.obs.observe(b));
+}
+function chiudiSfoglia() { $('sf').hidden = true; for (const u of SF.url) URL.revokeObjectURL(u); SF.url = []; if (SF.obs) SF.obs.disconnect(); $('sfGriglia').innerHTML = ''; sporco = true; }
+$('sfChiudi').onclick = chiudiSfoglia; $('btnSfoglia').onclick = apriSfoglia;
+
+// ------------------------------------------------------------------ suggerimenti, finestre, crediti
+let timerSugg;
+function sugg(t, ms) { const s = $('sugg'); s.textContent = t; s.classList.add('vis'); clearTimeout(timerSugg); if (ms) timerSugg = setTimeout(nascondiSugg, ms); }
+function nascondiSugg() { $('sugg').classList.remove('vis'); }
+function piccola(t, errore) { const p = $('piccola'); if (!t) { p.style.opacity = 0; return; } p.textContent = t; p.classList.toggle('errore', !!errore); p.style.opacity = 1; }
+function finestra(html) { $('finestraCorpo').innerHTML = html + '<button id="chiudiF">Chiudi</button>'; $('finestra').classList.add('vis'); $('chiudiF').onclick = () => $('finestra').classList.remove('vis'); }
+$('finestra').addEventListener('click', e => { if (e.target.id === 'finestra') $('finestra').classList.remove('vis'); });
+$('btnCrediti').onclick = () => finestra(CONT.crediti);
+
+// ------------------------------------------------------------------ riflessi dell'ottone: l'ambiente catturato dalla bottega
+let pmrem = null, envRT = null;
+function catturaAmbiente() {
+  if (stato === 'carica' && !sala.children.length) return;
+  if (!pmrem) pmrem = new THREE.PMREMGenerator(renderer);
+  const cube = new THREE.CubeCamera(0.1, 60, new THREE.WebGLCubeRenderTarget(128, { type: THREE.HalfFloatType }));
+  cube.position.set(0, 2.0, 0); const vis = LAMPADINE.visible; cube.update(renderer, scene); LAMPADINE.visible = vis;
+  if (envRT) envRT.dispose(); envRT = pmrem.fromCubemap(cube.renderTarget.texture); cube.renderTarget.dispose();
+  scene.environment = envRT.texture;
+}
+
+// ------------------------------------------------------------------ fotogramma per fotogramma
+const vel = new THREE.Vector2(), VMAX = 1.4, VCORSA = 2.4;
+function aggiorna(dt) {
+  if (stato === 'entrata') {
+    const a = anim; a.t += dt; const k = morbido(clamp(a.t / 2.2, 0, 1));
+    pos.z = lerp(a.z0, 3.6, k); pitch = lerp(0.0, -0.03, k);
+    if (a.t > 2.2) entraLibero(true);
+    sporco = true;
+  } else if (stato === 'libero') {
+    let jx = joy.x, jy = joy.y; const jl = Math.hypot(jx, jy);
+    if (jl < 0.14) { jx = jy = 0; } else { const f = Math.pow((jl - 0.14) / 0.86, 1.4) / jl; jx *= f; jy *= f; }
+    const ky = (tasti.has('w') || tasti.has('ArrowUp') ? 1 : 0) - (tasti.has('s') || tasti.has('ArrowDown') ? 1 : 0);
+    const kx = (tasti.has('d') ? 1 : 0) - (tasti.has('a') ? 1 : 0);
+    const gira = (tasti.has('ArrowLeft') ? 1 : 0) - (tasti.has('ArrowRight') ? 1 : 0) + (tasti.has('q') ? 1 : 0) - (tasti.has('e') ? 1 : 0);
+    if (gira) { yaw += gira * 1.6 * dt; sporco = true; }
+    const vm = tasti.has('Shift') ? VCORSA : VMAX, tx = clamp(jx + kx, -1, 1) * vm * 0.85, ty = clamp(jy + ky, -1, 1) * vm, kk = 1 - Math.exp(-dt * 7);
+    vel.x += (tx - vel.x) * kk; vel.y += (ty - vel.y) * kk;
+    if (Math.abs(vel.x) < 0.003 && Math.abs(vel.y) < 0.003 && !tx && !ty) vel.set(0, 0);
+    if (vel.x || vel.y) { const fx = -Math.sin(yaw), fz = -Math.cos(yaw), rx = Math.cos(yaw), rz = -Math.sin(yaw); const q = pos.clone(); q.x += (fx * vel.y + rx * vel.x) * dt; q.z += (fz * vel.y + rz * vel.x) * dt; sistema(q); pos.x = q.x; pos.z = q.z; pos.y = OCCHI; sporco = true; }
+  }
+  const vv = cercaVicina(); if ((vv && vv.c) !== (vicina && vicina.c) || (vv && vv.e) !== (vicina && vicina.e)) mostraEtichetta(vv);
+}
+const PROVA = parametri.has('prova');
+let ultimo = performance.now(), frameLenti = 0, frameTot = 0;
+function dimensiona() { renderer.setPixelRatio(pr); renderer.setSize(innerWidth, innerHeight, false); camera.aspect = innerWidth / innerHeight; camera.fov = innerWidth < innerHeight ? 74 : 64; camera.updateProjectionMatrix(); if (PP) PP.comp.setSize(innerWidth, innerHeight, false); sporco = true; }
+addEventListener('resize', dimensiona);
+function disegna(dt) {
+  camera.position.copy(pos); camera.rotation.set(clamp(pitch, -1.3, 1.3), yaw, 0, 'YXZ'); camera.updateMatrixWorld();
+  piazzaEtichetta(); renderizza();
+  if (stato === 'entrata' || (stato === 'libero' && (vel.x || vel.y))) { frameTot++; if (dt > 0.045) frameLenti++; if (frameTot >= 40) { if (frameLenti > 22 && pr > 0.9) { pr = Math.max(0.9, pr - 0.25); dimensiona(); } frameTot = frameLenti = 0; } }
+}
+function ciclo(now) {
+  requestAnimationFrame(ciclo);
+  const dt = Math.min(0.05, (now - ultimo) / 1000); ultimo = now;
+  if (stato === 'carica' || !$('vp').hidden || !$('sf').hidden) return;
+  aggiorna(dt); if (!sporco) return; sporco = false; disegna(dt);
+}
+
+// ------------------------------------------------------------------ qualità (come i musei): tasto HD, vista HD, foto
+const ALTA = (() => { const q = parametri.get('q'); if (q === 'alta') return true; if (q === 'bassa') return false; try { const s = localStorage.getItem('tf1_qualita'); if (s) return s === 'alta'; } catch (e) { } return !mobile; })();
+var PP = null;
+async function preparaEffetti() {
+  if (!ALTA) return;
+  try {
+    const [pp, n8] = await Promise.all([import('postprocessing'), import('n8ao')]);
+    const w = innerWidth, h = innerHeight;
+    const comp = new pp.EffectComposer(renderer, { frameBufferType: THREE.HalfFloatType, multisampling: Math.min(4, renderer.capabilities.maxSamples || 0) });
+    comp.addPass(new pp.RenderPass(scene, camera));
+    const ao = new n8.N8AOPostPass(scene, camera, w, h);
+    Object.assign(ao.configuration, { aoRadius: 0.9, distanceFalloff: 0.6, intensity: 1.8, aoSamples: 16, denoiseSamples: 8, denoiseRadius: 10, halfRes: true, gammaCorrection: false, color: new THREE.Color(0x120a04) });
+    comp.addPass(ao);
+    const bloom = new pp.BloomEffect({ intensity: 0.7, luminanceThreshold: 0.9, luminanceSmoothing: 0.15, mipmapBlur: true, radius: 0.7 });
+    const toni = new pp.ToneMappingEffect({ mode: pp.ToneMappingMode.NEUTRAL });
+    comp.addPass(new pp.EffectPass(camera, bloom, toni));
+    renderer.toneMapping = THREE.NoToneMapping; comp.setSize(w, h, false);
+    PP = { comp, ao }; sporco = true;
+  } catch (e) { console.error('Effetti non disponibili:', e); PP = null; }
+}
+function renderizza() {
+  if (PANO.attivo) { $('etichetta').classList.remove('vis'); const tm = renderer.toneMapping; renderer.toneMapping = THREE.NoToneMapping; PANO.cam.rotation.set(clamp(pitch, -1.3, 1.3), yaw, 0, 'YXZ'); PANO.cam.aspect = camera.aspect; PANO.cam.fov = camera.fov; PANO.cam.updateProjectionMatrix(); renderer.render(PANO.scena, PANO.cam); renderer.toneMapping = tm; return; }
+  if (PP) PP.comp.render(); else renderer.render(scene, camera);
+}
+const PANO = { attivo: false, scena: new THREE.Scene(), cam: new THREE.PerspectiveCamera(60, 1, 0.1, 100), sfera: null, vicino: null, prima: null };
+PANO.cam.rotation.order = 'YXZ';
+function controllaPanorami() {
+  if (!DATI.panorami || PANO.attivo) return;
+  let best = null, bd = 2.6;
+  if (stato === 'libero') for (const p of DATI.panorami) { const d = Math.hypot(pos.x - p.x, pos.z - p.z); if (d < bd) { bd = d; best = p; } }
+  if (best !== PANO.vicino) { PANO.vicino = best; $('btnVista').hidden = !best; }
+}
+async function apriPanorama(p) {
+  piccola('Arriva la vista HD…');
+  let t; try { t = trama(await caricaImg('./' + p.file[MOMENTO], true)); } catch (e) { piccola('La vista HD non si riesce a caricare', true); return; }
+  if (stato !== 'libero') { piccola(''); return; }
+  if (PANO.sfera) { PANO.scena.remove(PANO.sfera); PANO.sfera.material.map.dispose(); }
+  const g = new THREE.SphereGeometry(50, 96, 48); g.scale(-1, 1, 1);
+  PANO.sfera = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ map: t, toneMapped: false })); PANO.sfera.rotation.y = p.giro || 0; PANO.scena.add(PANO.sfera);
+  PANO.prima = { p: pos.clone(), yaw, pitch };
+  PANO.attivo = true; stato = 'pano'; vel.set(0, 0); joy.x = joy.y = 0; mostraEtichetta(null);
+  for (const id of ['joy', 'btnSfoglia', 'btnVista']) $(id).hidden = true;
+  $('btnChiudiVista').hidden = false;
+  piccola('Vista HD: trascina per guardarti intorno'); setTimeout(() => piccola(''), 2600); sporco = true;
+}
+function chiudiPanorama() {
+  if (!PANO.attivo) return; PANO.attivo = false; stato = 'libero';
+  if (PANO.prima) { pos.copy(PANO.prima.p); yaw = PANO.prima.yaw; pitch = PANO.prima.pitch; }
+  $('joy').hidden = false; $('btnSfoglia').hidden = false; $('btnChiudiVista').hidden = true; PANO.vicino = null; sporco = true;
+}
+async function scattaFoto() {
+  const prima = pr, w = innerWidth, h = innerHeight; piccola('Scatto la foto…'); await new Promise(r => setTimeout(r, 30));
+  renderer.setPixelRatio(Math.min(3, prima * 2)); renderer.setSize(w, h, false); if (PP) PP.comp.setSize(w, h, false);
+  disegna(0); const url = canvas.toDataURL('image/jpeg', 0.93);
+  renderer.setPixelRatio(prima); renderer.setSize(w, h, false); if (PP) PP.comp.setSize(w, h, false); sporco = true;
+  const a = document.createElement('a'); a.href = url; a.download = 'tutto-f1-negozio-dei-poster.jpg'; document.body.appendChild(a); a.click(); a.remove();
+  piccola('Foto salvata'); setTimeout(() => piccola(''), 2000);
+}
+function avviaQualita() {
+  const hd = $('btnHD'); hd.hidden = false; hd.classList.toggle('attivo', ALTA); hd.title = ALTA ? 'Qualità alta accesa' : 'Qualità alta spenta';
+  hd.onclick = () => { try { localStorage.setItem('tf1_qualita', ALTA ? 'bassa' : 'alta'); } catch (e) { } const u = new URL(location.href); u.searchParams.delete('q'); location.href = u.toString(); };
+  $('btnFoto').hidden = false; $('btnFoto').onclick = scattaFoto;
+  $('btnVista').onclick = () => { if (PANO.vicino) apriPanorama(PANO.vicino); };
+  $('btnChiudiVista').onclick = chiudiPanorama;
+  $('btnLuce').hidden = false; $('btnLuce').onclick = cambiaLuce;
+  setInterval(controllaPanorami, 400);
+  preparaEffetti();
+}
+
+async function avvia() {
+  try {
+    avanz(3, 'Caratteri…');
+    await Promise.race([Promise.all(['700 40px "Barlow Condensed"', '600 40px "Barlow Condensed"', '400 20px "Barlow"', '500 20px "Barlow"', 'italic 20px "Source Serif 4"'].map(f => document.fonts.load(f))), new Promise(r => setTimeout(r, 4000))]);
+    avanz(5, 'Chiave dell\'archivio…');
+    await chiediChiave();
+    avanz(8, 'L\'elenco dei poster…');
+    CONT = await caricaJSON('./dati.jsonx');
+    CATALOGO = CONT.poster; for (const p of CATALOGO) PER_ID[p.id] = p;
+    avanz(10, 'La bottega…');
+    await costruisciSala(k => avanz(10 + k * 55));
+    avanz(66, 'I poster alle pareti…');
+    await vestiCornici(k => avanz(66 + k * 22));
+    areeEspositori();
+    avanz(90, 'Cassa e piante…'); await modelli();
+    avanz(96, 'Luce…'); await pausa();
+    dimensiona(); applicaLuce(); davanti();
+    camera.position.copy(pos); camera.rotation.set(pitch, yaw, 0, 'YXZ');
+    renderer.compile(scene, camera); renderer.render(scene, camera);
+    avanz(100, 'Pronto'); $('carica').classList.add('via');
+    stato === 'carica' && davanti();
+    avviaQualita();
+    window.negozioPronto = true;
+  } catch (e) {
+    console.error(e); $('errore').style.display = 'flex'; $('errore').textContent = 'Errore nel caricamento del negozio: ' + e.message;
+  }
+}
+if (!PROVA) requestAnimationFrame(ciclo);
+avvia();
+window.negozio = {
+  get stato() { return stato; }, get momento() { return MOMENTO; }, get posizione() { return [pos.x, pos.y, pos.z, yaw, pitch]; },
+  passo(n = 1, dt = 1 / 30) { for (let k = 0; k < n; k++) aggiorna(dt); disegna(dt); sporco = false; },
+  dentro() { $('btnEntra').hidden = true; pos.set(0, OCCHI, 3.6); yaw = 0; pitch = -0.02; entraLibero(false); nascondiSugg(); },
+  metti(x, z, y, p) { pos.set(x, OCCHI, z); yaw = y; pitch = p || 0; sporco = true; },
+  luce: async m => { if (m !== MOMENTO) await cambiaLuce(); }, apriSfoglia, chiudiSfoglia, apriDaCornice, chiudiPoster,
+  apriPanorama: id => apriPanorama(DATI.panorami.find(p => p.id === id)), chiudiPanorama, get alta() { return ALTA; }, get effetti() { return !!PP; }
+};
+</script>
+</body>
+</html>
