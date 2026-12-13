@@ -1,0 +1,62 @@
+[
+ {
+  "nome": "s1_ingresso",
+  "js": [
+   "museo.apriSubito(0)",
+   "museo.guarda(5, 14, 20, 1.5, 14)"
+  ],
+  "attendi": "museo.arrivate >= 0",
+  "passi": 3
+ },
+ {
+  "nome": "s1_podio",
+  "js": [
+   "museo.guarda(18.5, 18, 18.5, 2.2, 27.5)"
+  ],
+  "passi": 3
+ },
+ {
+  "nome": "s1_schermo",
+  "js": [
+   "museo.guarda(18.5, 9, 18.5, 2.0, 0)"
+  ],
+  "passi": 3
+ },
+ {
+  "nome": "s1_angolo",
+  "js": [
+   "museo.guarda(24, 20, 34, 1.0, 27)"
+  ],
+  "passi": 3
+ },
+ {
+  "nome": "s1_alto",
+  "js": [
+   "museo.alto(18.5, 9.0, 14, 0, -1.2)"
+  ],
+  "passi": 3
+ },
+ {
+  "nome": "s2_studio",
+  "js": [
+   "museo.chiediLivello(1)",
+   "museo.guarda(60, 10, 62, 1.2, 1)"
+  ],
+  "attendi": "museo.LIVELLO_PRONTO.L1 === true",
+  "passi": 3
+ },
+ {
+  "nome": "s2_box",
+  "js": [
+   "museo.guarda(56, 18, 55, 1.0, 27)"
+  ],
+  "passi": 3
+ },
+ {
+  "nome": "s2_alto",
+  "js": [
+   "museo.alto(56, 9.0, 14, 0, -1.2)"
+  ],
+  "passi": 3
+ }
+]

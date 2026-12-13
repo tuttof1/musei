@@ -1,0 +1,30 @@
+[
+ {
+  "file": "pano_s1_ingresso.webp",
+  "x": 6.5,
+  "z": 14,
+  "giro": -1.5707963267948966,
+  "nome": "Ingresso"
+ },
+ {
+  "file": "pano_s1_podio.webp",
+  "x": 20,
+  "z": 23,
+  "giro": -1.5707963267948966,
+  "nome": "Il podio"
+ },
+ {
+  "file": "pano_s2_box.webp",
+  "x": 57.6,
+  "z": 21,
+  "giro": -1.5707963267948966,
+  "nome": "L'angolo box"
+ },
+ {
+  "file": "pano_s2_studio.webp",
+  "x": 60,
+  "z": 6,
+  "giro": -1.5707963267948966,
+  "nome": "Lo studio di Murray"
+ }
+]
