@@ -1,0 +1,10 @@
+[
+ {"nome": "01_ingresso", "js": ["museo.apriSubito(0)"], "attendi": "window.saleTuttePronte === true", "passi": 3},
+ {"nome": "02_vetrina", "js": ["museo.guarda(20, 6.5, 20, 1.2, 1.3)"], "passi": 2},
+ {"nome": "03_salotto", "js": ["museo.guarda(10, 9, 3.4, 0.6, 3.6)"], "passi": 2},
+ {"nome": "04_stendardo", "js": ["museo.guarda(20, 11, 13.5, 5.3, 5.2)"], "passi": 2},
+ {"nome": "05_motore", "js": ["museo.guarda(60, 6.5, 60, 1.0, 1.5)"], "passi": 2},
+ {"nome": "06_s3", "js": ["museo.guarda(103, 19, 100, 1.0, 22.7)"], "passi": 2},
+ {"nome": "07_s3albo", "js": ["museo.guarda(105, 12, 120, 2.5, 12)"], "passi": 2},
+ {"nome": "08_ostacolo", "js": ["console.error('OST', JSON.stringify(museo.sistema(20, 1.4, 0)), JSON.stringify(museo.sistema(9, 2.3, 0)))", "museo.vaiGuida(2)", "museo.salta(9)"], "passi": 2}
+]

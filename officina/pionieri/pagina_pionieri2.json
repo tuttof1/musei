@@ -1,0 +1,40 @@
+{
+ "titolo": "Museo dei Pionieri",
+ "accento": "#c8a24e",
+ "titolo_carica": "SALA D'ONORE · I PIONIERI",
+ "righe": [
+  "#9b1b14",
+  "#1e4d2b",
+  "#7b7f84",
+  "#c8a24e"
+ ],
+ "qualita": {
+  "opzioni": {
+   "guadagno_arredo": 1.3,
+   "forza_riflesso": 0.35,
+   "file_foto": "pionieri"
+  },
+  "pbr": {
+   "pav": {
+    "diff": "/home/claude/lavoro/ph/tex/herringbone_parquet/diff.jpg",
+    "nor": "/home/claude/lavoro/ph/tex/herringbone_parquet/nor.jpg",
+    "rough": "/home/claude/lavoro/ph/tex/herringbone_parquet/rough.jpg",
+    "rip": 0.4,
+    "tinta": "#c8b6a6",
+    "rilievo": 0.6,
+    "ruvido": 0.8,
+    "px": 2048
+   },
+   "muro": {
+    "diff": "/home/claude/musei/officina/ph/pronte/pbr_muro.webp",
+    "rip": 0.4,
+    "px": 1024
+   },
+   "legno": {
+    "diff": "/home/claude/lavoro/ph/tex/black_walnut_veneer_01/diff.jpg",
+    "rip": 0.5,
+    "px": 1024
+   }
+  }
+ }
+}

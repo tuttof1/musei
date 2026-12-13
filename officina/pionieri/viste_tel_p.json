@@ -1,0 +1,5 @@
+[
+ {"nome": "01_ingresso", "js": ["museo.apriSubito(0)"], "attendi": "window.saleTuttePronte === true", "passi": 3},
+ {"nome": "02_salotto", "js": ["museo.guarda(9, 8, 3.4, 0.6, 3.6)"], "passi": 2},
+ {"nome": "03_guida", "js": ["museo.vaiGuida(5)", "museo.salta(10)"], "passi": 2}
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "rotonda1",
+  "x": 12.0,
+  "z": 12.0,
+  "file": "pano_rotonda1.webp",
+  "giro": -1.5707963267948966,
+  "nome": "Sala 1 · la rotonda"
+ },
+ {
+  "id": "vetrine1",
+  "x": 20.0,
+  "z": 5.6,
+  "file": "pano_vetrine1.webp",
+  "giro": -1.5707963267948966,
+  "nome": "Sala 1 · le vetrine"
+ },
+ {
+  "id": "rotonda2",
+  "x": 52.0,
+  "z": 12.0,
+  "file": "pano_rotonda2.webp",
+  "giro": -1.5707963267948966,
+  "nome": "Sala 2 · la rotonda"
+ },
+ {
+  "id": "motore2",
+  "x": 60.0,
+  "z": 5.6,
+  "file": "pano_motore2.webp",
+  "giro": -1.5707963267948966,
+  "nome": "Sala 2 · il motore in linea"
+ },
+ {
+  "id": "rotonda3",
+  "x": 92.0,
+  "z": 12.0,
+  "file": "pano_rotonda3.webp",
+  "giro": -1.5707963267948966,
+  "nome": "Sala 3 · la rotonda"
+ },
+ {
+  "id": "albo3",
+  "x": 112.0,
+  "z": 12.0,
+  "file": "pano_albo3.webp",
+  "giro": -1.5707963267948966,
+  "nome": "Sala 3 · l'albo d'oro"
+ }
+]

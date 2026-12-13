@@ -1,0 +1,6 @@
+[
+ {"nome": "01_ingresso", "js": ["museo.apriSubito(0)"], "attendi": "window.saleTuttePronte === true", "passi": 3},
+ {"nome": "02_vicino", "js": ["museo.metti(12.5, 12.5, -1.57, 0)", "museo.salta(1)"], "attendi": "!document.getElementById('btnVista').hidden", "passi": 2},
+ {"nome": "03_vista", "js": ["museo.apriPanorama('rotonda1')"], "attendi": "museo.pano === true", "passi": 4},
+ {"nome": "04_chiusa", "js": ["museo.chiudiPanorama()"], "passi": 2}
+]
