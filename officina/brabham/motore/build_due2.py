@@ -80,7 +80,14 @@ pano = os.path.join(cotte, 'panorami.json')
 if os.path.exists(pano):
     DATI['panorami'] = json.load(open(pano))
     for p in DATI['panorami']:
-        Image.open(os.path.join(cotte, 'pano', p['file'].replace('.webp', '.png'))).convert('RGB').save(os.path.join(out, p['file']), quality=88, method=6)
+        im = Image.open(os.path.join(cotte, 'pano', p['file'].replace('.webp', '.png'))).convert('RGB')
+        g = float(os.environ.get('PANO_GUADAGNO', '1'))   # il legno scuro esce più buio che nel sito: si schiarisce (in luce lineare, spalla morbida)
+        if g != 1:
+            a = np.asarray(im, np.float32) / 255; a = np.where(a <= 0.04045, a / 12.92, ((a + 0.055) / 1.055) ** 2.4) * g
+            a = a / (1 + np.maximum(a - 0.8, 0) * 0.6)
+            a = np.clip(np.where(a <= 0.0031308, a * 12.92, 1.055 * np.power(np.clip(a, 0, None), 1 / 2.4) - 0.055), 0, 1)
+            im = Image.fromarray((a * 255 + 0.5).astype(np.uint8))
+        im.save(os.path.join(out, p['file']), quality=88, method=6)
 # 5. pagina
 DATI['qualita'] = True
 DATI['arredo'] = [os.path.exists(os.path.join(cotte, 'L%d_arredo.glb' % k)) for k in range(len(DATI['sale']))]

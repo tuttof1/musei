@@ -1,0 +1,1 @@
+[{"nome": "tel_ingresso", "js": ["museo.apriSubito(0)"], "passi": 3}, {"nome": "tel_joystick", "js": ["museo.joy(0,1)", "museo.salta(2.5)", "museo.joy(0,0)", "museo.salta(0.5)"], "passi": 3}, {"nome": "tel_guida1", "js": ["museo.vaiGuida(1)", "museo.salta(7)"], "passi": 3}, {"nome": "tel_guida5", "js": ["museo.vaiGuida(6)", "museo.salta(9)"], "passi": 3}]

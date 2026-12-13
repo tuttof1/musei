@@ -1,0 +1,30 @@
+[
+ {
+  "file": "pano_s1_ingresso.webp",
+  "x": 6.5,
+  "z": 14,
+  "giro": -1.5707963267948966,
+  "nome": "Ingresso"
+ },
+ {
+  "file": "pano_s1_podio.webp",
+  "x": 36,
+  "z": 22.5,
+  "giro": -1.5707963267948966,
+  "nome": "Il podio"
+ },
+ {
+  "file": "pano_s2_box.webp",
+  "x": 62,
+  "z": 19.5,
+  "giro": -1.5707963267948966,
+  "nome": "L'angolo box"
+ },
+ {
+  "file": "pano_s2_p34.webp",
+  "x": 76,
+  "z": 7,
+  "giro": -1.5707963267948966,
+  "nome": "La sei ruote"
+ }
+]
