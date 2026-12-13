@@ -1,0 +1,137 @@
+{
+ "pbr": {
+  "pbr_pav_diff.webp": "/home/claude/lavoro/ph/mv_pbr_pav_diff.webp",
+  "pbr_pav_nor.webp": "/home/claude/lavoro/ph/mv_pbr_pav_nor.webp",
+  "pbr_pav_rough.webp": "/home/claude/lavoro/ph/mv_pbr_pav_rough.webp",
+  "pbr_muro.webp": "/home/claude/musei/officina/ph/pronte/pbr_muro.webp"
+ },
+ "esp": 0.38,
+ "qual": {
+  "rough_pav": 0.85,
+  "env_pav": 0.35,
+  "metri_pav": 1.2,
+  "metri_muro": 2.5,
+  "riflessi": 0.8,
+  "forza_riflesso": 0.4,
+  "guadagno_arredo": 1.25,
+  "nome_foto": "museo-mai-vincitrici",
+  "tinta_pav": 16777215
+ },
+ "panorami": [
+  {
+   "id": "s1a",
+   "x": 4.6,
+   "z": 17.0,
+   "file": "pano_s1a.webp",
+   "giro": -1.5707963267948966,
+   "nome": "Sala 1 · ingresso",
+   "livello": 0
+  },
+  {
+   "id": "s1b",
+   "x": 37.6,
+   "z": 21.6,
+   "file": "pano_s1b.webp",
+   "giro": -1.5707963267948966,
+   "nome": "Sala 1 · angolo d'epoca",
+   "livello": 0
+  },
+  {
+   "id": "s2a",
+   "x": 51.2,
+   "z": 17.0,
+   "file": "pano_s2a.webp",
+   "giro": -1.5707963267948966,
+   "nome": "Sala 2 · ingresso",
+   "livello": 1
+  },
+  {
+   "id": "s2b",
+   "x": 84.2,
+   "z": 21.6,
+   "file": "pano_s2b.webp",
+   "giro": -1.5707963267948966,
+   "nome": "Sala 2 · angolo d'epoca",
+   "livello": 1
+  },
+  {
+   "id": "s3a",
+   "x": 97.8,
+   "z": 17.0,
+   "file": "pano_s3a.webp",
+   "giro": -1.5707963267948966,
+   "nome": "Sala 3 · ingresso",
+   "livello": 2
+  },
+  {
+   "id": "s3b",
+   "x": 130.8,
+   "z": 21.6,
+   "file": "pano_s3b.webp",
+   "giro": -1.5707963267948966,
+   "nome": "Sala 3 · angolo d'epoca",
+   "livello": 2
+  },
+  {
+   "id": "s4a",
+   "x": 144.4,
+   "z": 17.0,
+   "file": "pano_s4a.webp",
+   "giro": -1.5707963267948966,
+   "nome": "Sala 4 · ingresso",
+   "livello": 3
+  },
+  {
+   "id": "s4b",
+   "x": 177.4,
+   "z": 21.6,
+   "file": "pano_s4b.webp",
+   "giro": -1.5707963267948966,
+   "nome": "Sala 4 · angolo d'epoca",
+   "livello": 3
+  },
+  {
+   "id": "s5a",
+   "x": 191.0,
+   "z": 17.0,
+   "file": "pano_s5a.webp",
+   "giro": -1.5707963267948966,
+   "nome": "Sala 5 · ingresso",
+   "livello": 4
+  },
+  {
+   "id": "s5b",
+   "x": 224.0,
+   "z": 21.6,
+   "file": "pano_s5b.webp",
+   "giro": -1.5707963267948966,
+   "nome": "Sala 5 · angolo d'epoca",
+   "livello": 4
+  },
+  {
+   "id": "s6a",
+   "x": 237.6,
+   "z": 17.0,
+   "file": "pano_s6a.webp",
+   "giro": -1.5707963267948966,
+   "nome": "Sala 6 · ingresso",
+   "livello": 5
+  },
+  {
+   "id": "s6b",
+   "x": 270.6,
+   "z": 21.6,
+   "file": "pano_s6b.webp",
+   "giro": -1.5707963267948966,
+   "nome": "Sala 6 · angolo d'epoca",
+   "livello": 5
+  }
+ ],
+ "schermo": [],
+ "sostituzioni": [
+  [
+   "La luce delle sale è calcolata in Blender (Cycles, 64 campioni).</p>",
+   "La luce delle sale è calcolata in Blender (Cycles, 128 campioni, mappe 2048 pulite con OpenImageDenoise).</p><p><b>Arredo d\\'epoca, stendardi, lavagne, pannelli e schermi</b>: Tutto F1, con i dati veri delle squadre. <b>Parquet di rovere (Oak Wood Planks di Dimitrios Savva), intonaco, attrezzi, carrelli, divani, tavoli, portatili, televisori, sgabelli e piante</b>: Poly Haven (polyhaven.com), licenza CC0.</p>"
+  ]
+ ]
+}

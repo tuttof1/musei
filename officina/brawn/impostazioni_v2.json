@@ -1,0 +1,54 @@
+{
+ "pbr": {
+  "pbr_pav_diff.webp": "/home/claude/musei/officina/ph/pronte/pbr_pav_diff.webp",
+  "pbr_pav_nor.webp": "/home/claude/musei/officina/ph/pronte/pbr_pav_nor.webp",
+  "pbr_pav_rough.webp": "/home/claude/musei/officina/ph/pronte/pbr_pav_rough.webp",
+  "pbr_muro.webp": "/home/claude/musei/officina/ph/pronte/pbr_muro.webp"
+ },
+ "esp": 0.175,
+ "qual": {
+  "rough_pav": 0.5,
+  "env_pav": 0.6,
+  "metri_pav": 3,
+  "metri_muro": 2.5,
+  "riflessi": 0.85,
+  "forza_riflesso": 0.5,
+  "guadagno_arredo": 1.25,
+  "nome_foto": "museo-brawn-gp",
+  "pareti_senza_trama": [
+   "e6ff1f",
+   "ccf205"
+  ]
+ },
+ "panorami": [
+  {
+   "id": "ingresso",
+   "x": 15.3,
+   "z": 11.8,
+   "file": "pano_ingresso.webp",
+   "giro": -1.5707963267948966,
+   "nome": "Ingresso",
+   "livello": 0
+  },
+  {
+   "id": "galleria",
+   "x": 4.4,
+   "z": 6.2,
+   "file": "pano_galleria.webp",
+   "giro": -1.5707963267948966,
+   "nome": "La galleria",
+   "livello": 0
+  }
+ ],
+ "schermo": [],
+ "sostituzioni": [
+  [
+   "La luce è calcolata in Blender (Cycles, 64 campioni).</p>",
+   "La luce è calcolata in Blender (Cycles, 128 campioni, mappe 2048 pulite con OpenImageDenoise).</p><p><b>Arredo, stendardi, lavagna e schermo</b>: Tutto F1, con dati veri (Jolpica-F1, stagione 2009). <b>Materiali di pavimento e pareti, attrezzi, carrello e piante</b>: Poly Haven (polyhaven.com), licenza CC0.</p>"
+  ]
+ ],
+ "copia": [
+  "/home/claude/lavoro/cottura/brawn/pano_ingresso.webp",
+  "/home/claude/lavoro/cottura/brawn/pano_galleria.webp"
+ ]
+}
