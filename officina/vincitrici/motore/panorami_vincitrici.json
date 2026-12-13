@@ -1,0 +1,5 @@
+[{"id":"atrio","livello":0,"x":28.0,"z":32.0,"y":1.65,"file":"pano_atrio.webp","giro":-1.5707963267948966,"nome":"Atrio"},
+ {"id":"podio","livello":0,"x":12.0,"z":17.0,"y":1.65,"file":"pano_podio.webp","giro":-1.5707963267948966,"nome":"Il podio delle vincitrici"},
+ {"id":"p1","livello":1,"x":12.0,"z":22.0,"y":9.05,"file":"pano_p1.webp","giro":-1.5707963267948966,"nome":"Primo piano"},
+ {"id":"p2","livello":2,"x":28.0,"z":8.0,"y":16.45,"file":"pano_p2.webp","giro":-1.5707963267948966,"nome":"Secondo piano"},
+ {"id":"p3","livello":3,"x":28.0,"z":36.0,"y":23.85,"file":"pano_p3.webp","giro":-1.5707963267948966,"nome":"Terzo piano"}]
