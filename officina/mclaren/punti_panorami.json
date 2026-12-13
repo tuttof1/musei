@@ -1,0 +1,56 @@
+[
+ {
+  "id": "s1_ingresso",
+  "sala": "s1",
+  "x": -4.35,
+  "z": 13.46,
+  "file": "pano_s1_ingresso.webp",
+  "giro": -1.5707963267948966,
+  "nome": "Sala 1 · ingresso"
+ },
+ {
+  "id": "s1_box",
+  "sala": "s1",
+  "x": -9.87,
+  "z": -35.98,
+  "file": "pano_s1_box.webp",
+  "giro": -1.5707963267948966,
+  "nome": "Sala 1 · angolo box"
+ },
+ {
+  "id": "s2_sala",
+  "sala": "s2",
+  "x": -26.47,
+  "z": -48.35,
+  "file": "pano_s2_sala.webp",
+  "giro": -1.5707963267948966,
+  "nome": "Sala 2"
+ },
+ {
+  "id": "s2_podio",
+  "sala": "s2",
+  "x": -47.94,
+  "z": -75.31,
+  "file": "pano_s2_podio.webp",
+  "giro": -1.5707963267948966,
+  "nome": "Sala 2 · podio"
+ },
+ {
+  "id": "s3_sala",
+  "sala": "s3",
+  "x": -66.6,
+  "z": -78.55,
+  "file": "pano_s3_sala.webp",
+  "giro": -1.5707963267948966,
+  "nome": "Sala 3"
+ },
+ {
+  "id": "s3_box",
+  "sala": "s3",
+  "x": -99.77,
+  "z": -89.86,
+  "file": "pano_s3_box.webp",
+  "giro": -1.5707963267948966,
+  "nome": "Sala 3 · box"
+ }
+]

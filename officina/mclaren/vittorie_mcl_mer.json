@@ -1,0 +1,206 @@
+{
+ "mclaren": {
+  "vittorie": 202,
+  "prima": [
+   1972,
+   2,
+   "South African Grand Prix",
+   "Denny Hulme"
+  ],
+  "ultima": [
+   2026,
+   20,
+   "Brazilian Grand Prix",
+   "Lando Norris"
+  ],
+  "per_anno": {
+   "1972": 1,
+   "1973": 3,
+   "1974": 4,
+   "1975": 3,
+   "1976": 6,
+   "1977": 3,
+   "1981": 1,
+   "1982": 4,
+   "1983": 1,
+   "1984": 12,
+   "1985": 6,
+   "1986": 4,
+   "1987": 3,
+   "1988": 15,
+   "1989": 10,
+   "1990": 6,
+   "1991": 8,
+   "1992": 5,
+   "1993": 5,
+   "1997": 3,
+   "1998": 9,
+   "1999": 7,
+   "2000": 7,
+   "2001": 4,
+   "2002": 1,
+   "2003": 2,
+   "2004": 1,
+   "2005": 10,
+   "2007": 8,
+   "2008": 6,
+   "2009": 2,
+   "2010": 5,
+   "2011": 6,
+   "2012": 7,
+   "2021": 1,
+   "2024": 6,
+   "2025": 14,
+   "2026": 3
+  },
+  "piloti": [
+   [
+    "Ayrton Senna",
+    35
+   ],
+   [
+    "Alain Prost",
+    30
+   ],
+   [
+    "Lewis Hamilton",
+    21
+   ],
+   [
+    "Mika Häkkinen",
+    20
+   ],
+   [
+    "Lando Norris",
+    14
+   ],
+   [
+    "David Coulthard",
+    12
+   ],
+   [
+    "James Hunt",
+    9
+   ],
+   [
+    "Kimi Räikkönen",
+    9
+   ],
+   [
+    "Oscar Piastri",
+    9
+   ],
+   [
+    "Niki Lauda",
+    8
+   ],
+   [
+    "Jenson Button",
+    8
+   ],
+   [
+    "Emerson Fittipaldi",
+    5
+   ],
+   [
+    "John Watson",
+    4
+   ],
+   [
+    "Fernando Alonso",
+    4
+   ],
+   [
+    "Denny Hulme",
+    3
+   ],
+   [
+    "Gerhard Berger",
+    3
+   ],
+   [
+    "Juan Pablo Montoya",
+    3
+   ],
+   [
+    "Peter Revson",
+    2
+   ],
+   [
+    "Jochen Mass",
+    1
+   ],
+   [
+    "Heikki Kovalainen",
+    1
+   ],
+   [
+    "Daniel Ricciardo",
+    1
+   ]
+  ]
+ },
+ "mercedes": {
+  "vittorie": 144,
+  "prima": [
+   1954,
+   4,
+   "French Grand Prix",
+   "Juan Fangio"
+  ],
+  "ultima": [
+   2026,
+   22,
+   "Qatar Grand Prix",
+   "Andrea Kimi Antonelli"
+  ],
+  "per_anno": {
+   "1954": 4,
+   "1955": 5,
+   "2012": 1,
+   "2013": 3,
+   "2014": 16,
+   "2015": 16,
+   "2016": 19,
+   "2017": 12,
+   "2018": 11,
+   "2019": 15,
+   "2020": 13,
+   "2021": 9,
+   "2022": 1,
+   "2024": 4,
+   "2025": 2,
+   "2026": 13
+  },
+  "piloti": [
+   [
+    "Lewis Hamilton",
+    84
+   ],
+   [
+    "Nico Rosberg",
+    23
+   ],
+   [
+    "Valtteri Bottas",
+    10
+   ],
+   [
+    "Andrea Kimi Antonelli",
+    10
+   ],
+   [
+    "Juan Fangio",
+    8
+   ],
+   [
+    "George Russell",
+    8
+   ],
+   [
+    "Stirling Moss",
+    1
+   ]
+  ]
+ }
+}
