@@ -1,0 +1,6 @@
+[
+ {"nome": "01_dentro", "js": ["museo.dentro()"], "passi": 3},
+ {"nome": "02_vicino", "js": ["museo.metti(0, 5.0, 0, 0)", "museo.passo(1)"], "attendi": "!document.getElementById('btnVista').hidden", "passi": 2},
+ {"nome": "03_vista", "js": ["museo.apriPanorama('centro')"], "attendi": "museo.pano === true", "passi": 4},
+ {"nome": "04_chiusa", "js": ["museo.chiudiPanorama()"], "passi": 2}
+]

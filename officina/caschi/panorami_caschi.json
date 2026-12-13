@@ -1,0 +1,1 @@
+[{"id": "centro", "x": 0, "z": 5.5, "file": "pano_centro.webpx", "giro": -1.5707963267948966, "nome": "Il centro della sala"}, {"id": "sinistra", "x": -6.5, "z": -1.0, "file": "pano_sinistra.webpx", "giro": -1.5707963267948966, "nome": "Il lato sinistro"}, {"id": "destra", "x": 6.5, "z": -1.0, "file": "pano_destra.webpx", "giro": -1.5707963267948966, "nome": "Il lato destro"}]
