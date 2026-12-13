@@ -1,0 +1,3 @@
+[{"id":"ingresso","livello":0,"x":12.0,"z":21.0,"y":1.65,"file":"pano_ingresso.webp","giro":-1.5707963267948966,"nome":"Ingresso"},
+ {"id":"isole","livello":0,"x":28.0,"z":24.0,"y":1.65,"file":"pano_isole.webp","giro":-1.5707963267948966,"nome":"Le campioni R25 e R26"},
+ {"id":"soppalco","livello":1,"x":20.0,"z":7.0,"y":9.45,"file":"pano_soppalco.webp","giro":-1.5707963267948966,"nome":"Il soppalco"}]
