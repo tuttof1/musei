@@ -26,26 +26,43 @@ async function materialiVeri(k, m) {
 }
 
 // ---------------------------------------------------------------- disegni sulle superfici dell'arredo (stendardi, podio, fondale, lavagna dei box)
-const BLU_W = '#0b1f4a', AZZ_W = '#1f6fd1';
+const STI = DATI.stendardi || {}; const BLU_W = STI.fondo || '#0b1f4a', AZZ_W = STI.accento || '#1f6fd1', CHIARO_W = STI.chiaro || '#8fbaf2', FIRMA_W = STI.firma || 'WILLIAMS';
 const STENDARDI = [
   ['9', 'TITOLI COSTRUTTORI', ['1980 · 1981', '1986 · 1987', '1992 · 1993', '1994 · 1996', '1997']],
   ['7', 'TITOLI PILOTI', ['Jones 1980', 'Rosberg 1982', 'Piquet 1987', 'Mansell 1992', 'Prost 1993', 'Hill 1996', 'Villeneuve 1997']],
   ['114', 'VITTORIE', ['la prima', 'Silverstone 1979', 'con Regazzoni', '', "l'ultima", 'Barcellona 2012', 'con Maldonado']],
   ['1977', 'NASCE LA SQUADRA', ['Frank Williams', 'e Patrick Head', 'fondano la', 'Williams Grand Prix', 'Engineering']],
 ];
+const STENDARDI_SALE = {
+  s2: [['1996', 'DAMON HILL CAMPIONE DEL MONDO', ['8 vittorie', 'con la FW18', 'motore Renault V10']],
+       ['1997', 'JACQUES VILLENEUVE CAMPIONE', ['7 vittorie', 'con la FW19', 'motore Renault V10']],
+       ['2', 'TITOLI COSTRUTTORI', ['1996 · 1997', 'con Hill, Villeneuve', 'e Frentzen']],
+       ['10', 'VITTORIE CON BMW', ['2001 – 2004', 'Ralf Schumacher', 'Juan Pablo Montoya']]],
+  s3: [['SIR FRANK', 'WILLIAMS · 1942 – 2021', ['fondò la squadra', 'nel 1977', 'con Patrick Head']],
+       ['2012', "L'ULTIMA VITTORIA", ['Barcellona', 'con Pastor Maldonado']],
+       ['GROVE', 'LA CASA WILLIAMS', ['in Oxfordshire', 'dal 1996']],
+       ['2025', 'DI NUOVO SUL PODIO', ['Carlos Sainz', '3° a Baku', '3° in Qatar']]],
+  rb: [['6', 'TITOLI COSTRUTTORI', ['2010 · 2011', '2012 · 2013', '2022 · 2023']],
+       ['8', 'TITOLI PILOTI', ['Vettel', '2010 – 2013', 'Verstappen', '2021 – 2024']],
+       ['135', 'VITTORIE', ['la prima', 'Cina 2009', 'con Sebastian Vettel']],
+       ['21', 'SU 22 GARE', ['la stagione 2023', 'la più vincente', 'di sempre']]],
+};
 function disegnoArredo(nome) {
   // le facce dell'arredo arrivano dal glb: uv come nel glTF (in alto v = 0), quindi la trama non va capovolta
   const mk = (w, h, f) => { const t = testo(w, h, f); t.flipY = false; return t; };
   if (nome.startsWith('T_stendardo_')) {
-    const [num, tit, righe] = STENDARDI[+nome.slice(12)];
+    const parti = nome.slice(12).split('_');
+    const [num, tit, righe] = parti.length > 1 ? STENDARDI_SALE[parti[0]][+parti[1]] : STENDARDI[+parti[0]];
     return mk(640, 1480, (g, W, H) => {
       g.fillStyle = BLU_W; g.fillRect(0, 0, W, H);
       g.fillStyle = AZZ_W; g.fillRect(0, 0, W, 26); g.fillRect(0, H - 26, W, 26);
       g.fillStyle = '#ffffff'; g.fillRect(70, 130, 10, 150);
-      g.font = '700 ' + (num.length > 3 ? 190 : 250) + 'px "Barlow Condensed"'; g.fillStyle = '#ffffff'; g.textAlign = 'center'; g.fillText(num, W / 2, 520);
-      g.font = '700 58px "Barlow Condensed"'; g.fillStyle = '#8fbaf2'; a_capo_c(g, tit, W / 2, 640, W - 100, 64);
+      let fs = num.length > 3 ? 190 : 250; g.font = '700 ' + fs + 'px "Barlow Condensed"';
+      while (g.measureText(num).width > W - 90 && fs > 60) { fs -= 8; g.font = '700 ' + fs + 'px "Barlow Condensed"'; }
+      g.fillStyle = '#ffffff'; g.textAlign = 'center'; g.fillText(num, W / 2, 520);
+      g.font = '700 58px "Barlow Condensed"'; g.fillStyle = CHIARO_W; a_capo_c(g, tit, W / 2, 640, W - 100, 64);
       g.font = '500 46px "Barlow"'; g.fillStyle = '#ffffff'; righe.forEach((r, i) => g.fillText(r, W / 2, 860 + i * 70));
-      g.font = '600 30px "Barlow Condensed"'; g.fillStyle = '#8fbaf2'; g.letterSpacing = '6px'; g.fillText('WILLIAMS', W / 2, H - 80);
+      g.font = '600 30px "Barlow Condensed"'; g.fillStyle = CHIARO_W; g.letterSpacing = '6px'; g.fillText(FIRMA_W, W / 2, H - 80);
     });
   }
   if (nome.startsWith('T_podio_')) {
@@ -78,26 +95,52 @@ function a_capo_c(g, t, x, y, maxW, lh) {
 }
 
 // ---------------------------------------------------------------- schermo grande: le foto della sala, una ogni 8 secondi
-const SCHERMO = { tex: null, i: 0, foto: [], c: null };
-function schermoFoto() {
+const SCHERMI = {};
+const TITOLI_SCHERMO = DATI.titoli_schermo || {};
+function schermoFoto(k) {
+  if (SCHERMI[k]) return SCHERMI[k];
+  const tit = TITOLI_SCHERMO[k] || 'WILLIAMS';
   const c = cnv(1280, 720), g = c.getContext('2d');
   g.fillStyle = '#05070c'; g.fillRect(0, 0, 1280, 720);
-  g.fillStyle = '#ffffff'; g.font = '700 96px "Barlow Condensed"'; g.textAlign = 'center'; g.fillText('WILLIAMS · 1979 – 1993', 640, 380);
-  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.flipY = false; SCHERMO.tex = t; SCHERMO.c = c;
-  const lista = DATI.schermo || [];
+  g.fillStyle = '#ffffff'; g.font = '700 96px "Barlow Condensed"'; g.textAlign = 'center'; g.fillText(tit, 640, 380);
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.flipY = false; SCHERMI[k] = t;
+  const lista = (DATI.schermo && (Array.isArray(DATI.schermo) ? DATI.schermo : DATI.schermo[k])) || [];
   Promise.all(lista.map(f => new Promise(ok => { const im = new Image(); im.onload = () => ok(im); im.onerror = () => ok(null); im.src = './' + f; }))).then(ims => {
-    SCHERMO.foto = ims.filter(Boolean); if (!SCHERMO.foto.length) return;
+    const foto = ims.filter(Boolean); if (!foto.length) return; let i = 0;
     const gira = () => {
-      const im = SCHERMO.foto[SCHERMO.i++ % SCHERMO.foto.length];
+      const im = foto[i++ % foto.length];
       const s = Math.max(1280 / im.width, 720 / im.height), w = im.width * s, h = im.height * s;
       g.fillStyle = '#000'; g.fillRect(0, 0, 1280, 720); g.drawImage(im, (1280 - w) / 2, (720 - h) / 2, w, h);
       const gr = g.createLinearGradient(0, 560, 0, 720); gr.addColorStop(0, 'rgba(5,10,30,0)'); gr.addColorStop(1, 'rgba(5,10,30,.85)'); g.fillStyle = gr; g.fillRect(0, 560, 1280, 160);
-      g.fillStyle = '#ffffff'; g.font = '700 44px "Barlow Condensed"'; g.textAlign = 'left'; g.letterSpacing = '4px'; g.fillText('WILLIAMS · 1979 – 1993', 40, 686); g.letterSpacing = '0px';
+      g.fillStyle = '#ffffff'; g.font = '700 44px "Barlow Condensed"'; g.textAlign = 'left'; g.letterSpacing = '4px'; g.fillText(tit, 40, 686); g.letterSpacing = '0px';
       t.needsUpdate = true; sporco = true;
     };
     gira(); setInterval(gira, 8000);
   });
   return t;
+}
+// monitor dei tempi sul muretto e schermi del simulatore (disegnati, non cambiano)
+let TEX_TEMPI = null, TEX_PISTA = null;
+function schermoTempi() {
+  if (TEX_TEMPI) return TEX_TEMPI;
+  const c = cnv(560, 340), g = c.getContext('2d');
+  g.fillStyle = '#040810'; g.fillRect(0, 0, 560, 340);
+  g.fillStyle = '#1f6fd1'; g.fillRect(0, 0, 560, 44); g.fillStyle = '#fff'; g.font = '700 30px "Barlow Condensed"'; g.fillText('GIRO 41 / 58', 18, 32);
+  const r = [['1', 'WIL', '1:21.834', '#ffd12e'], ['2', '+2.4', '1:22.102', '#ffffff'], ['3', '+5.1', '1:22.230', '#ffffff'], ['4', '+9.8', '1:22.611', '#ffffff'], ['5', '+12.3', '1:22.904', '#ffffff']];
+  g.font = '600 34px "Barlow Condensed"';
+  r.forEach(([p, n, t, col], i) => { g.fillStyle = i % 2 ? '#0a1222' : '#0d1830'; g.fillRect(0, 50 + i * 56, 560, 54); g.fillStyle = col; g.fillText(p, 18, 88 + i * 56); g.fillText(n, 70, 88 + i * 56); g.fillStyle = '#7fe08a'; g.fillText(t, 380, 88 + i * 56); });
+  TEX_TEMPI = new THREE.CanvasTexture(c); TEX_TEMPI.colorSpace = THREE.SRGBColorSpace; TEX_TEMPI.flipY = false; return TEX_TEMPI;
+}
+function schermoPista() {
+  if (TEX_PISTA) return TEX_PISTA;
+  const c = cnv(640, 360), g = c.getContext('2d');
+  const cielo = g.createLinearGradient(0, 0, 0, 170); cielo.addColorStop(0, '#5b8fd6'); cielo.addColorStop(1, '#bcd6f2'); g.fillStyle = cielo; g.fillRect(0, 0, 640, 170);
+  g.fillStyle = '#3f7d3a'; g.fillRect(0, 170, 640, 190);
+  g.fillStyle = '#4a4d52'; g.beginPath(); g.moveTo(300, 170); g.lineTo(340, 170); g.lineTo(600, 360); g.lineTo(40, 360); g.closePath(); g.fill();
+  for (let i = 0; i < 9; i++) { const y0 = 170 + i * 22, y1 = y0 + 11; const a = (y0 - 170) / 190, b = (y1 - 170) / 190;
+    g.fillStyle = i % 2 ? '#ffffff' : '#d11'; g.beginPath(); g.moveTo(300 - a * 260, y0); g.lineTo(300 - b * 260, y1); g.lineTo(300 - b * 260 - 18 * b, y1); g.lineTo(300 - a * 260 - 18 * a, y0); g.fill(); }
+  g.fillStyle = '#0a0a0a'; g.fillRect(250, 300, 140, 60); g.fillStyle = '#7fe08a'; g.font = '700 28px "Barlow Condensed"'; g.textAlign = 'center'; g.fillText('287 km/h', 320, 340);
+  TEX_PISTA = new THREE.CanvasTexture(c); TEX_PISTA.colorSpace = THREE.SRGBColorSpace; TEX_PISTA.flipY = false; return TEX_PISTA;
 }
 
 function senzaVuoti(o) { for (const k of Object.keys(o)) if (o[k] === undefined || o[k] === null) delete o[k]; return o; }
@@ -120,11 +163,18 @@ async function arredoSala(k) {
               lightMap: lm, lightMapIntensity: LUCE * GUADAGNO_ARREDO, envMapIntensity: 0.6, alphaTest: om.alphaTest, side: om.side }), k);
       if (om.normalMap) m.normalScale.copy(om.normalScale);
     } else if (n.startsWith('V_')) { m = vetro; o.renderOrder = 2; o.userData.noRay = true; }
-    else if (n.startsWith('S_')) { m = new THREE.MeshBasicMaterial({ map: SCHERMO.tex || schermoFoto() }); }
+    else if (n.startsWith('S_')) { m = new THREE.MeshBasicMaterial({ map: n.startsWith('S_tempi') ? schermoTempi() : n.startsWith('S_pista') ? schermoPista() : schermoFoto(k) }); }
     else { m = om; m.metalness = Math.min(0.5, m.metalness); m.envMapIntensity = 1.0; matSala[k].push(m); }
     cache[n] = m; o.material = m;
   }
   g.scene.traverse(o => { if (o.isMesh) o.userData.arredo = true; });
+  // pezzi da girare sul posto (es. il simulatore, perché dal corridoio si vedano gli schermi accesi)
+  for (const R of ((DATI.gira_arredo || {})[k] || [])) {
+    const perno = new THREE.Group(); perno.position.set(R.x, 0, R.z); g.scene.add(perno); g.scene.updateMatrixWorld(true);
+    const da = []; g.scene.traverse(o => { if (o !== perno && o.name && o.name.startsWith(R.prefisso) && !(o.parent && o.parent.name && o.parent.name.startsWith(R.prefisso))) da.push(o); });
+    for (const o of da) perno.attach(o);
+    perno.rotation.y = R.ang;
+  }
   sala.add(g.scene);
 }
 
@@ -243,14 +293,14 @@ async function apriPanorama(p) {
   PANO.sfera = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ map: t, toneMapped: false }));
   PANO.sfera.rotation.y = p.giro || 0;
   PANO.scena.add(PANO.sfera);
-  PANO.attivo = true; PANO.dove = { stato }; stato = 'pano';
+  PANO.attivo = true; PANO.dove = { stato }; stato = 'pano'; document.body.classList.add('pano');
   $('joy').hidden = true; $('btnGuida').hidden = true; $('btnVista').hidden = true; $('btnChiudiVista').hidden = false;
   piccola('Vista HD: trascina per guardarti intorno'); setTimeout(() => piccola(''), 2600);
   sporco = true;
 }
 function chiudiPanorama() {
   if (!PANO.attivo) return;
-  PANO.attivo = false; stato = 'libero';
+  PANO.attivo = false; stato = 'libero'; document.body.classList.remove('pano');
   $('joy').hidden = false; $('btnGuida').hidden = false; $('btnChiudiVista').hidden = true; PANO.vicino = null;
   sporco = true;
 }

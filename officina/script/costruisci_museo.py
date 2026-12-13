@@ -48,14 +48,21 @@ else:
     D['pannelli'] = {}
     foto = [n for n in fp if n.startswith('ax_20')]
 D['mb'] = {i: auto[i] for i in ids}; D['giro'] = {}; D['scala'] = {}
-QUALITA = os.environ.get('QUALITA') == '1' and M == 'williams'
+QUALITA = os.environ.get('QUALITA') == '1'
 if QUALITA:
     cot = os.environ.get('COTTURA', L + f'cottura/{M}')
-    D['qualita'] = True; D['pbr'] = {'s1': True}; D['arredo'] = {'s1': True}
-    D['ostacoli'] = json.load(open(cot + '/s1_ostacoli.json'))
+    SQ = [k for k in ('s1', 's2', 's3') if os.path.exists(f'{cot}/{k}_ostacoli.json')]
+    D['qualita'] = True; D['pbr'] = {k: True for k in SQ}; D['arredo'] = {k: True for k in SQ}
+    D['ostacoli'] = sum((json.load(open(f'{cot}/{k}_ostacoli.json')) for k in SQ), [])
     D['colori']['guadagno_arredo'] = float(os.environ.get('GARR', '1.3')); D['colori']['forza_riflesso'] = float(os.environ.get('FRIF', '0.55'))
-    D['schermo'] = sorted(os.path.basename(f) for f in glob.glob(L + 'foto_pronte/williams/*.webp') if re.search(r'_(b6_|ax_198|ax_199[0-3]|rc_|ap_)', os.path.basename(f)))
-    pan = L + 'panorami/williams_v4/panorami.json'
+    D['stendardi'] = {'fondo': '#0a1030', 'accento': '#d8102f', 'chiaro': '#ffc906', 'firma': 'RED BULL RACING'} if M == 'redbull' else {}
+    D['gira_arredo'] = {'s3': [{'prefisso': 'sim_', 'x': -7.0, 'z': -77.0, 'ang': 3.14159265}]} if M == 'williams' else {}
+    D['titoli_schermo'] = {'s1': 'WILLIAMS · 1979 – 1993', 's2': 'WILLIAMS · 1994 – 2005', 's3': 'WILLIAMS · 2006 – 2026'} if M == 'williams' else {'s1': 'RED BULL RACING'}
+    FW = sorted(os.path.basename(f) for f in glob.glob(L + 'foto_pronte/williams/*.webp'))
+    D['schermo'] = {'s1': [f for f in FW if re.search(r'_(b6_|ax_198|ax_199[0-3]|rc_s18a|ap_|s2_patrese|s2_reutemann)', f)],
+                    's2': [f for f in FW if re.search(r'_(ax_199[4-9]|b7_hilld|b7_villeneuvej|b7_button|s2_frentzen|s3_coulthard)', f)],
+                    's3': [f for f in FW if re.search(r'_(b7_rosbergn|s3_massa|rc_s18b)', f)]}
+    pan = os.environ.get('PANORAMI', L + 'panorami/williams_v4/panorami.json')
     D['panorami'] = json.load(open(pan)) if os.path.exists(pan) else []
 dati = 'const DATI = ' + json.dumps(D, ensure_ascii=False, separators=(',', ':')) + ';'
 # --------------------------------------------------------------- crediti delle foto
@@ -108,7 +115,7 @@ if QUALITA:
     CSS = ('#btnHD b{font-family:"Barlow Condensed";font-weight:700;font-size:15px;letter-spacing:.04em}'
            '#btnVista{left:50%;transform:translateX(-50%);bottom:calc(34px + var(--sa-b));background:var(--inchiostro);color:#fff;border-color:var(--inchiostro)}'
            '#btnChiudiVista{left:calc(12px + var(--sa-l));top:calc(64px + var(--sa-t));background:var(--inchiostro);color:#fff;border-color:var(--inchiostro)}'
-           '@media (max-width:640px){#btnVista{bottom:calc(158px + var(--sa-b))}}@media (max-width:440px){#btnFoto{display:none!important}}')
+           'body.pano #etichetta{display:none!important}@media (max-width:640px){#btnVista{bottom:calc(158px + var(--sa-b))}}@media (max-width:440px){#btnFoto{display:none!important}}')
     h = h.replace('</style>', CSS + '</style>', 1)
     BTN = ('<button class="tondo" id="btnFoto" aria-label="Scatta una foto" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></button>'
            '<button class="tondo" id="btnHD" aria-label="Qualità alta" hidden><b>HD</b></button>')

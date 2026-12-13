@@ -16,7 +16,18 @@ await pg.exposeFunction('pezzo', s => { pezzi.push(Buffer.from(s, 'base64')); })
 await pg.goto(`http://localhost:${port}/index.html?prova&pr=1&q=alta`);
 await pg.waitForFunction(() => window.museoPronto, null, { timeout: 240000 });
 await pg.evaluate(() => window.museo.apriSubito());
-await pg.waitForFunction(() => window.vettureCaricateS1, null, { timeout: 300000 });
+const SALA = (process.env.SALA ?? 's1').toUpperCase();
+await pg.waitForFunction(() => window.vettureCaricateS1 || window.vettureCaricate, null, { timeout: 400000 });
+if (process.env.DOVE) {
+  const [x, z] = process.env.DOVE.split(',').map(Number);
+  let ok = false;
+  for (let i = 0; i < 300 && !ok; i++) {
+    ok = await pg.evaluate(([x, z, S]) => { window.museo.metti(x, z, 0, 0); window.museo.passo(1); return !!window['vettureCaricate' + S]; }, [x, z, SALA]);
+    if (!ok) await pg.waitForTimeout(2000);
+    if (i % 15 === 0) console.log('attendo le vetture', SALA, i * 2, 's');
+  }
+  console.log('vetture', SALA, ok ? 'arrivate' : 'NON arrivate');
+}
 await pg.waitForTimeout(3000);
 const info = await pg.evaluate(async () => {
   const THREE = await import('three');

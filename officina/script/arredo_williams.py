@@ -240,10 +240,18 @@ def ruota_espo(M, x, z, ry):
     pezzo('ruota_gomma', M['gomma'], lambda bm: ruota_bm(bm, (0, -0.05, 0.46)), (x, 0, z), ry)
     pezzo('ruota_cerchio', M['acciaio'], lambda bm: cerchio_bm(bm, (0, -0.05, 0.46)), (x, 0, z), ry)
 
-def pila_gomme(M, x, z, n=4, coperta=True):
+def pila_gomme(M, x, z, n=4, coperta=True, banda=None):
     def k(bm):
         for i in range(n): ruota_bm(bm, (0, 0, 0.18 + i * 0.37), asse='z')
     pezzo('pila_gomme', M['gomma'], k, (x, 0, z))
+    if banda:
+        def kb(bm):
+            for i in range(n):
+                zc = 0.18 + i * 0.37
+                for sgn in (-1, 1):
+                    prima = set(bm.verts)
+                    tornio(bm, [(0.27, zc + sgn * 0.181), (0.3, zc + sgn * 0.181)], 40)
+        pezzo('bande_gomme', banda, kb, (x, 0, z))
     if coperta:
         def kc(bm):
             prima = set(bm.verts)
@@ -349,9 +357,165 @@ def piante(M):
     for (x, z) in [(-18.0, 16.9), (18.0, 16.9), (-6.2, -25.3), (6.2, -25.3)]:
         importa('potted_plant_02', (x, 0, z), ry=x * 0.7, s=2.3, prefisso='L_ph_')
 
+
+
+def nuovi(bm, fn, M):
+    prima = set(bm.verts); fn(); bmesh.ops.transform(bm, matrix=M, verts=[v for v in bm.verts if v not in prima])
+# ------------------------------------------------------------------ pezzi delle sale 2 e 3
+def muretto_box(M, x, z, ry):
+    # muretto dei box: bancone con 4 monitor dei tempi e 3 sgabelli alti
+    pezzo('muretto', M['blu'], lambda bm: box(bm, (0, 0.1, 0.55), (5.0, 0.9, 1.1), 0.015), (x, 0, z), ry)
+    pezzo('muretto_piano', M['nero'], lambda bm: box(bm, (0, 0.05, 1.12), (5.1, 1.0, 0.04), 0.008), (x, 0, z), ry)
+    pezzo('muretto_aste', M['acciaio'], lambda bm: [tubo(bm, (sx, 0.45, 1.14), (sx, 0.45, 1.75), 0.025) for sx in (-1.8, -0.6, 0.6, 1.8)], (x, 0, z), ry)
+    pezzo('muretto_monitor', M['nero'], lambda bm: [box(bm, (sx, 0.42, 1.95), (0.62, 0.05, 0.4), 0.006) for sx in (-1.8, -0.6, 0.6, 1.8)], (x, 0, z), ry)
+    for i, sx in enumerate((-1.8, -0.6, 0.6, 1.8)):
+        p = Matrix.Rotation(ry, 4, 'Z') @ Vector((sx, 0.393, 1.95))
+        pezzo_piano(f'monitor_{i}', mat('S_tempi', (0, 0, 0), 0.3, emis=(0.6, 0.8, 1.0), forza=3.0), 0.56, 0.34, (x + p.x, p.z, z - p.y), ry)
+    def sgabelli(bm):
+        for sx in (-1.4, 0.0, 1.4):
+            cil(bm, (sx, -0.75, 0.02), 0.26, 0.26, 0.04, 24); tubo(bm, (sx, -0.75, 0.04), (sx, -0.75, 0.78), 0.025)
+    pezzo('sgabelli', M['acciaio'], sgabelli, (x, 0, z), ry)
+    pezzo('sgabelli_sedute', M['cuscino'], lambda bm: [cil(bm, (sx, -0.75, 0.82), 0.2, 0.2, 0.08, 24) for sx in (-1.4, 0.0, 1.4)], (x, 0, z), ry)
+
+def simulatore(M, x, z, ry):
+    # simulatore di guida: telaio, sedile, volante e tre schermi
+    pezzo('sim_base', M['nero'], lambda bm: (box(bm, (0, 0.2, 0.05), (1.0, 2.0, 0.1), 0.01), box(bm, (0, -0.55, 0.45), (0.12, 0.12, 0.8))), (x, 0, z), ry)
+    def sedile(bm):
+        box(bm, (0, 0, 0), (0.55, 0.7, 0.1), 0.03, M=Matrix.Translation((0, 0.55, 0.3)) @ Matrix.Rotation(math.radians(-12), 4, 'X'))
+        box(bm, (0, 0, 0), (0.55, 0.12, 0.8), 0.03, M=Matrix.Translation((0, 0.95, 0.7)) @ Matrix.Rotation(math.radians(-25), 4, 'X'))
+    pezzo('sim_sedile', M['blu'], sedile, (x, 0, z), ry)
+    pezzo('sim_pedali', M['acciaio'], lambda bm: [box(bm, (sx, -0.65, 0.2), (0.08, 0.03, 0.2)) for sx in (-0.15, 0.0, 0.15)], (x, 0, z), ry)
+    R = Matrix.Rotation(math.radians(-60), 4, 'X')
+    MV = Matrix.Translation((0, -0.5, 0.9)) @ R
+    pezzo('sim_volante', M['carbonio'], lambda bm: (box(bm, (0, 0, 0), (0.3, 0.04, 0.17), 0.01, M=MV), [nuovi(bm, lambda s=s: cil(bm, (s * 0.17, 0, 0), 0.028, 0.028, 0.15, 16), MV) for s in (-1, 1)]), (x, 0, z), ry)
+    pezzo('sim_aste', M['acciaio'], lambda bm: [tubo(bm, (sx, -1.1, 0.1), (sx, -1.1, 1.0), 0.03) for sx in (-0.9, 0.9)] + [tubo(bm, (-0.9, -1.1, 1.0), (0.9, -1.1, 1.0), 0.03)], (x, 0, z), ry)
+    for i, (sx, a) in enumerate(((-0.95, 0.5), (0.0, 0.0), (0.95, -0.5))):
+        pezzo(f'sim_cornice_{i}', M['nero'], lambda bm, sx=sx, a=a: box(bm, (0, 0, 0), (0.98, 0.05, 0.58), 0.006, M=Matrix.Translation((sx, -1.15 + abs(sx) * 0.2, 1.3)) @ Matrix.Rotation(a, 4, 'Z')), (x, 0, z), ry)
+        q = Matrix.Rotation(ry, 4, 'Z') @ Vector((sx, -1.15 + abs(sx) * 0.2, 1.3)) + Matrix.Rotation(ry + a, 4, 'Z') @ Vector((0, 0.027, 0))
+        pezzo(f'sim_schermo_{i}', mat('S_pista', (0, 0, 0), 0.3, emis=(0.6, 0.8, 1.0), forza=3.0), lambda bm: piano(bm, 0.92, 0.52, (0, 0, 0), retro=True), (x + q.x, q.z, z - q.y), ry + a, uv_fatte=True)
+
+def power_unit(M, x, z, ry):
+    # power unit ibrida stilizzata (V6 turbo con batteria e cavi arancioni) su un cavalletto
+    pezzo('pu_cavalletto', M['nero'], lambda bm: [box(bm, (sx, sy, 0.33), (0.05, 0.05, 0.66)) for sx in (-0.5, 0.5) for sy in (-0.3, 0.3)] + [box(bm, (0, 0, 0.66), (1.1, 0.65, 0.04))], (x, 0, z), ry)
+    pezzo('pu_blocco', M['motnero'], lambda bm: (box(bm, (0, 0, 0.92), (0.75, 0.42, 0.46), 0.03), [box(bm, (0, 0, 0), (0.7, 0.16, 0.2), 0.02, M=Matrix.Translation((0, s * 0.17, 1.2)) @ Matrix.Rotation(-s * math.radians(45), 4, 'X')) for s in (-1, 1)]), (x, 0, z), ry)
+    pezzo('pu_turbo', M['alu'], lambda bm: (cil(bm, (0.48, 0, 0.95), 0.13, 0.13, 0.22, 32, asse='x'), cil(bm, (-0.48, 0, 0.95), 0.12, 0.12, 0.2, 32, asse='x')), (x, 0, z), ry)
+    pezzo('pu_scarico', M['scarico'], lambda bm: (tubo(bm, (0.48, 0, 1.06), (0.48, 0, 1.35), 0.05, 16), tubo(bm, (0.48, 0, 1.35), (0.7, 0, 1.45), 0.05, 16)), (x, 0, z), ry)
+    pezzo('pu_batteria', M['rosso'], lambda bm: box(bm, (-0.1, 0, 0.74), (0.5, 0.36, 0.12), 0.01), (x, 0, z), ry)
+    pezzo('pu_cavi', mat('A_arancio', (0.9, 0.35, 0.02), 0.5), lambda bm: [tubo(bm, (-0.2 + i * 0.1, 0.18, 0.78), (-0.25 + i * 0.12, 0.22, 1.05), 0.015) for i in range(3)], (x, 0, z), ry)
+
+def ala_anteriore(M, x, z, ry, col):
+    pezzo('ala_base', M['nero'], lambda bm: (box(bm, (0, 0, 0.04), (1.9, 0.6, 0.08), 0.01), [box(bm, (sx, 0, 0.35), (0.06, 0.06, 0.6)) for sx in (-0.5, 0.5)]), (x, 0, z), ry)
+    def profili(bm):
+        for i in range(4):
+            box(bm, (0, 0, 0), (1.8 - i * 0.06, 0.16, 0.015), 0.004, M=Matrix.Translation((0, -0.15 + i * 0.12, 0.68 + i * 0.06)) @ Matrix.Rotation(math.radians(6 + i * 9), 4, 'X'))
+    pezzo('ala_profili', M['carbonio'], profili, (x, 0, z), ry)
+    pezzo('ala_paratie', col, lambda bm: [box(bm, (s * 0.92, 0.0, 0.8), (0.02, 0.62, 0.32), 0.006) for s in (-1, 1)], (x, 0, z), ry)
+
+def ruota_moderna(M, x, z, ry, banda):
+    pezzo('ruotam_base', M['blu'], lambda bm: box(bm, (0, 0, 0.06), (0.95, 0.6, 0.12), 0.01), (x, 0, z), ry)
+    pezzo('ruotam_perno', M['acciaio'], lambda bm: (tubo(bm, (0, 0.1, 0.12), (0, 0.1, 0.5), 0.03), tubo(bm, (0, 0.1, 0.5), (0, -0.05, 0.5), 0.03)), (x, 0, z), ry)
+    def gomma(bm):
+        prima = set(bm.verts)
+        tornio(bm, [(0.235, -0.19), (0.26, -0.19), (0.345, -0.185), (0.36, -0.15), (0.36, 0.15), (0.345, 0.185), (0.26, 0.19), (0.235, 0.19)], 48)
+        bmesh.ops.transform(bm, matrix=Matrix.Translation((0, -0.05, 0.51)) @ Matrix.Rotation(math.pi / 2, 4, 'X'), verts=[v for v in bm.verts if v not in prima])
+    pezzo('ruotam_gomma', M['gomma'], gomma, (x, 0, z), ry)
+    def bande(bm):
+        for sg in (-1, 1):
+            prima = set(bm.verts)
+            tornio(bm, [(0.29, sg * 0.1915), (0.315, sg * 0.1915)], 48)
+            bmesh.ops.transform(bm, matrix=Matrix.Translation((0, -0.05, 0.51)) @ Matrix.Rotation(math.pi / 2, 4, 'X'), verts=[v for v in bm.verts if v not in prima])
+    pezzo('ruotam_bande', banda, bande, (x, 0, z), ry)
+    def cerchio(bm):
+        prima = set(bm.verts)
+        tornio(bm, [(0.0, -0.16), (0.08, -0.16), (0.1, 0.0), (0.228, -0.02), (0.235, -0.18), (0.235, 0.18), (0.225, 0.18), (0.21, 0.02), (0.0, 0.03)], 40)
+        bmesh.ops.transform(bm, matrix=Matrix.Translation((0, -0.05, 0.51)) @ Matrix.Rotation(math.pi / 2, 4, 'X'), verts=[v for v in bm.verts if v not in prima])
+    pezzo('ruotam_cerchio', M['carbonio'], cerchio, (x, 0, z), ry)
+
+def casco_colori(M, x, z, ry, base, fascia, riga):
+    M2 = dict(M); M2['c_bianco'] = base; M2['c_blu'] = fascia; M2['c_rosso'] = riga
+    casco(M2, x, z, ry)
+
+def volante_moderno(M, x, z, ry):
+    pezzo('volm_supporto', M['l_nero'], lambda bm: (box(bm, (0, 0.05, 1.0), (0.24, 0.14, 0.03)), tubo(bm, (0, 0.05, 1.0), (0, 0.0, 1.17), 0.012)), (x, 0, z), ry)
+    R = Matrix.Rotation(math.radians(-70), 4, 'X')
+    pezzo('volm', M['l_nero'], lambda bm: box(bm, (0, 0, 0), (0.3, 0.04, 0.17), 0.01, M=Matrix.Translation((0, 0, 1.25)) @ R), (x, 0, z), ry)
+    MV = Matrix.Translation((0, 0, 1.25)) @ R
+    pezzo('volm_impugnature', M['alcantara'], lambda bm: [nuovi(bm, lambda s=s: cil(bm, (s * 0.17, 0, 0), 0.03, 0.03, 0.16, 16), MV) for s in (-1, 1)], (x, 0, z), ry)
+    pezzo('volm_display', mat('L_display', (0.02, 0.05, 0.02), 0.2, emis=(0.2, 0.9, 0.4), forza=2.0), lambda bm: box(bm, (0, -0.022, 0.035), (0.11, 0.01, 0.06), M=Matrix.Translation((0, 0, 1.25)) @ R), (x, 0, z), ry)
+    pezzo('volm_pulsanti', M['pulsanti'], lambda bm: [nuovi(bm, lambda: cil(bm, (bx, -0.024, bz), 0.011, 0.011, 0.012, 12, asse='y'), MV) for bx, bz in ((-0.1, 0.0), (0.1, 0.0), (-0.1, -0.05), (0.1, -0.05), (-0.04, -0.06), (0.04, -0.06))], (x, 0, z), ry)
+
+def trofeo_vetrina(M, x, z, ry):
+    trofeo(M, x, z, ry)
+
+def comuni(M, sala, P, ost):
+    for nome, p in P['posti'].items():
+        if p['salone'] == sala and p['tipo'] == 'parete': paletti(M, p['x'], p['z'], (-math.copysign(1, p['x']), 0.0))
+
+def chiudi(ost):
+    for o in PEZZI:
+        nm = o.active_material.name if o.active_material else ''
+        o['gruppo'] = 'arredo' if nm.startswith(('A_', 'T_')) else 'libero'
+        o['contesto'] = False
+    return PEZZI, ost
+
+def costruisci_s2(P):
+    # Sala 2 · 1994-2005: i titoli di Hill e Villeneuve, gli anni BMW
+    M = materiali(); O = []
+    comuni(M, 's2', P, O)
+    casco_colori(M, -17.35, -42.1, math.pi / 2, mat('L_casco_blu_scuro', (0.02, 0.03, 0.12), 0.15), mat('L_casco_bianco2', (0.92, 0.92, 0.92), 0.15), mat('L_casco_azzurro', (0.1, 0.4, 0.85), 0.15))
+    vetrina(M, -17.35, -42.1, math.pi / 2, lambda *a: None)
+    vetrina(M, 17.35, -42.1, -math.pi / 2, volante)
+    vetrina(M, -17.35, -55.1, math.pi / 2, trofeo)
+    ruota_espo(M, 17.35, -55.1, -math.pi / 2)
+    O += [(-17.35, -42.1, 0.95), (17.35, -42.1, 0.95), (-17.35, -55.1, 0.95), (17.35, -55.1, 0.8)]
+    ry = verso(-1, 0)
+    schermo(M, 15.6, -35.6, ry); O += [(15.6, -35.6 + 1.6, 0.5), (15.6, -35.6 - 1.6, 0.5), (15.6, -35.6, 0.5)]
+    panca(M, 11.6, -35.6, ry); O += [(11.6, -36.4, 0.55), (11.6, -35.6, 0.55), (11.6, -34.8, 0.55)]
+    for x in (-7.6, 7.6):
+        for z in (-31.6, -65.6):
+            if x > 0 and z == -31.6: continue
+            panca(M, x, z, math.pi / 2); O += [(x, z - 0.8, 0.5), (x, z, 0.5), (x, z + 0.8, 0.5)]
+    for i, (x, z) in enumerate([(-7.6, -36.1), (7.6, -42.6), (-7.6, -49.1), (7.6, -55.6)]): stendardo_s(M, 's2', i, x, z)
+    muretto_box(M, -12.5, -64.6, verso(0, 1)); O += [(-14.5, -64.5, 0.7), (-12.5, -64.5, 0.7), (-10.5, -64.5, 0.7), (-13.9, -65.4, 0.45), (-12.5, -65.4, 0.45), (-11.1, -65.4, 0.45)]
+    pila_gomme(M, -17.6, -67.9, 4); pila_gomme(M, -16.7, -68.6, 4); pila_gomme(M, -8.6, -68.8, 3, coperta=False)
+    O += [(-17.6, -67.9, 0.45), (-16.7, -68.6, 0.45), (-8.6, -68.8, 0.45)]
+    motore(M, 10.5, -64.8, 0.0); O += [(10.1, -64.8, 0.75), (11.0, -64.8, 0.75)]
+    alettone(M, 15.8, -66.0, 0.0); O += [(15.4, -66.0, 0.7), (16.2, -66.0, 0.7)]
+    for (x, z) in [(-18.0, -28.3), (18.0, -28.3), (-6.2, -69.9), (6.2, -69.9)]:
+        importa('potted_plant_02', (x, 0, z), ry=x * 0.7 + z, s=2.3, prefisso='L_ph_'); O.append((x, z, 0.6))
+    return chiudi(O)
+
+def costruisci_s3(P):
+    # Sala 3 · 2006-2026: la Williams di oggi
+    M = materiali(); O = []
+    comuni(M, 's3', P, O)
+    casco_colori(M, -17.35, -86.7, math.pi / 2, mat('L_casco_blu2', (0.01, 0.04, 0.2), 0.12), mat('L_casco_azzurro2', (0.0, 0.55, 0.95), 0.12), mat('L_casco_bianco3', (0.95, 0.95, 0.95), 0.12))
+    vetrina(M, -17.35, -86.7, math.pi / 2, lambda *a: None)
+    vetrina(M, 17.35, -86.7, -math.pi / 2, volante_moderno)
+    vetrina(M, -17.35, -99.7, math.pi / 2, trofeo)
+    ruota_moderna(M, 17.35, -99.7, -math.pi / 2, mat('A_banda_rossa', (0.75, 0.04, 0.05), 0.5))
+    O += [(-17.35, -86.7, 0.95), (17.35, -86.7, 0.95), (-17.35, -99.7, 0.95), (17.35, -99.7, 0.8)]
+    schermo(M, 7.0, -77.3, verso(0, 1)); O += [(5.4, -77.3, 0.5), (7.0, -77.3, 0.5), (8.6, -77.3, 0.5)]
+    panca(M, 7.0, -74.4, 0.0); O += [(6.2, -74.4, 0.55), (7.0, -74.4, 0.55), (7.8, -74.4, 0.55)]
+    simulatore(M, -7.0, -77.0, verso(1, 0)); O += [(-7.8, -77.0, 0.9), (-6.3, -77.0, 0.9)]
+    power_unit(M, 6.8, -93.2, 0.0); O += [(6.4, -93.2, 0.7), (7.2, -93.2, 0.7)]
+    ala_anteriore(M, -6.8, -93.2, 0.0, mat('A_azzurro_w', (0.0, 0.45, 0.85), 0.4)); O += [(-7.6, -93.2, 0.6), (-6.8, -93.2, 0.6), (-6.0, -93.2, 0.6)]
+    for x in (-7.0, 7.0):
+        panca(M, x, -101.5, math.pi / 2); O += [(x, -102.3, 0.5), (x, -101.5, 0.5), (x, -100.7, 0.5)]
+    for i, (x, z) in enumerate([(-7.6, -80.7), (7.6, -80.7), (-7.6, -106.7), (7.6, -106.7)]): stendardo_s(M, 's3', i, x, z)
+    for (x, z) in [(-18.0, -72.9), (18.0, -72.9)]:
+        importa('potted_plant_02', (x, 0, z), ry=x * 0.7 + z, s=2.3, prefisso='L_ph_'); O.append((x, z, 0.6))
+    return chiudi(O)
+
+def stendardo_s(M, sala, i, x, z, yAlto=6.94):
+    pezzo('stendardo_asta', M['acciaio'], lambda bm: (cil(bm, (0, 0, 6.62), 0.02, 0.02, 1.8, 12, asse='x'), tubo(bm, (-0.85, 0, 6.62), (-0.85, 0, yAlto), 0.004, 6), tubo(bm, (0.85, 0, 6.62), (0.85, 0, yAlto), 0.004, 6)), (x, 0, z))
+    pezzo_piano(f'stendardo_{sala}_{i}', mat(f'T_stendardo_{sala}_{i}', (1, 1, 1), 0.7), 1.6, 3.7, (x, 6.6 - 1.86, z), 0.0, doppio=True, spessore=0.01)
+
 # ------------------------------------------------------------------ tutto l'arredo della Sala 1 + ostacoli per chi cammina (cerchi x, z, r)
 OSTACOLI = []
-def costruisci_arredo(P):
+def costruisci_arredo(P, sala='s1'):
+    if sala == 's2': return costruisci_s2(P)
+    if sala == 's3': return costruisci_s3(P)
     M = materiali()
     for nome, p in P['posti'].items():
         if p['salone'] != 's1' or p['tipo'] != 'parete': continue

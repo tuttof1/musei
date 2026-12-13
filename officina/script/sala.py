@@ -257,11 +257,12 @@ else:
     cupola()
 
 objs = {g.nome: g.fatto(contesto=('_ctx_' in g.nome)) for g in OGGETTI}
-ARREDO = os.environ.get('ARREDO') == '1' and P['tipo'] == 'capannone' and SALA == 's1'
+ARREDO = os.environ.get('ARREDO') == '1'
 if ARREDO:
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-    import arredo_williams as AW
-    pezzi, ost = AW.costruisci_arredo(P)
+    if P['tipo'] == 'capannone': import arredo_williams as AW
+    else: import arredo_redbull as AW
+    pezzi, ost = AW.costruisci_arredo(P, SALA)
     for i, o in enumerate(pezzi): objs[f'{o.name}#{i}'] = o
     json.dump(ost, open(os.path.join(OUT, f'{SALA}_ostacoli.json'), 'w'))
 

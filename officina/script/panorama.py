@@ -16,6 +16,9 @@ with open(GLB, 'rb') as f:
     f.read(12); ln, _ = struct.unpack('<II', f.read(8)); J = json.loads(f.read(ln))
 MJ = {m.get('name', ''): m for m in J.get('materials', [])}
 bpy.ops.import_scene.gltf(filepath=GLB)
+# via il cielo finto del sito (una sfera enorme che coprirebbe sole e cielo veri)
+for o in list(bpy.data.objects):
+    if o.type == 'MESH' and max(o.dimensions) > 250: bpy.data.objects.remove(o)
 
 def nodo_immagine(nt):
     for n in nt.nodes:
@@ -62,8 +65,7 @@ for m in list(bpy.data.materials):
     nt.links.new(sh.outputs[0], out.inputs['Surface'])
 
 # ------------------------------------------------------------------ luci come nella cottura della sala
-for (x, z) in P['lampade']:
-    if z < -72: continue
+for (x, z) in P.get('lampade', []):
     d = bpy.data.lights.new('l', 'SPOT'); d.energy = 700; d.spot_size = math.radians(115); d.spot_blend = 0.7; d.shadow_soft_size = 0.3; d.color = (1.0, 0.9, 0.78)
     o = bpy.data.objects.new('l', d); o.location = B(x, 5.55, z); sc.collection.objects.link(o)
     d2 = bpy.data.lights.new('l2', 'POINT'); d2.energy = 60; d2.shadow_soft_size = 0.4; d2.color = (1.0, 0.92, 0.82)
