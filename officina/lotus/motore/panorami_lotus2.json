@@ -1,0 +1,50 @@
+[
+ {
+  "id": "sala1",
+  "x": 19.75,
+  "z": 16.5,
+  "file": "pano_sala1.webp",
+  "giro": -1.5707963267948966,
+  "nome": "Sala 1 · le campioni"
+ },
+ {
+  "id": "vetrine1",
+  "x": 17.0,
+  "z": 6.0,
+  "file": "pano_vetrine1.webp",
+  "giro": -1.5707963267948966,
+  "nome": "Sala 1 · le vetrine"
+ },
+ {
+  "id": "sala2",
+  "x": 78.0,
+  "z": 16.5,
+  "file": "pano_sala2.webp",
+  "giro": -1.5707963267948966,
+  "nome": "Sala 2 · nero e oro"
+ },
+ {
+  "id": "motore",
+  "x": 69.0,
+  "z": 6.2,
+  "file": "pano_motore.webp",
+  "giro": -1.5707963267948966,
+  "nome": "Sala 2 · il motore Cosworth DFV"
+ },
+ {
+  "id": "sala3",
+  "x": 116.0,
+  "z": 16.5,
+  "file": "pano_sala3.webp",
+  "giro": -1.5707963267948966,
+  "nome": "Sala 3 · lo schermo e i box"
+ },
+ {
+  "id": "podio",
+  "x": 139.5,
+  "z": 16.5,
+  "file": "pano_podio.webp",
+  "giro": -1.5707963267948966,
+  "nome": "Sala 3 · il podio dei campioni"
+ }
+]

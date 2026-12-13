@@ -1,0 +1,7 @@
+[
+ {"nome": "01_ingresso", "js": ["museo.apriSubito(0)"], "attendi": "window.vettureCaricateL0 === true", "passi": 3},
+ {"nome": "02_vicino", "js": ["museo.metti(19.75, 15.0, -1.57, 0)", "museo.salta(1)"], "attendi": "!document.getElementById('btnVista').hidden", "passi": 2},
+ {"nome": "03_vista", "js": ["museo.apriPanorama('sala1')"], "attendi": "museo.pano === true", "passi": 4},
+ {"nome": "04_vista_giro", "js": ["museo.metti(19.75, 15.0, 0, 0)"], "passi": 3},
+ {"nome": "05_chiusa", "js": ["museo.chiudiPanorama()"], "passi": 2}
+]

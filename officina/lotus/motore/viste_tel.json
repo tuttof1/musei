@@ -1,0 +1,7 @@
+[
+ {"nome": "01_ingresso", "js": ["museo.apriSubito(0)"], "attendi": "window.vettureCaricateL0 === true", "passi": 3},
+ {"nome": "02_vetrina", "js": ["window._s = museo.sistema(17.0, 1.2, 0)", "console.error('OSTACOLO vetrina ->', JSON.stringify(window._s))", "museo.metti(17, 7, 0, -0.1)"], "passi": 2},
+ {"nome": "03_guida", "js": ["museo.vaiGuida(3)", "museo.salta(8)"], "passi": 2},
+ {"nome": "04_guida2", "js": ["museo.vaiGuida(12)", "museo.salta(10)"], "passi": 2},
+ {"nome": "05_vista", "js": ["museo.tornaAlMuseo()", "museo.salta(4)", "museo.metti(19.75, 16.5, -1.57, 0)", "museo.salta(1)"], "passi": 2}
+]

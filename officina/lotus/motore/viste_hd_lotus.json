@@ -1,0 +1,10 @@
+[
+ {"nome": "01_ingresso", "js": ["museo.apriSubito(0)"], "attendi": "window.vettureCaricateL0 === true", "passi": 3},
+ {"nome": "02_vetrine_s1", "js": ["museo.guarda(26, 12, 17, 1.2, 1)"], "passi": 2},
+ {"nome": "03_stendardo_s1", "js": ["museo.guarda(14, 9.5, 19.75, 4.5, 10.7)"], "passi": 2},
+ {"nome": "04_s2", "js": ["museo.chiediLivello(1)", "museo.guarda(56, 16.5, 80, 1.2, 4)"], "attendi": "window.vettureCaricateL1 === true", "passi": 3},
+ {"nome": "05_motore", "js": ["museo.guarda(71, 6, 69, 1.0, 1.3)"], "passi": 2},
+ {"nome": "06_s3", "js": ["museo.chiediLivello(2)", "museo.guarda(108, 16.5, 140, 2.2, 16.5)"], "attendi": "window.vettureCaricateL2 === true", "passi": 3},
+ {"nome": "07_box", "js": ["museo.guarda(127, 21, 134, 0.8, 16.5)"], "passi": 2},
+ {"nome": "08_podio", "js": ["museo.guarda(139, 16.5, 147, 1.6, 16.5)"], "passi": 2}
+]

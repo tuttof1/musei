@@ -1,0 +1,44 @@
+{
+ "titolo": "Museo Lotus",
+ "accento": "#c9a24a",
+ "titolo_carica": "MUSEO LOTUS",
+ "righe": [
+  "#0e3b22",
+  "#e3b21c",
+  "#111111",
+  "#c9a24a"
+ ],
+ "qualita": {
+  "opzioni": {
+   "guadagno_arredo": 1.3,
+   "forza_riflesso": 0.5,
+   "schermo_titolo": "TEAM LOTUS · 1958 – 1994",
+   "file_foto": "lotus"
+  },
+  "pbr": {
+   "pav": {
+    "diff": "/home/claude/musei/officina/ph/pronte/pbr_pav_diff.webp",
+    "nor": "/home/claude/musei/officina/ph/pronte/pbr_pav_nor.webp",
+    "rough": "/home/claude/musei/officina/ph/pronte/pbr_pav_rough.webp",
+    "rip": 0.3333,
+    "tinta": "#4c4c4c",
+    "rilievo": 0.5,
+    "ruvido": 0.45,
+    "px": 2048
+   },
+   "muro": {
+    "diff": "/home/claude/musei/officina/ph/pronte/pbr_muro.webp",
+    "rip": 0.4,
+    "px": 1024
+   }
+  },
+  "schermo": [
+   "foto_indy1965.webp",
+   "foto_chapman_ombrello.webp",
+   "foto_lotus88.webp",
+   "foto_squadra1985.webp",
+   "foto_107b.webp",
+   "foto_e20.webp"
+  ]
+ }
+}
