@@ -1,0 +1,18 @@
+[
+ {
+  "id": "ingresso",
+  "x": 0.0,
+  "z": 12.5,
+  "file": "pano_ingresso.webp",
+  "giro": -1.5707963267948966,
+  "nome": "Ingresso · la W196"
+ },
+ {
+  "id": "fondo",
+  "x": 0.0,
+  "z": -27.5,
+  "file": "pano_fondo.webp",
+  "giro": -1.5707963267948966,
+  "nome": "Il podio dei campioni"
+ }
+]
