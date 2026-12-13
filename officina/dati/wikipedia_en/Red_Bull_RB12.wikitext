@@ -1,0 +1,201 @@
+{{short description|2016 Formula One racing car}}
+{{Infobox racing car
+| name             = Red Bull RB12
+| image            = Max Verstappen 2016 Malaysia FP2.jpg
+| image_size       = 275px
+| caption          = The Red Bull RB12, driven by [[Max Verstappen]], during the {{F1 GP|2016|Malaysian}}
+| category         = [[Formula One]]
+| constructor      = [[Red Bull Racing|Red Bull]]
+| designer         = [[Adrian Newey]] {{smaller|(Chief Technical Officer)}}<br />[[Rob Marshall (Formula One)|Rob Marshall]] {{smaller|(Chief Engineering Officer)}}<br /> [[Rob Gray (engineer)|Rob Gray]] {{smaller|(Chief Designer)}}<br /> [[Steve Winstanley]] {{smaller|(Deputy Chief Designer, Composites and Structures)}}<br /> [[David Worner]] {{smaller|(Deputy Chief Designer, Mechanics and Suspension)}}<br />[[Pierre Waché]] {{smaller|(Chief Engineer, Performance)}} <br />[[Dan Fallows]] {{smaller|(Head of Aerodynamics)}}<br/>[[Craig Skinner (engineer)|Craig Skinner]] {{smaller|(Deputy Head of Aerodynamics)}}<br>[[Stefano Sordo]] {{smaller|(Head of Aerodynamic Performance)}}
+| predecessor      = [[Red Bull RB11]]
+| successor        = [[Red Bull RB13]]
+| entrants         = [[Red Bull Racing]]
+| drivers          = 3. {{flagicon|AUS}} [[Daniel Ricciardo]]<br />26. {{flagicon|RUS}} [[Daniil Kvyat]]<br />33. {{flagicon|NED}} [[Max Verstappen]]
+| technical_ref    = 
+| length           = 
+| width            = 
+| height           = 
+| chassis          = Composite monocoque structure, designed and built in-house, carrying the TAG Heuer Power Unit as fully stressed member.
+| front_suspension = Aluminium alloy uprights, carbon fibre composite double wishbones with pushrods, springs, anti-roll bar and dampers
+| rear_suspension  = ''Same as front''
+| engine_name      = [[Mecachrome]]-built and assembled [[Renault F1|Renault]] R.E.16 (rebadged as [[TAG Heuer]] F1-2016)
+| capacity         = {{convert|1.6|L|cuin|0|abbr=on}}
+| configuration    = direct injection [[V6 engine|V6]] [[turbocharger|turbocharged]] engine, limited to 15,000 rpm
+| engine_position  = in a [[Rear mid-engine, rear-wheel-drive layout|mid-mounted]], rear-wheel drive layout
+| power            = 900 hp<ref>{{Cite web|url=https://www.redbullracing.com/int-en/cars/rb12/|title=RB12|website=redbullracing.com|access-date=26 March 2022}}</ref>
+| electric_motor   = [[Kinetic energy recovery system|Kinetic]] and [[Waste heat recovery unit|thermal energy recovery systems]]
+| brakes           = Brembo calipers Friction material; carbon/carbon composite [[Disc brakes|discs]] and pads
+| battery          = Lithium-ion batteries
+| gearbox_name     = Sequential shift gearbox with
+| gears            = eight forward and one reverse gears
+| weight           = 
+| fuel             = [[TotalEnergies|Total]] Excellium
+| lubricants       = [[TotalEnergies|Total]] Quartz 9000
+| tyres            = [[Pirelli]] P Zero (dry) tyres<br />Pirelli Cinturato (wet) tyres<br />[[OZ Group|O.Z. Racing]], Front: 12.0in x 13in diam., Rear: 13.7in x 13in diam.
+| debut            = [[2016 Australian Grand Prix]]
+|first_win=[[2016 Spanish Grand Prix]]
+|last_win=[[2016 Malaysian Grand Prix]]
+|last_event=[[2016 Abu Dhabi Grand Prix]]
+| races            = 21
+| wins             = 2
+| podiums          = 16
+| poles            = 1
+| fastest_laps     = 5
+}}
+
+The '''Red Bull RB12''' is a [[Formula One]] [[auto racing|racing car]] designed by [[Red Bull Racing]] to compete in the [[2016 Formula One season]]. The car was driven by [[Daniel Ricciardo]], [[Daniil Kvyat]] and [[Max Verstappen]], the lattermost of whom swapped with Kvyat mid-season, moving from [[Scuderia Toro Rosso]] to Red Bull while Kvyat moved to Toro Rosso ahead of the {{F1 GP|2016|Spanish}}.<ref name=final-entry-list>{{cite web|title=2016 Final F1 Entry List|url=http://www.fia.com/events/fia-formula-one-world-championship/season-2016/2016-f1-entry-list|website=fia.com|publisher=[[Fédération Internationale de l'Automobile|FIA]]|access-date=19 February 2016|archive-url=https://web.archive.org/web/20160219192627/http://www.fia.com/events/fia-formula-one-world-championship/season-2016/2016-f1-entry-list|archive-date=19 February 2016}}</ref>
+
+== Design ==
+The car used a customer [[Renault in Formula One|Renault]] engine re-badged as a [[TAG Heuer]] following the breakdown in the relationship between Red Bull and Renault in {{F1|2015}} as [[Renault F1|Renault]] re-formed their works constructor after [[Lotus F1|Lotus]] buyout. This was the last Red Bull car with fuel and lubricants from [[TotalEnergies|Total]] ending their eight-year partnership.
+
+==Competition history==
+[[File:Red Bull duo Bahrain 2016.jpg|thumb|left|[[Daniel Ricciardo]] (front) and [[Daniil Kvyat]] at the [[2016 Bahrain Grand Prix|Bahrain Grand Prix]]]]
+In the season-opening {{F1 GP|2016|Australian}}, both Kvyat and Ricciardo performed well in all three practice sessions. In qualifying, Kvyat qualified a disappointing 18th following mechanical problems with his car, and Ricciardo went on to qualify 8th. In the race, Kvyat failed to start the race due to an electrical problem, meanwhile Ricciardo set the fastest lap and went on to finish the race in fourth.
+
+In the {{F1 GP|2016|Bahrain}}, under the short lived knock out style qualification format,<ref>{{cite web|url=http://www.fia.com/news/fia-announces-world-motor-sport-council-decisions-1|title=FIA ANNOUNCES WORLD MOTOR SPORT COUNCIL DECISIONS|date=4 March 2016|work=fia.com|access-date=25 June 2016}}</ref> Kvyat was the first to be knocked out of Q2, thus starting in 15th. Ricciardo made it to Q3 and qualified in 5th, almost one and a half seconds behind pole sitter [[Lewis Hamilton]]. During the race, Kvyat had contact with [[Nico Hülkenberg]] on the first lap but was able to finish 7th, one lap behind winner [[Nico Rosberg]]. Ricciardo finished 4th, over a minute behind Rosberg.
+
+In the {{F1 GP|2016|Chinese}}, after a return to the normal qualifying format, Ricciardo and Kvyat qualified 2nd and 6th respectively. During the race, Ricciardo charged off the line to take the lead of the race from Rosberg. Kvyat charged up the inside of [[Sebastian Vettel]] in turn one, causing him to collide with Ferrari teammate [[Kimi Räikkönen]]. Ricciardo kept the lead until his left-rear tyre failed during lap 3 on the long straight between turns 13 and 14. Kvyat climbed his way to a 3rd-place finish, while Ricciardo had a great recovery drive to secure 4th.<ref>{{cite web|url=https://www.bbc.com/sport/live/formula1/35721628 |title=Lewis Hamilton bids to recover in Chinese Grand Prix - BBC Sport |date=17 April 2016 |work=bbc.com |access-date=25 June 2016 |url-status=live |archive-url=https://web.archive.org/web/20160417050546/http://www.bbc.com/sport/live/formula1/35721628 |archive-date=April 17, 2016 }}</ref>
+
+While in Q2 of the {{F1 GP|2016|Russian}}, Ricciardo's wing mirror came free of its mount, and appeared to be held on by wiring alone. The mirror bounced into and out of the cockpit, causing quite a bit of distraction. Regardless of the distraction, Ricciardo moved onto Q3 and qualified 6th, but was elevated to 5th due to a five-place grid penalty assessed to Vettel for a change of his gearbox.<ref>{{cite web|url=https://speedcafe.com/vettel-receives-five-place-grid-drop/|title=Vettel receives five place grid drop|website=speedcafe.com|date=30 April 2016|access-date=25 June 2016|archive-date=28 March 2017|archive-url=https://web.archive.org/web/20170328060438/http://www.speedcafe.com/2016/04/30/vettel-receives-five-place-grid-drop/|url-status=live}}</ref> Kvyat, after barely making it into Q3, was able to qualify 8th. At the start of the race, Kvyat struck the rear of Vettel's [[Ferrari SF16-H]] braking for turn one, sending him into Ricciardo, causing all three cars damage. Then, during the long left handed turn three, Kvyat struck Vettel again from behind, sending Vettel into the outside wall at great speed. Kvyat was assessed a ten-second stop-and-go penalty for the contact with Vettel. Both Kvyat and Ricciardo's races were ruined by the first lap incidents. Ricciardo was able to finish 11th, while Kvyat only managed to finish 15th.<ref>{{cite web|url=https://www.theguardian.com/sport/live/2016/may/01/f1-russian-grand-prix-live |title=F1: Russian Grand Prix – as it happened - Sport - The Guardian |date=1 May 2016 |work=theguardian.com |access-date=25 June 2016 |url-status=live|archive-url=https://web.archive.org/web/20160501135653/http://www.theguardian.com/sport/live/2016/may/01/f1-russian-grand-prix-live |archive-date=May 1, 2016 }}</ref>
+[[File:Verstappen Spain 2016.jpg|thumb|left|[[Max Verstappen]] won on his debut with the team at the [[2016 Spanish Grand Prix|Spanish Grand Prix]].]]
+In the week leading up to the {{F1 GP|2016|Spanish}}, Kvyat was relegated back to [[Scuderia Toro Rosso]] for the rest of the season,<ref>{{cite web |url=http://racing.ap.org/article/kvyat-still-struggling-fathom-departure-red-bull |title=Kvyat still struggling to fathom departure from Red Bull - Auto Racing |date=15 May 2016 |work=ap.org |access-date=25 June 2016 |url-status=dead |archive-url=https://web.archive.org/web/20160515091634/http://racing.ap.org/article/kvyat-still-struggling-fathom-departure-red-bull |archive-date=May 15, 2016 }}</ref> while Verstappen was promoted in his place to Red Bull Racing. Verstappen qualified 4th, half of a second slower than Ricciardo, who qualified 3rd. On the first lap of the race, exiting the long right handed turn three, Hamilton and Rosberg collided, causing both to exit the race with damage. A safety car was deployed, with Ricciardo leading the race with Verstappen right behind him. Ricciardo went with a safer three-stop strategy, while Verstappen went onto the riskier two stop strategy. At the end of the different strategies, Ricciardo finished 4th, while Verstappen was able to stay out ahead of the two Ferrari drivers, making him the [[List of Formula One driver records#Youngest winners|youngest ever]] race winner and first Dutch race winner in Formula One.<ref>{{cite web |url=http://racing.ap.org/article/verstappen-becomes-youngest-f1-winner-after-mercedes-crash |title=Verstappen becomes youngest F1 winner after Mercedes crash - Auto Racing |date=15 May 2016 |work=ap.org |access-date=25 June 2016 |url-status=dead |archive-url=https://web.archive.org/web/20160515200423/http://racing.ap.org/article/verstappen-becomes-youngest-f1-winner-after-mercedes-crash |archive-date=May 15, 2016 }}</ref>
+[[File:Ricciardo chasing Hamilton (27333224023).jpg|thumb|left|Despite earning his first career pole during the [[2016 Monaco Grand Prix|Monaco Grand Prix]], Ricciardo had to settle for 2nd place behind Lewis Hamilton after a pit stop error cost him the victory]]
+In the 3rd practice session of the {{F1 GP|2016|Monaco}}, Verstappen had a small crash into the outside barrier of turn three. In Q1, Verstappen clipped the inside barrier in turn fifteen with his front right tire, breaking the steering linkage, pitching the car into the outside barrier of turn sixteen. Ricciardo qualified 1st, securing his first ever [[pole position]], three-tenths of a second faster than 2nd place Rosberg.<ref>{{cite web|url=http://racing.ap.org/article/ricciardo-all-smiles-monaco-gp-hamiltons-woes-continue|title=Ricciardo all smiles at Monaco GP, Hamilton's woes continue|work=ap.org|access-date=25 June 2016|archive-url=https://web.archive.org/web/20171028023134/http://racing.ap.org/article/ricciardo-all-smiles-monaco-gp-hamiltons-woes-continue|archive-date=28 October 2017|url-status=dead}}</ref> Verstappen had to apply to the stewards for permission to start the race because he failed to set a qualifying time within the [[107% rule]]. Verstappen elected to start the race from pit lane in front of [[Felipe Nasr]], who also failed to set a time within the 107% rule.<ref>{{cite web |url=https://www.formula1.com/content/fom-website/en/latest/headlines/2016/5/verstappen-and-nasr-to-start-from-pit-lane.html |title=Verstappen and Nasr to start from pit lane |date=3 June 2016 |work=formula1.com |access-date=25 June 2016 |url-status=dead |archive-url=https://web.archive.org/web/20160603135042/https://www.formula1.com/content/fom-website/en/latest/headlines/2016/5/verstappen-and-nasr-to-start-from-pit-lane.html |archive-date=June 3, 2016 }}</ref> The race started behind the [[safety car]] due to wet conditions. After the safety car came in, Ricciardo was able to build a thirteen-second gap ahead of Hamilton. Ricciardo came into the pits to switch to intermediate tyres, while Hamilton stayed on the extreme wet weather tyres. Ricciardo was able to reduce the gap to Hamilton to half of a second. Hamilton pitted for dry weather tyres, with Ricciardo following suit the next lap, lap 31. Ricciardo's pit crew did not have tyres ready to put onto his car, resulting in a very long stop, narrowly handing the lead to Hamilton.<ref>{{cite web|url=https://www.theguardian.com/sport/live/2016/may/29/formula-one-monaco-grand-prix-live |title=Lewis Hamilton wins Monaco GP after Red Bull pit-stop agony – as it happened - Les Roopanarine - Sport - The Guardian |date=31 May 2016 |work=theguardian.com |access-date=25 June 2016 }}</ref> Ricciardo finished the race in 2nd. After the start of the race, Verstappen was able to fight his way into the top ten. On lap 34, Verstappen crashed into the barriers, retiring himself from the race.
+
+Since the [[2016 Austrian Grand Prix|Austrian Grand Prix]], the team replaced [[Scuderia Ferrari|Ferrari]] as the best of the rest behind Mercedes, often challenging Mercedes for race victories and finished on the podium at every race except [[2016 Italian Grand Prix|Italy]] and [[2016 Abu Dhabi Grand Prix|Abu Dhabi]]. This was partly due to Verstappen's arrival at the team in Spain which caused Ricciardo to be pushed much more by Verstappen than he was by Kvyat, Ricciardo stating he has learnt from Verstappen's driving techniques in order to improve as a driver.<ref>{{Cite news|url=https://www.autosport.com/f1/news/verstappen-a-racing-nerd-says-red-bull-team-mate-ricciardo-5038344/5038344/|title=Verstappen a 'racing nerd', says Red Bull team-mate Ricciardo|date=16 August 2016|access-date=10 October 2024|work=[[Autosport]]|last=Parkes|first=Ian}}</ref>
+
+[[File:Red Bull duo and Lewis Hamilton 2016 Malaysia Race.jpg|left|thumb|Ricciardo and Verstappen overtake the retiring Hamilton at the [[2016 Malaysian Grand Prix|Malaysian Grand Prix]] to take home Ricciardo's first win in two years]]
+At the [[2016 Malaysian Grand Prix]], the team achieved their first 1–2 in the V6 hybrid era, the first time it has happened since [[2013 Brazilian Grand Prix]], the last race of the V8 era. This came after both Mercedes drivers encountered issues throughout the race: Nico Rosberg was spun at the start of the race, while Hamilton suffered a dramatic explosion of his Mercedes engine whilst leading comfortably. Therefore, Ricciardo was able to achieve his first race win in  [[2014 Belgian Grand Prix|more than 2 years]], while Verstappen came in 2nd. After this race, Red Bull waited for another 6 years to record a 1–2 finish, which was achieved at the [[2022 Emilia Romagna Grand Prix]] by the Red Bull RB12's distant successor, the [[Red Bull Racing RB18|RB18]]. 
+
+At the {{F1 GP|2016|Brazilian}}, Verstappen and Ricciardo qualified fourth and sixth respectively.<ref>{{cite web|title=Formula 1 Grande Premio do Brasil 2016 - Qualifying|url=http://www.formula1.com/en/results.html/2016/races/956/brazil/qualifying.html|website=formula1.com|publisher=Formula One World Championship Limited|access-date=17 November 2016|archive-url=https://web.archive.org/web/20161117112850/http://www.formula1.com/en/results.html/2016/races/956/brazil/qualifying.html|archive-date=17 November 2016|url-status=dead}}</ref> In a rain inflicted race, Verstappen barely managed to avoid hitting the guardrail when he spun on the main straight. After an additional tyre change from intermediates back to rain tyres, he ran in 15th place with just 16 laps remaining. He then made several overtakes in the closing laps to eventually finish on the podium in third place.<ref>{{cite web|last1=Galloway|first1=James|title=Max Verstappen stole the show in Brazil GP, says Mercedes' Toto Wolff|url=http://www.skysports.com/f1/news/31381/10657138/max-verstappen-stole-the-show-in-brazil-gp-says-mercedes-toto-wolff|publisher=Sky Sports|access-date=17 November 2016|archive-url=https://web.archive.org/web/20161117112959/http://www.skysports.com/f1/news/31381/10657138/max-verstappen-stole-the-show-in-brazil-gp-says-mercedes-toto-wolff|archive-date=17 November 2016|date=14 November 2016|url-status=dead}}</ref> He received considerable praise for his performance, with his team principal [[Christian Horner]] calling it "one of the best drives I've seen in Formula 1".<ref>{{cite web|last1=Gill|first1=Pete|last2=Esler|first2=William|title=Max Verstappen's Brazilian GP drive hailed as 'one of the best ever in F1'|url=http://www.skysports.com/f1/news/12040/10656712/max-verstappens-brazilian-gp-drive-hailed-as-one-of-the-best-ever-in-f1|publisher=Sky Sports|access-date=17 November 2016|archive-url=https://web.archive.org/web/20161117113003/http://www.skysports.com/f1/news/12040/10656712/max-verstappens-brazilian-gp-drive-hailed-as-one-of-the-best-ever-in-f1|archive-date=17 November 2016|date=14 November 2016|url-status=dead}}</ref>
+
+== Sponsorship and livery ==
+Red Bull went into the 2016 season with livery changes. The blue tone was changed from a glossy into a dark matte tone. Renewed sponsors including [[Siemens]], [[Pepe Jeans]] and [[Hisense]] while [[Casio]] was dropped. The team also had a strong support deal from [[Aston Martin]] since [[Infiniti]] was no longer partnered with the team due to partnership breakdown.
+
+{{clear}}
+==Complete Formula One results==
+([[:Template:F1 driver results legend 2|key]]) (results in '''bold''' indicate pole position; results in ''italics'' indicate fastest lap)
+{| class="wikitable" style="text-align:center; font-size:90%"
+|-
+! rowspan="2" | Year
+! rowspan="2" | Entrant
+! rowspan="2" | Engine
+! rowspan="2" | Tyres
+! rowspan="2" | Drivers
+! colspan="21" | Grands Prix
+! rowspan="2" | Points
+! rowspan="2" | {{Tooltip|WCC|World Constructors' Championship position}}
+|-
+! [[2016 Australian Grand Prix|AUS]]
+! [[2016 Bahrain Grand Prix|BHR]]
+! [[2016 Chinese Grand Prix|CHN]]
+! [[2016 Russian Grand Prix|RUS]]
+! [[2016 Spanish Grand Prix|ESP]]
+! [[2016 Monaco Grand Prix|MON]]
+! [[2016 Canadian Grand Prix|CAN]]
+! [[2016 European Grand Prix|EUR]]
+! [[2016 Austrian Grand Prix|AUT]]
+! [[2016 British Grand Prix|GBR]]
+! [[2016 Hungarian Grand Prix|HUN]]
+! [[2016 German Grand Prix|GER]]
+! [[2016 Belgian Grand Prix|BEL]]
+! [[2016 Italian Grand Prix|ITA]]
+! [[2016 Singapore Grand Prix|SIN]]
+! [[2016 Malaysian Grand Prix|MAL]]
+! [[2016 Japanese Grand Prix|JPN]]
+! [[2016 United States Grand Prix|USA]]
+! [[2016 Mexican Grand Prix|MEX]]
+! [[2016 Brazilian Grand Prix|BRA]]
+! [[2016 Abu Dhabi Grand Prix|ABU]]
+|-
+! rowspan="4" | {{F1|2016}}
+| rowspan="4" | [[Red Bull Racing]]
+| rowspan="4" | [[TAG Heuer]] F1-2016
+| rowspan="4" | {{tire|Pirelli}}
+|-
+| {{flagicon|AUS}} [[Daniel Ricciardo]]
+|style="background-color:#DFFFDF"| ''4''
+|style="background-color:#DFFFDF"| 4
+|style="background-color:#DFFFDF"| 4
+|style="background-color:#CFCFFF"| 11
+|style="background-color:#DFFFDF"| 4
+|style="background-color:#DFDFDF"|'''2'''
+|style="background-color:#DFFFDF"| 7
+|style="background-color:#DFFFDF"| 7
+|style="background-color:#DFFFDF"| 5
+|style="background-color:#DFFFDF"| 4
+|style="background-color:#ffdf9f"| 3
+|style="background-color:#DFDFDF"|''2''
+|style="background-color:#DFDFDF"| 2
+|style="background-color:#DFFFDF"| 5
+|style="background-color:#DFDFDF"|''2''
+|style="background-color:#ffffbf"| 1
+|style="background-color:#DFFFDF"| 6
+|style="background-color:#ffdf9f"| 3
+|style="background-color:#ffdf9f"| ''3''
+|style="background-color:#dfffdf"| 8
+|style="background-color:#DFFFDF"| 5
+| rowspan="3" style="background-color:#DFDFDF" | '''468'''
+| rowspan="3" style="background-color:#DFDFDF"| '''2nd'''
+|-
+| {{flagicon|RUS}} [[Daniil Kvyat]]
+|style="background-color:#FFFFFF"| DNS
+|style="background-color:#DFFFDF"| 7
+|style="background-color:#ffdf9f"| 3
+|style="background-color:#CFCFFF"| 15
+|style="background-color:|
+|style="background-color:|
+|style="background-color:|
+|style="background-color:|
+|style="background-color:|
+|style="background-color:|
+|style="background-color:|
+|style="background-color:|
+|style="background-color:|
+|style="background-color:|
+|style="background-color:|
+|style="background-color:|
+|style="background-color:|
+|style="background-color:|
+|style="background-color:|
+|style="background-color:|
+|style="background-color:|
+|-
+| {{flagicon|NED}} [[Max Verstappen]]
+|
+|
+|
+|
+|style="background-color:#ffffbf"| 1
+|style="background-color:#efcfff"| Ret
+|style="background-color:#DFFFDF"| 4
+|style="background-color:#DFFFDF"| 8
+|style="background-color:#DFDFDF"| 2
+|style="background-color:#DFDFDF"| 2
+|style="background-color:#DFFFDF"| 5
+|style="background-color:#ffdf9f"| 3
+|style="background-color:#CFCFFF"| 11
+|style="background-color:#DFFFDF"| 7
+|style="background-color:#DFFFDF"| 6
+|style="background-color:#DFDFDF"| 2
+|style="background-color:#DFDFDF"| 2
+|style="background-color:#efcfff"| Ret
+|style="background-color:#DFFFDF"| 4
+|style="background-color:#ffdf9f"| ''3''
+|style="background-color:#DFFFDF"| 4
+|}
+
+==References==
+{{reflist}}
+
+==External links==
+{{commons category|Red Bull RB12}}
+* [http://www.redbullracing.com/car/rb12 The RB12 on Red Bull Racing's official website]
+
+{{F1 cars 2016}}
+{{Red Bull Racing}}
+{{Red Bull}}
+
+{{DEFAULTSORT:Red Bull RB12}}
+[[Category:Red Bull Formula One cars]]
+[[Category:2016 Formula One season cars]]

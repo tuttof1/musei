@@ -1,0 +1,34 @@
+[
+ {
+  "id": "ingresso",
+  "x": 0,
+  "z": 12.5,
+  "file": "pano_ingresso.webp",
+  "giro": -1.5707963267948966,
+  "nome": "Ingresso"
+ },
+ {
+  "id": "fw07",
+  "x": -9.6,
+  "z": 6.6,
+  "file": "pano_fw07.webp",
+  "giro": -1.5707963267948966,
+  "nome": "Williams FW07"
+ },
+ {
+  "id": "fw14",
+  "x": 9.6,
+  "z": -6.4,
+  "file": "pano_fw14.webp",
+  "giro": -1.5707963267948966,
+  "nome": "Williams FW14"
+ },
+ {
+  "id": "box",
+  "x": -5.5,
+  "z": -20.0,
+  "file": "pano_box.webp",
+  "giro": -1.5707963267948966,
+  "nome": "Angolo box"
+ }
+]

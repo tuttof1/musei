@@ -1,0 +1,223 @@
+{{Short description|Formula One racing car}}
+{{more citations needed|date=May 2019}}
+{{Use dmy dates|date=July 2026}}
+{{Racing car
+| name = Williams FW24
+| image = [[File:Williams FW24.jpg|Williams FW24|240px]]
+|caption=The FW24 of [[Ralf Schumacher]]
+| category = [[Formula One]]
+| constructor = [[Williams Grand Prix Engineering|Williams]]
+| technical_ref = <ref>{{Cite web|url=http://atlasf1.autosport.com/news/2002/features/teams/williams.html|title=Atlas F1 News Service, 2002 Teams: BMW.WilliamsF1|website=atlasf1.autosport.com|access-date=16 May 2019}}</ref>
+| designer = [[Patrick Head]] {{smaller|(Technical Director)}}<br/>[[Gavin Fisher]] {{smaller|(Chief Designer)}}<br/> Brian O'Roake {{smaller|(Chief Composites Engineer)}}<br /> Mark Tatham {{smaller|(Chief Mechanical Engineer)}}<br /> Steve Wise {{smaller|(Head of Electronics)}}<br /> [[Geoff Willis]] {{smaller|(Head of Aerodynamics)}}<br /> [[Jason Somerville (engineer)|Jason Somerville]] {{smaller|(Principal Aerodynamicist)}}<br /> Nick Alcock {{smaller|(Principal Aerodynamicist)}}<br />[[Werner Laurenz]] {{smaller|(Technical Engine Director - BMW)}}<br /> [[Heinz Paschen]] {{smaller|(Chief Designer, Engine - BMW)}}
+| predecessor = [[Williams FW23]]
+| successor = [[Williams FW25]]
+| entrants = [[Williams Grand Prix Engineering|BMW Williams F1 Team]]
+| drivers = 5. {{flagicon|GER}} [[Ralf Schumacher]]<br />6. {{flagicon|COL}} [[Juan Pablo Montoya]]
+| chassis = [[carbon fiber|Carbon-fibre]] [[monocoque]]
+| front_suspension = [[Williams Grand Prix Engineering|Williams]] double wishbone, torsion bar, pushrod
+| rear_suspension = [[Williams Grand Prix Engineering|Williams]] double wishbone, coil spring, pushrod
+| engine_name = [[BMW E41 / P80 engine|BMW P82]]
+| capacity = 2998 cc
+| configuration = [[V10 engine|V10]] (90°)
+| aspiration = [[Naturally aspirated engine|naturally aspirated]]
+| power = 880-900 hp @ 19,050 rpm
+| gearbox_name = [[Williams Grand Prix Engineering|Williams]]
+| gears = 7-speed
+| transmission_type = longitudinal semi-automatic sequential
+| differential = 
+| fuel = [[Petrobras]]
+| lubricants = [[Castrol]]
+| tyres = [[Michelin]]
+| debut = [[2002 Australian Grand Prix]]
+| first_win = [[2002 Malaysian Grand Prix]]
+| last_win = 2002 Malaysian Grand Prix
+| last_event = [[2002 Japanese Grand Prix]]
+| races = 17
+| wins = 1
+| constructors_championships = 0
+| drivers_championships = 0
+| poles = 7
+| fastest_laps = 3
+| podiums = 13
+| length = 4540 mm
+| weight = 600 kg
+}}
+The '''Williams FW24''' was the [[Formula One]] car with which the [[Williams Grand Prix Engineering|Williams]] team competed in the [[2002 Formula One World Championship]]. It was driven by German [[Ralf Schumacher]] and Colombian [[Juan Pablo Montoya]]. Test drivers were [[Marc Gené]], [[Giorgio Pantano]] and [[Antônio Pizzonia]].
+
+== Design and development ==
+The car was closely based on the previous year's [[Williams FW23|FW23]], and powered by a development of the ultra-powerful [[BMW]] engine from 2001.
+
+== Season summary ==
+[[Ralf Schumacher]] scored the team's only win of the season in [[2002 Malaysian Grand Prix|Malaysia]], and [[Juan Pablo Montoya]] finishing second saw the team register their first 1–2 finish since the [[1996 Portuguese Grand Prix]].
+
+[[File:Juan Pablo Montoya Pole Montreal GP 2002.jpg|thumb|left|[[Juan Pablo Montoya]] exiting his FW24 after securing pole position for the [[2002 Canadian Grand Prix]]]]
+Montoya set a run of five consecutive [[pole position]]s with the car in midseason (eventually getting seven during the season), and completed the then fastest lap of any circuit in Formula 1 history during qualifying, setting pole position at [[Autodromo Nazionale Monza|Monza]] for the [[2002 Italian Grand Prix|Italian Grand Prix]] with a lap average of 161.449&nbsp;mph (259.827&nbsp;km/h), completing the lap in 1:20.264, breaking the record previously set by former Williams driver [[Keke Rosberg]] at the [[1985 British Grand Prix]] at [[Silverstone Circuit|Silverstone]] who lapped at an average of 160.9&nbsp;mph (258.9&nbsp;km/h) in his [[Honda F1|Honda]] turbo-powered [[Williams FW10]].
+
+Williams finished second in the Constructors' Championship but over 100 points behind Ferrari, with Montoya and Schumacher third and fourth respectively in the Drivers' Championship.
+
+== Sponsorship and livery ==
+The primary colours of the FW24 were white and blue. Williams began the season with [[Compaq]] sponsorship. However, from the [[2002 British Grand Prix|British Grand Prix]] onwards, the team had title sponsorship from [[Hewlett-Packard]], following the merger between the two companies.<ref>{{Cite web|title=WilliamsF1 goes HP|url=https://www.f1network.net/main/s107/st6744.htm|access-date=4 July 2002|website=www.f1network.net}}</ref>
+
+In France, to satisfy regulations banning the advertising of alcohol, the [[Veltins]] logo was replaced with "V??????".
+
+== Other use ==
+On 3 December 2002, [[Nico Rosberg]] conducted his first ever test in a Formula One car in a Williams FW24 [[Circuit de Catalunya]].<ref>{{cite web|url=https://us.motorsport.com/f1/news/rosberg-prepares-for-williams-test/1005486/|title=Rosberg prepares for Williams test|website=Motorsport.com|access-date=12 December 2023}}</ref> At the time, he became the youngest person ever to drive a Formula One car.
+
+In 2003, 4-time [[NASCAR]] Cup Series champion [[Jeff Gordon]] drove the FW24 at the [[Indianapolis Motor Speedway]].
+
+{{clear}}
+
+==Complete Formula One results==
+([[:Template:F1 driver results legend 2|key]]) (results in '''bold''' indicate pole position) 
+{| class="wikitable" style="text-align:center; font-size:95%"
+! Year
+! Team
+! Engine
+! Tyres
+! Drivers
+! 1
+! 2
+! 3
+! 4
+! 5
+! 6
+! 7
+! 8
+! 9
+! 10
+! 11
+! 12
+! 13
+! 14
+! 15
+! 16
+! 17
+! Points
+! WCC
+|- 
+| rowspan="3"| {{F1|2002}}
+| rowspan="3"| [[Williams Racing|Williams]]
+| rowspan="3"| [[BMW in Formula One|BMW]] P82 [[V10 engine|V10]]
+| rowspan="3"| {{tire|Michelin}}
+||
+|| [[2002 Australian Grand Prix|AUS]]
+|| [[2002 Malaysian Grand Prix|MAL]]
+|| [[2002 Brazilian Grand Prix|BRA]]
+|| [[2002 San Marino Grand Prix|SMR]]
+|| [[2002 Spanish Grand Prix|ESP]]
+|| [[2002 Austrian Grand Prix|AUT]]
+|| [[2002 Monaco Grand Prix|MON]]
+|| [[2002 Canadian Grand Prix|CAN]]
+|| [[2002 European Grand Prix|EUR]]
+|| [[2002 British Grand Prix|GBR]]
+|| [[2002 French Grand Prix|FRA]]
+|| [[2002 German Grand Prix|GER]]
+|| [[2002 Hungarian Grand Prix|HUN]]
+|| [[2002 Belgian Grand Prix|BEL]]
+|| [[2002 Italian Grand Prix|ITA]]
+|| [[2002 United States Grand Prix|USA]]
+|| [[2002 Japanese Grand Prix|JPN]]
+| rowspan="3" style="background:#DFDFDF;"|'''92'''
+| rowspan="3" style="background:#DFDFDF;"|'''2nd'''
+|-
+| {{flagicon|DEU}} [[Ralf Schumacher]]
+|style="background:#EFCFFF;"|Ret
+|style="background:#FFFFBF;"| 1
+|style="background:#DFDFDF;"| 2
+|style="background:#FFDF9F;"| 3
+|style="background:#CFCFFF;"| 11<sup>†</sup>
+|style="background:#DFFFDF;"| 4
+|style="background:#FFDF9F;"| 3
+|style="background:#CFCFFF;"| 7
+|style="background:#DFFFDF;"| 4
+|style="background:#CFCFFF;"| 8
+|style="background:#DFFFDF;"| 5
+|style="background:#FFDF9F;"| 3
+|style="background:#FFDF9F;"| 3
+|style="background:#DFFFDF;"| 5
+|style="background:#EFCFFF;"|Ret
+|style="background:#CFCFFF;"| 16
+|style="background:#CFCFFF;"| 11<sup>†</sup>
+|-
+| {{flagicon|COL}} [[Juan Pablo Montoya]]
+|style="background:#DFDFDF;"| 2
+|style="background:#DFDFDF;"| ''2''
+|style="background:#DFFFDF;"| '''''5'''''
+|style="background:#DFFFDF;"| 4
+|style="background:#DFDFDF;"| 2
+|style="background:#FFDF9F;"| 3
+|style="background:#EFCFFF;"|'''Ret'''
+|style="background:#EFCFFF;"|'''''Ret'''''
+|style="background:#EFCFFF;"|'''Ret'''
+|style="background:#FFDF9F;"| '''3'''
+|style="background:#DFFFDF;"| '''4'''
+|style="background:#DFDFDF;"| 2
+|style="background:#CFCFFF;"| 11
+|style="background:#FFDF9F;"| 3
+|style="background:#EFCFFF;"|'''Ret'''
+|style="background:#DFFFDF;"| 4
+|style="background:#DFFFDF;"| 4
+|-
+!colspan="24"| Sources:<ref>{{cite web|title=All championship race entries, in an Williams FW24|url=https://www.chicanef1.com/query.pl?car=Williams&exact=on&carmodel=Williams+FW24&nc=0&sh_year=on&sh_gp=on&sh_carno=on&sh_driver=on&sh_entrant=on&sh_team=on&sh_car=on&sh_eng=on&sh_tyres=on&sh_qualpos=on&sh_gridpos=on&sh_racepos=on&sh_dpts=on&sh_cpts=on&action=Display|work=ChicaneF1|access-date=23 October 2025}}</ref><ref>{{cite web|title=Williams FW24|url=https://www.statsf1.com/en/williams-fw24.aspx|work=StatsF1|access-date=23 October 2025}}</ref>
+|}
+{{sup|†}} Driver did not finish the Grand Prix but was classified as he completed over 90% of the race distance.
+
+==Sponsors==
+
+{| class="wikitable"
+|-
+! Brand
+! Country
+! Placed on
+|-
+|[[HP Inc.|HP]]
+|{{USA}}
+|Front wing, nose, rear wing
+|-
+|[[Compaq]]
+|{{USA}}
+|Sidepods
+|-
+|[[Castrol]]
+|{{GBR}}
+|Rear wing end plate, nose, nosecone
+|-
+|[[Veltins Brewery|Veltins]]
+|{{GER}}
+|Side
+|-
+|[[Petrobras]]
+|{{BRA}}
+|Mirrors, rear wing end plate
+|-
+|[[Reuters]]
+|{{GBR}}
+|Sidepods
+|-
+|[[Allianz]]
+|{{GER}}
+|Front wing end plate, fin
+|-
+|[[BMW]]
+|{{GER}}
+|Nosecone, fin
+|-
+|[[MCI Inc.|WorldCom]]
+|{{USA}}
+|Nose
+|-
+|[[FedEx]]
+|{{USA}}
+|Front wing, nose, fin
+|}
+
+==References==
+{{Reflist}}
+
+==External links==
+{{Commons category}}
+{{Williams}}
+{{F1 cars 2002}}
+
+[[Category:Williams Formula One cars]]
+[[Category:2002 Formula One season cars]]

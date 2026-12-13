@@ -1,0 +1,234 @@
+{{Short description|Formula One racing car}}
+{{Use dmy dates|date=May 2024}}
+{{More citations needed|date=March 2008}}
+{{Racing car |
+  name             = Williams FW28 |
+  image            = [[File:Nico Rosberg 2006 Canada 2.jpg|260px]]
+|caption=[[Nico Rosberg]] driving the FW28 at the [[2006 Canadian Grand Prix]]|
+  category         = [[Formula One]] |
+  constructor      = [[WilliamsF1|Williams]] |
+  designer         = [[Sam Michael]] {{small|(Technical Director)}}<br />[[Jörg Zander]] {{small|(Chief Designer)}} <br /> Clive Cooper {{small|(Head of Design - Composites and Structures)}}<br /> Christopher Brawn {{small|(Head of Design - Suspension, Steering, Breaks)}}<br /> Mark Loasby {{small|(Head of Design - Systems)}}<br /> Steve Wise {{smaller|(Head of Electronics)}}<br />[[Loïc Bigois]] {{small|(Chief Aerodynamicist)}}<br /> [[Alex Hitzinger]] {{smaller|(Engine Chief Designer - Cosworth)}} |
+  predecessor      = [[Williams FW27]] |
+  successor        = [[Williams FW29]] |
+  entrants         = [[WilliamsF1|Williams F1 Team]] |
+  drivers          = 9. {{flagicon|Australia}} [[Mark Webber (racing driver)|Mark Webber]]<br />10. {{flagicon|Germany}} [[Nico Rosberg]] |
+  technical_ref    = {{citation needed|date=September 2019}} |
+  chassis          = [[carbon fiber|Carbon-fibre]] and honeycomb composite structure |
+  front_suspension = [[WilliamsF1|Williams]] carbon-fibre double wishbone arrangement, with composite toe-link and pushrod-activated torsion springs |
+  rear_suspension  = [[WilliamsF1|Williams]] carbon-fibre double wishbone arrangement, with composite toe-link and pushrod-activated torsion springs |
+  engine_name      = [[Cosworth TJ / CA engine|Cosworth CA2006]] and [[Toyota RVX engine|Toyota RVX-06]] (post-season testing only) |
+  capacity         = 2.4-litre |
+  configuration    = [[V8 engine|V8]] (90°) |
+  aspiration       = [[naturally aspirated]] |
+  power  = 755 hp @ 19,250 rpm (314.7 hp/L)<ref>[https://www.grandprixengines.co.uk/Note_108.pdf Note 108. Cosworth 2006 Type CA Series 6 Eg SO25] grandprixengines.co.uk</ref>|
+  gearbox_name     = [[WilliamsF1|Williams]] |
+  gears            = 7-speed|
+  transmission_type = seamless-shift [[Sequential manual transmission|sequential]] semi-automatic |
+  differential     = |
+  fuel             = [[Petrobras]] |
+  lubricants       = [[Castrol]] |
+  tyres            = [[Bridgestone]] |
+  debut            = [[2006 Bahrain Grand Prix]] 
+|last_event=[[2006 Brazilian Grand Prix]]|
+  races            = 18 |
+  wins             = 0 |
+  constructors_championships = 0 |
+  drivers_championships = 0 |
+  poles            = 0 |
+  fastest_laps     = 1 |
+}}
+The '''Williams FW28''' was the car with which the [[WilliamsF1|Williams]] team competed in the {{F1|2006}} [[Formula One]] season. The drivers were [[Mark Webber (racing driver)|Mark Webber]] and rookie [[Nico Rosberg]], the reigning [[GP2 Series]] champion. Webber was in his second year with the team, and teammate Nico Rosberg carried a hint of nostalgia, as Nico's father [[Keke Rosberg|Keke]] had won the {{F1|1982}} F1 championship in a Cosworth-engined Williams.
+
+This was the first V8-powered Williams car since the [[Williams FW12|FW12]] in 1988 and also the first Williams car ran on Bridgestone tyres since the [[Williams FW22|FW22]] in 2000.
+
+==Season overview==
+2006 was very disappointing for the team. The car was dogged by a handling problem which affected the cars on the entry to corners. Despite the effectiveness of the Cosworth engine, the [[Bridgestone]] tyres and the two drivers, the FW28 could only display brief flashes of promise. Too often this promise was compromised by poor reliability - an embarrassment for a team that prided itself on engineering excellence.
+
+The car seemed competitive at the beginning of the year when the cars scored a double points finish with Rosberg setting the [[fastest lap]] of the race on his F1 début at the [[2006 Bahrain Grand Prix|Bahrain Grand Prix]]. An excellent second-row qualifying performance at [[2006 Malaysian Grand Prix|Sepang]] was wasted when both cars suffered engine failures, and the season went downhill from there. Exceptions were [[2006 Australian Grand Prix|Australia]] and [[2006 Monaco Grand Prix|Monaco]], both races where Webber looked a contender for at least a podium finish until retiring on both occasions with hydraulics failure and an exhaust fire respectively.
+
+A note of significance for Webber and Williams came on lap 21 of the [[2006 Australian Grand Prix]]. By leading the lap Webber became the first Australian to have led his home grand prix since the last non-championship AGP was held in [[1984 Australian Grand Prix|1984]].
+
+Williams finished eighth in the Constructors' Championship - the team's lowest finish since its inaugural season in {{F1|1978}}. Unhappy by the team's reliability problems, Webber departed the team at the end of the season to join [[Red Bull Racing]].
+
+==Sponsorship and livery==
+Williams went into the 2006 season with renewed major sponsorships such as [[Allianz]], [[Royal Bank of Scotland|RBS]], [[FedEx]], [[Reuters]], [[Oris]], [[Hamleys]], [[Budweiser]], [[Petrobras]] and [[Castrol]]. The team received new sponsorships such as Mobilecast and [[Tata Group]] while [[Hewlett-Packard]] was discontinued. While it retained the dark blue on white scheme, the stylized "kidney grille" was gone from the nose with the loss of BMW as engine supplier.
+
+At the European and German Grands Prix, the "Budweiser" logo was simplified as "Bud" due to the licensing issues from its parent company, [[Anheuser-Busch]]. At the French and Turkish Grands Prix, the Budweiser logo was completely removed. In these competitions, Budweiser was replaced by [[SeaWorld]].
+
+At the Chinese Grand Prix, the [[Bank of China]] logo was on the sides of the cars.<ref>{{cite web|url=https://web.archive.org/web/20261206121751/https://www.boc.cn/en/bocinfo/bi1/200810/t20081027_8137.html|title=Bank of China to make Grand Prix debut with the Royal Bank of Scotland|website=Boc.cn|access-date=6 December 2026}}</ref>
+
+== FW28B ==
+The Williams FW28B is an interim version of the FW28 the team used to prepare for the 2007 season. After an obviously disappointing 2006, Williams decided to opt for Toyota engines for 2007 and therefore built the FW28B. The car is similar to the FW28 in all aspects except for being powered by Toyota's 2006 engine, the RVX-06.
+
+During winter practice, the team also experimented with new front wings and other aerodynamic parts which helped the development of their new car FW29 car.<ref>{{Cite web|url=https://www.f1technical.net/f1db/cars/928/williams-fw28b|title=Williams FW28B|website=www.f1technical.net|access-date=25 November 2021}}</ref>
+
+==Gallery==
+<gallery>
+Image:Mark Webber 2006.jpg|[[Mark Webber (racing driver)|Mark Webber]] at the [[2006 French Grand Prix]].
+Image:Nico Rosberg Canada 2006.jpg|[[Nico Rosberg]] at the [[2006 Canadian Grand Prix]].
+Image:Alex Wurz Canada 2006.jpg|Test driver [[Alexander Wurz]] at the [[2006 Canadian Grand Prix]].
+</gallery>
+
+{{Clear}}
+
+==Complete Formula One results==
+([[:Template:F1 driver results legend 2|key]]) (results in ''italics'' indicate fastest lap) 
+{| class="wikitable" style="text-align:center; font-size:95%"
+! Year
+! Team
+! Engine
+! Tyres
+! Drivers
+! 1
+! 2
+! 3
+! 4
+! 5
+! 6
+! 7
+! 8
+! 9
+! 10
+! 11
+! 12
+! 13
+! 14
+! 15
+! 16
+! 17
+! 18
+! Points
+! WCC
+|-
+!rowspan="3"| {{F1|2006}}
+|rowspan="3"| [[WilliamsF1|Williams]]
+|rowspan="3"| [[Cosworth]] [[V8 engine|V8]]
+|rowspan="3"| {{tire|Bridgestone}}
+|  
+| [[2006 Bahrain Grand Prix|BHR]]
+| [[2006 Malaysian Grand Prix|MAL]]
+| [[2006 Australian Grand Prix|AUS]]
+| [[2006 San Marino Grand Prix|SMR]]
+| [[2006 European Grand Prix|EUR]]
+| [[2006 Spanish Grand Prix|ESP]]
+| [[2006 Monaco Grand Prix|MON]]
+| [[2006 British Grand Prix|GBR]]
+| [[2006 Canadian Grand Prix|CAN]]
+| [[2006 United States Grand Prix|USA]]
+| [[2006 French Grand Prix|FRA]]
+| [[2006 German Grand Prix|GER]]
+| [[2006 Hungarian Grand Prix|HUN]]
+| [[2006 Turkish Grand Prix|TUR]]
+| [[2006 Italian Grand Prix|ITA]]
+| [[2006 Chinese Grand Prix|CHN]]
+| [[2006 Japanese Grand Prix|JPN]]
+| [[2006 Brazilian Grand Prix|BRA]]
+!rowspan="3"| 11
+!rowspan="3"| 8th
+|-
+| {{flagicon|AUS}} [[Mark Webber (racing driver)|Mark Webber]]
+|style="background:#DFFFDF;"| 6
+|style="background:#EFCFFF;"| Ret
+|style="background:#EFCFFF;"| Ret
+|style="background:#DFFFDF;"| 6
+|style="background:#EFCFFF;"| Ret
+|style="background:#CFCFFF;"| 9
+|style="background:#EFCFFF;"| Ret
+|style="background:#EFCFFF;"| Ret
+|style="background:#CFCFFF;"| 12
+|style="background:#EFCFFF;"| Ret
+|style="background:#EFCFFF;"| Ret
+|style="background:#EFCFFF;"| Ret
+|style="background:#EFCFFF;"| Ret
+|style="background:#CFCFFF;"| 10
+|style="background:#CFCFFF;"| 10
+|style="background:#DFFFDF;"| 8
+|style="background:#EFCFFF;"| Ret 
+|style="background:#EFCFFF;"| Ret 
+|-
+| {{flagicon|DEU}} [[Nico Rosberg]]
+|style="background:#DFFFDF;"| ''7''
+|style="background:#EFCFFF;"| Ret
+|style="background:#EFCFFF;"| Ret
+|style="background:#CFCFFF;"| 11
+|style="background:#DFFFDF;"| 7
+|style="background:#CFCFFF;"| 11
+|style="background:#EFCFFF;"| Ret
+|style="background:#CFCFFF;"| 9
+|style="background:#EFCFFF;"| Ret
+|style="background:#CFCFFF;"| 9
+|style="background:#CFCFFF;"| 14
+|style="background:#EFCFFF;"| Ret
+|style="background:#EFCFFF;"| Ret
+|style="background:#EFCFFF;"| Ret
+|style="background:#EFCFFF;"| Ret
+|style="background:#CFCFFF;"| 11
+|style="background:#CFCFFF;"| 10
+|style="background:#EFCFFF;"| Ret
+|}
+
+==Sponsors==
+
+{| class="wikitable"
+|-
+! Brand
+! Country
+! Placed on
+|-
+|[[Royal Bank of Scotland|RBS]]
+|{{GBR}}
+|Front wing, nose, fin
+|-
+|[[Petrobras]]
+|{{BRA}}
+|Mirrors, nosecone
+|-
+|[[Reuters]]
+|{{GBR}}
+|Sidepods, cockpit side
+|-
+|[[Allianz]]
+|{{GER}}
+|Rear wing
+|-
+|[[FedEx]]
+|{{USA}}
+|Front wing, rear wing end plate
+|-
+|[[Budweiser]]
+|{{USA}}
+|Fin, nose
+|-
+|[[Hamleys]]
+|{{GBR}}
+|Nose, rear wing end plate
+|-
+|[[Oris]]
+|{{SUI}}
+|Front wing end plate
+|-
+|[[MobileCast Media|MobileCast]]
+|{{USA}}
+|Fin
+|-
+|[[Tata Group|Tata]]
+|{{IND}}
+|Nosecone
+|-
+|[[Cosworth]]
+|{{GBR}}
+|Side
+|}
+
+==References==
+*{{cite book| editor-last =Henry| editor-first =Alan| editor-link =Alan Henry| title =[[AUTOCOURSE]] 2006-2007| publisher =Crash Media Group| date =2006| pages =64–66| isbn =1-905334-15-X}}
+<references/>
+
+==External links==
+{{commons category-inline}}
+
+{{Williams}}
+{{F1 cars 2006}}
+
+[[Category:Williams Formula One cars]]
+[[Category:2006 Formula One season cars]]

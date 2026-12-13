@@ -1,0 +1,197 @@
+{{Short description|Formula One racing car}}
+{{Racing car
+| name = Williams FW32
+| image = File:Barrichello Malaysian GP 2010 (cropped).jpg
+| caption = [[Rubens Barrichello]] driving the FW32 at the [[2010 Malaysian Grand Prix|Malaysian Grand Prix]]
+| category = [[Formula One]]
+| constructor = [[WilliamsF1|Williams]]|
+| designer = [[Sam Michael]] {{small|(Technical Director)}}<ref name="Williams FW32 Autosport">{{cite magazine|last=Straw|first=Edd|date=2010-02-04|title=Williams-Cosworth FW32|magazine=[[Autosport]]|volume=199|issue=5|pages=58–61}}</ref><br />[[Ed Wood (engineer)|Ed Wood]] {{small|(Chief Designer)}}<ref name="Williams FW32 Autosport"/><br />Clive Cooper {{small|(Head of Design - Composites and Structures)}}<br /> Christopher Brawn {{small|(Head of Design - Suspension, Steering, Breaks)}}<br /> Mark Loasby {{small|(Head of Design - Systems)}}<br />[[Jon Tomlinson]] {{small|(Head of Aerodynamics)}}<ref name="Williams FW32 Autosport"/>
+| predecessor = [[Williams FW31]]
+| successor = [[Williams FW33]]
+| entrants = [[AT&T]] [[WilliamsF1|Williams]]
+| drivers = 9. {{flagicon|BRA}} [[Rubens Barrichello]]<br/>10. {{flagicon|GER}} [[Nico Hülkenberg]]
+| technical_ref = {{citation needed|date=September 2019}}
+| chassis = Carbon-fibre and honeycomb composite [[monocoque]]
+| front_suspension = Carbon-fibre double wishbone arrangement, with composite toelink and pushrod activated springs and anti-roll bar|
+| rear_suspension = ''as front''
+| length = {{convert|NNNN|mm|in|1|abbr=on}}
+| width = {{convert|NNNN|mm|in|1|abbr=on}}|
+| height = {{convert|NNNN|mm|in|1|abbr=on}}
+| track = {{convert|NNNN|mm|in|1|abbr=on}}
+| wheelbase = {{convert|NNNN|mm|in|1|abbr=on}}
+| engine_name = [[Cosworth TJ / CA engine|Cosworth CA2010]]
+| capacity = {{convert|2.4|L|cuin|0|abbr=on}}
+| configuration = 90° [[V8 engine|V8]], limited to 18,000 RPM
+| aspiration = [[naturally aspirated]]
+| engine_position = [[MR layout|mid-mounted]]
+| gearbox_name = 
+| gears = Seven-speed semi-automatic gearbox with reverse gear
+| transmission_type = Electro-hydraulically actuated seamless shift
+| differential = 
+| power = {{convert|NNN|hp|kW PS|0|abbr=on}}
+| weight = {{convert|620|kg|lb|0|abbr=on}} {{smaller|(including driver)}}
+| fuel = [[BP]]
+| tyres = [[Bridgestone]]<br />[[Rays Engineering|Rays]] Wheels (front and rear): 13"
+| debut = [[2010 Bahrain Grand Prix]]
+| last_event = [[2010 Abu Dhabi Grand Prix]]
+| races = 19
+| wins = 0
+| poles = 1
+| fastest_laps = 0
+| podiums = 0
+}}
+The '''Williams FW32''' was a [[Formula One]] [[motor racing]] car made by [[WilliamsF1|Williams]] for the {{f1|2010}} season and powered by the sport's brand-new entry-level [[Cosworth]] CA2010 engine.<ref>{{cite news |url=http://www.autosport.com/news/report.php/id/76049 |title=Williams 'pleased' with F1 entry |first=Pablo |last=Elizalde |work=autosport.com |publisher=[[Haymarket Group|Haymarket Publications]] |date=2009-06-12 |access-date=2010-01-29}}</ref> The car was driven by [[Rubens Barrichello]] and [[2009 GP2 Series season|2009 GP2 Series]] champion [[Nico Hülkenberg]].
+
+== Pre-season ==
+The car was first driven in shakedown tests at [[Silverstone Circuit|Silverstone]] on January 28<ref>{{cite news|title=Exclusive: First image of new Williams|url=http://www.autosport.com/news/report.php/id/81104|work=autosport.com|publisher=[[Haymarket Group|Haymarket Publications]]|date=2010-01-28|access-date=2010-01-29}}</ref> before it was officially unveiled at the [[Circuit Ricardo Tormo]] near [[Valencia, Spain|Valencia]], [[Spain]] at the first official test on February 1.<ref>{{cite news|title=Barrichello to test on 1 February in Spain|url=http://www.motorsport.com/news/article.asp?ID=354827&FS=F1|work=motorsport.com|publisher=GMM|date=2010-01-12|access-date=2010-01-29|url-status=dead|archive-url=https://web.archive.org/web/20110606073509/http://www.motorsport.com/news/article.asp?ID=354827&FS=F1|archive-date=2011-06-06}}</ref> After Hülkenberg completed the shakedown at Silverstone, Barrichello was given the first day's running at the test, completing 75 laps.<ref>{{cite news|title=Massa ends first test of 2010 on top|first=Jonathan|last=Noble|url=http://www.autosport.com/news/report.php/id/81182|work=autosport.com|publisher=[[Haymarket Group|Haymarket Publications]]|date=2010-02-01|access-date=2010-02-01}}</ref>
+
+In pre-season testing, Barrichello finished at the top of the timesheets once, because of rain.{{citation needed|date=April 2019}} In some sessions, Barrichello was outpaced by his rookie teammate Hülkenberg.{{citation needed|date=April 2019}} Williams was the second team in terms of kilometres covered and showed some reliability, but were off pace from front-runners Red Bull, Ferrari, and McLaren.{{citation needed|date=April 2019}}
+
+== 2010 season ==
+{{Unreferenced section|date=October 2019}}
+
+=== Rounds 1-10 ===
+The season started off with Barrichello finishing 10th at the [[2010 Bahrain Grand Prix|Bahrain Grand Prix]], while Hülkenberg made a mistake at turn 6 and skidded across the track, but recovered to 14th. In the next rounds, Barrichello finished 9th in [[2010 Australian Grand Prix|Australia]], while Hülkenberg was involved in a first-lap incident with [[Kamui Kobayashi]], after the Japanese driver's front wing failed and sent him into the barrier, rebounding into the path of Hülkenberg.
+
+At the third round in [[2010 Malaysian Grand Prix|Malaysia]], Hülkenberg made it to Q3 for the first time, qualifying in 5th place; out-qualifying teammate Barrichello for the first time. Barrichello stalled at the start due to an overheating clutch, while Hülkenberg started well.  He looked set to finish eleventh in the race until [[Fernando Alonso]] blew his engine three laps from the end, thus promoting Hülkenberg to tenth place and with the new-for-2010 [[List of Formula One World Championship points scoring systems|points system]], Hülkenberg scored his first ever Formula One points.  The car looked to be a good midfield contender, but in China the cars both finished in non-points positions.
+
+At the [[2010 Spanish Grand Prix|Spanish Grand Prix]], Barrichello was knocked out in Q1 for the first time. He claimed he had been unable to understand his engineer while out on the circuit. The Circuit de Catalunya has a history of radio-related problems. In the race, Williams gambled on a two-stop strategy for Hülkenberg, a mistake that shunted the German driver down the order where he was caught up in a duel with a struggling Rosberg. Barrichello benefited from [[Lewis Hamilton]]'s late crash to score two points, finishing in 9th, despite starting 18th on the grid and equalled Ayrton Senna's record of highest-scoring Brazilian driver in Formula One. Williams felt the new [[Cosworth TJ / CA engine|Cosworth CA2010]] was not good enough and demanded Cosworth to improve the new engine in every area.<ref>{{Cite web|url=https://www.motorsport.com/f1/news/cosworth-2010-season-review/396011/|title=Cosworth 2010 season review|website=www.motorsport.com|language=en|access-date=2019-04-08|archive-date=2019-04-08|archive-url=https://web.archive.org/web/20190408150012/https://www.motorsport.com/f1/news/cosworth-2010-season-review/396011/|url-status=dead}}</ref>
+
+At the [[2010 Monaco Grand Prix|Monaco Grand Prix]], Barrichello qualified 9th, and Hülkenberg 11th. Barrichello moved up to sixth position through the first corner, while Hülkenberg lost control in the middle of the tunnel and hit the wall, damaging his front left suspension and causing a safety car. Later, Barrichello had a suspension failure caused by hitting a loose drain cover coming out of turn 1, and crashed heavily up the hill. After crashing he threw the car's steering wheel out, as he was sitting in the middle of a 120&nbsp;mph corner with his car on fire. The steering wheel was then run over by [[Karun Chandhok]]'s Hispania. This was the first double non finish for Williams in the season.
+
+At the [[2010 Canadian Grand Prix|Canadian Grand Prix]], Barrichello qualified eleventh, narrowly missing Q3 but his [[Anti-stall (engine)|anti-stall]] system kicked in at the start of the race.  [[Kamui Kobayashi]] and Hülkenberg tangled on the run into the final corners. While Hülkenberg cut the chicane to avoid further contact, Kobayashi was not as lucky and he became the Wall of Champions' 2010 victim. Barrichello recovered well, but he later collided with [[Jaime Alguersuari]] when Alguersuari came across too late to cover his line, the damage blocking Barrichello's left brake duct.
+
+[[File:Rubens Barrichello 2010 Europe.jpg|thumb|left|Barrichello took the team's best finish of the season with fourth place in Valencia.]]
+
+At the [[2010 European Grand Prix|European Grand Prix]] in [[Valencia Street Circuit|Valencia]], the Williams team brought big upgrades and ran their version of the F-duct. Hülkenberg and Barrichello qualified 8th and 9th respectively, with exactly the same time of 1:38.428. Barrichello made a good start, while Hülkenberg defended his 8th position from Mark Webber. Barrichello was running seventh when the safety car was deployed at the end of lap nine, and pulled straight into the pits. On lap 42, Hülkenberg's car started to emit blue smoke from the rear, but it soon stopped. Hülkenberg's right rear tyre delaminated on lap 50, causing damage to his car's exhaust system and became the race's final retirement, while Barrichello defended from Kubica to finish in a strong 4th place. After the race, both Barrichello and Hülkenberg were issued 5 second time penalties for speeding behind the safety car, but it did not affect Barrichello's finishing position because Kubica and Sutil, the two drivers behind him, also received 5 second time penalties. He became the highest-scoring Brazilian driver in Formula One history, overhauling [[Ayrton Senna]]'s career tally of 614 points, which he had been tied with since [[2010 Spanish Grand Prix|Spain]].
+
+At Silverstone, Barrichello again made it into Q3, qualifying 9th. He had a strong race, and finished in 5th. Hülkenberg finished 10th.
+
+=== Rounds 11-19 ===
+At the [[2010 Hungarian Grand Prix|Hungarian Grand Prix]], Hülkenberg made it into Q3, with 10th, while Barrichello qualified 12th. Barrichello did not pit when the safety car came out. Williams had been attempting a similar strategy to BMW Sauber with Kamui Kobayashi in Valencia by having Barrichello pit late and charge back up through the field on super-soft tyres. But he was unable to preserve his position and slipped down the order to eleventh behind Schumacher. He then attempted to glide through the field with ease, but quickly became trapped behind his former teammate. Things came to a head late in the race when Barrichello was able to get close enough to pass Schumacher on the main straight, but Schumacher attempted to pin Barrichello to the wall and force him to back off. However, Schumacher's move came too late, and Barrichello was already alongside him when the Mercedes driver moved over. Barrichello very nearly made contact with the concrete pit wall and was forced across the pit exit, but took the place from Schumacher, who was placed under investigation by the stewards for dangerous driving. He was later issued a ten-place grid penalty for his actions, to be taken at the next race in [[2010 Belgian Grand Prix|Belgium]]. Meanwhile, Hülkenberg finished sixth from 10th on the grid, a career best.
+
+[[File:Prove 81° Gran Premio d'Italia 2010 - Monza -10-09-2010 (4981657559) (cropped).jpg|thumb|right|Hülkenberg took seventh during the {{F1 GP|2010|Italian}}.]]
+
+Barrichello celebrated his 300th Grand Prix at the [[2010 Belgian Grand Prix|Belgian Grand Prix]], but retired in damp conditions after colliding with [[Fernando Alonso]]'s Ferrari on the first lap at the last chicane. Before the race, he was elected as Chairman of the [[Grand Prix Drivers' Association]] to replace the outgoing [[Nick Heidfeld]].
+
+In [[2010 Singapore Grand Prix|Singapore]], the FW32 sported a new front wing, and Barrichello put this to good use to set the sixth fastest time in qualifying, although Williams technical director [[Sam Michael]] reckoned the car was fast enough to be a couple of positions higher. In the race, he lost positions to [[Robert Kubica]] and [[Nico Rosberg]] at the start.  Hülkenberg and Petrov's wheels made contact and both drivers went off the circuit on the same lap; Hülkenberg managed to move ahead of Petrov. On lap 44, Hülkenberg, in ninth, made a mistake  which allowed Massa to momentarily take advantage, but he fought back and retained ninth position. Massa then overtook both Hülkenberg and Massa, and on the last lap, Hülkenberg was fighting Sutil for 9th, but was held off, and finished 10th. Barrichello had a solid run to sixth at the finish.
+
+At the new [[2010 Korean Grand Prix|Korean Grand Prix]], Barrichello qualified 10th and Hülkenberg 11th. In a wet race Barrichello suffered heavy tyre wear on the intermediates that he was running on. Kubica took eighth place from Hülkenberg by taking the inside line at the third corner. Hülkenberg then spun off the track on lap fifty-two and made a pit stop for new tyres because his engineer on the pit-wall told him one of his tyres had developed a slow puncture. In the closing stages of the race Barrichello was passed by [[Robert Kubica]] and [[Vitantonio Liuzzi]], dropping him to seventh place at the finish, while Hülkenberg passed Alguersuari on the final lap to finish in tenth.
+
+At [[2010 Brazilian Grand Prix|Interlagos]], with a track drying and no rain falling, the first part of qualifying eliminated the new teams and [[Adrian Sutil]]. In Q3, the top ten qualifiers saw a track drying so much that after a round of laps in intermediate tyres and times up to 1:16's, the teams opted for slick tyres. This tyre gamble proved successful for Hülkenberg, who took advantage of the situation and qualified over a second ahead of the next quickest cars, taking his first pole position. This also gave the [[WilliamsF1|Williams]] team their first pole since [[Nick Heidfeld]] qualified on pole at the [[2005 European Grand Prix]], and the first pole for [[Cosworth]] since the [[1999 French Grand Prix]]. Hülkenberg gained his first Formula One pole position, by 1.049 seconds over [[Sebastian Vettel]]. Barrichello qualified a strong sixth. Hülkenberg lost the lead on the first lap,  and he eventually finished the race in eighth place, having been passed by drivers in more competitive cars. For Barrichello, after a delayed pitstop, his traditional bad luck on home soil returned when he suffered a puncture after briefly colliding with [[Jaime Alguersuari]], costing him any chance of scoring points.
+
+In [[2010 Abu Dhabi Grand Prix|Abu Dhabi]] Barrichello qualified strongly in seventh place, and maintained that position shortly after the start. However, when the safety car was deployed following [[Michael Schumacher]]'s and [[Vitantonio Liuzzi]]'s crash, many drivers like [[Robert Kubica]], [[Vitaly Petrov]] and [[Nico Rosberg]] took advantage of this by pitting early. This had a negative effect as they did not need to pit again, and Barrichello finished outside of the points. Hülkenberg qualified 15th, and finished 16th. After the race,  team boss [[Frank Williams (Formula One)|Frank Williams]] confirmed that Hülkenberg would not be driving for the team in [[2011 Formula One World Championship|2011]], while Barrichello would be retained.
+
+By the end of the season, they beat [[Force India]] in the constructors championship by 1 point, coming 6th with 69 points.
+
+==Complete Formula One results==
+([[:Template:F1 driver results legend 2|key]]) (results in '''bold''' indicate pole position; results in ''italics'' indicate fastest lap)
+{| class="wikitable" style="text-align:center; font-size:95%"
+|-
+! Year
+! Entrant
+! Engine
+! Tyres
+! Drivers
+! 1
+! 2
+! 3
+! 4
+! 5
+! 6
+! 7
+! 8
+! 9
+! 10
+! 11
+! 12
+! 13
+! 14
+! 15
+! 16
+! 17
+! 18
+! 19
+! Points
+! WCC
+|-
+!rowspan=3| {{F1|2010}}
+|rowspan=3| [[AT&T]] [[WilliamsF1|Williams]]
+|rowspan=3| [[Cosworth TJ / CA engine|Cosworth ''CA2010'']] [[V8 engine|V8]]
+|rowspan=3| {{tire|Bridgestone}}
+|
+| [[2010 Bahrain Grand Prix|BHR]]
+| [[2010 Australian Grand Prix|AUS]]
+| [[2010 Malaysian Grand Prix|MAL]]
+| [[2010 Chinese Grand Prix|CHN]]
+| [[2010 Spanish Grand Prix|ESP]]
+| [[2010 Monaco Grand Prix|MON]]
+| [[2010 Turkish Grand Prix|TUR]]
+| [[2010 Canadian Grand Prix|CAN]]
+| [[2010 European Grand Prix|EUR]]
+| [[2010 British Grand Prix|GBR]]
+| [[2010 German Grand Prix|GER]]
+| [[2010 Hungarian Grand Prix|HUN]]
+| [[2010 Belgian Grand Prix|BEL]]
+| [[2010 Italian Grand Prix|ITA]]
+| [[2010 Singapore Grand Prix|SIN]]
+| [[2010 Japanese Grand Prix|JPN]]
+| [[2010 Korean Grand Prix|KOR]]
+| [[2010 Brazilian Grand Prix|BRA]]
+| [[2010 Abu Dhabi Grand Prix|ABU]]
+!rowspan=3| 69
+!rowspan=3| 6th
+|-
+| [[Rubens Barrichello|Barrichello]]
+|style="background:#DFFFDF;"| 10
+|style="background:#DFFFDF;"| 8
+|style="background:#CFCFFF;"| 12
+|style="background:#CFCFFF;"| 12
+|style="background:#DFFFDF;"| 9
+|style="background:#EFCFFF;"| Ret
+|style="background:#CFCFFF;"| 14
+|style="background:#CFCFFF;"| 14
+|style="background:#DFFFDF;"| 4
+|style="background:#DFFFDF;"| 5
+|style="background:#CFCFFF;"| 12
+|style="background:#DFFFDF;"| 10
+|style="background:#EFCFFF;"| Ret
+|style="background:#DFFFDF;"| 10
+|style="background:#DFFFDF;"| 6
+|style="background:#DFFFDF;"| 9
+|style="background:#DFFFDF;"| 7
+|style="background:#CFCFFF;"| 14
+|style="background:#CFCFFF;"| 12
+|-
+| [[Nico Hülkenberg|Hülkenberg]]
+|style="background:#CFCFFF;"| 14
+|style="background:#EFCFFF;"| Ret
+|style="background:#DFFFDF;"| 10
+|style="background:#CFCFFF;"| 15
+|style="background:#CFCFFF;"| 16
+|style="background:#EFCFFF;"| Ret
+|style="background:#CFCFFF;"| 17
+|style="background:#CFCFFF;"| 13
+|style="background:#EFCFFF;"| Ret
+|style="background:#DFFFDF;"| 10
+|style="background:#CFCFFF;"| 13
+|style="background:#DFFFDF;"| 6
+|style="background:#CFCFFF;"| 14
+|style="background:#DFFFDF;"| 7
+|style="background:#DFFFDF;"| 10
+|style="background:#EFCFFF;"| Ret
+|style="background:#DFFFDF;"| 10
+|style="background:#DFFFDF;"| '''8'''
+|style="background:#CFCFFF;"| 16
+|}
+
+==References==
+{{Reflist}}
+
+==External links==
+{{commons category}}
+{{Williams}}
+{{F1 cars 2010}}
+
+[[Category:Williams Formula One cars|Williams FW32]] <!-- please leave the sort key, to guard against bots adding bad DEFAULTSORTs -->
+[[Category:2010 Formula One season cars]]

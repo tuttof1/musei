@@ -1,0 +1,326 @@
+===== Red_Bull_RB1
+| designer = David Pitchforth (Managing Director - Technical)<br /> Ian Pocock (Engineering Director)<br /> Rob Taylor (Chief Designer)<br /> Chris Hammond (Head of Vehicle Science)<br /> Ben Agathangelou (Head of Aerodynamics)<br /> Alex Hitzinger (Engine Chief Designer - Cosworth)
+| drivers = 14. David Coulthard<br />15. Christian Klien<br />15. Vitantonio Liuzzi
+| engine_name = Cosworth TJ2005
+| engine_position = mid engined
+| debut = 2005 Australian Grand Prix
+| last_event = 2005 Chinese Grand Prix
+| races = 19
+| constructors_championships = 0
+| drivers_championships = 0
+| wins = 0
+| poles = 0
+===== Red_Bull_RB10
+| designer = Adrian Newey (Chief Technical Officer)<br />Rob Marshall (Chief Designer)<br />Pierre Waché (Chief Engineer, Performance)<br /> Giles Wood (Chief Engineer, Simulation and Analysis) <br /> Steve Winstanley (Deputy Chief Designer, Composites and Structures)<br /> David Worner (Deputy Chie
+| drivers = 1. Sebastian Vettel<br />3. Daniel Ricciardo
+| length = 5070 mm
+| engine_name = Renault Energy F1-2014
+| engine_position = <br />mid-mounted.
+| debut = 2014 Australian Grand Prix
+| first_win = 2014 Canadian Grand Prix
+| last_win = 2014 Belgian Grand Prix
+| last_event = 2014 Abu Dhabi Grand Prix
+| races = 19
+| wins = 3
+| poles = 0
+===== Red_Bull_RB12
+| designer = Adrian Newey (Chief Technical Officer)<br />Rob Marshall (Chief Engineering Officer)<br /> Rob Gray (Chief Designer)<br /> Steve Winstanley (Deputy Chief Designer, Composites and Structures)<br /> David Worner (Deputy Chief Designer, Mechanics and Suspension)<br />Pierre Waché (Chief En
+| drivers = 3. Daniel Ricciardo<br />26. Daniil Kvyat<br />33. Max Verstappen
+| length = 
+| engine_name = Mecachrome-built and assembled Renault R.E.16 (rebadged as TAG Heuer F1-2016)
+| engine_position = in a mid-mounted, rear-wheel drive layout
+| debut = 2016 Australian Grand Prix
+|first_win=2016 Spanish Grand Prix
+|last_win=2016 Malaysian Grand Prix
+|last_event=2016 Abu Dhabi Grand Prix
+| races = 21
+| wins = 2
+| poles = 1
+===== Red_Bull_RB14
+| designer = Adrian Newey (Chief Technical Officer)<br />Rob Marshall (Chief Engineering Officer)<br /> Rob Gray (Chief Designer)<br /> Steve Winstanley (Deputy Chief Designer, Composites and Structures)<br /> David Worner (Deputy Chief Designer, Mechanics and Suspension)<br />Pierre Waché (Chief En
+| engine_name = Renault R.E.18 (rebadged as TAG Heuer F1-2018),
+| engine_position = in a mid-mounted, rear-wheel drive layout
+| length = 
+| drivers = {{0}}3.&nbsp; Daniel Ricciardo <br> 33. Max Verstappen
+| debut = 2018 Australian Grand Prix
+| first_win = 2018 Chinese Grand Prix
+| last_win = 2018 Mexican Grand Prix
+| last_event = 2018 Abu Dhabi Grand Prix
+| races = 21
+| wins = 4
+| poles = 2
+===== Red_Bull_RB15
+| designer = Adrian Newey (Chief Technical Officer)<br />Pierre Waché (Technical Director)<br />Rob Marshall (Chief Engineering Officer)<br /> Rob Gray (Chief Designer)<br /> Steve Winstanley (Deputy Chief Designer, Composites and Structures)<br /> David Worner (Deputy Chief Designer, Mechanics and 
+| engine_name = Honda RA619H
+| engine_position = in a mid-mounted, rear-wheel drive layout
+| length = 5400 mm
+| drivers = {{ubl|10. Pierre Gasly|23. Alexander Albon|33. Max Verstappen}}
+| debut = 2019 Australian Grand Prix
+| first_win = 2019 Austrian Grand Prix
+| last_win = 2019 Brazilian Grand Prix
+| last_event = 2019 Abu Dhabi Grand Prix
+| races = 21
+| wins = 3
+| poles = 2
+===== Red_Bull_RB16B
+| designer = Adrian Newey (Chief Technical Officer)<br /> Pierre Waché (Technical Director)<br /> Rob Marshall (Chief Engineering Officer)<br />Paul Monaghan (Chief Engineer, Car Engineering)<br/>Guillaume Cattelani (Chief Engineer, Technology and Analysis Tools)<br />Rob Gray (Chief Designer)<br />
+| engine_name = '''2020'''<br> Honda RA620H, {{convert|1.6|L|cuin|0|abbr=on|lk=on}} direct injection V6 turbocharged engine limited to 15,000 rpm peak power produced 1010 hp weight 150 kg in a mid-mounted, rear-wheel drive layout<br><br>'''2021'''<br>Honda RA621H, {{convert|1.6|L|cuin|0|abbr=on|lk=o
+| engine_position = 
+| length = 
+| drivers = 11. Sergio Pérez <br> 23. Alexander Albon <br> 33. Max Verstappen
+| debut = {{F1GP||2020 Austrian}}
+| first_win = 70th Anniversary Grand Prix
+| last_win = 2021 Abu Dhabi Grand Prix
+| last_event = 2021 Abu Dhabi Grand Prix
+| races = 39
+| wins = 13
+| poles = 11
+| constructors_championships = 0
+| drivers_championships = 1 (2021, Max Verstappen)
+===== Red_Bull_RB18
+| designer = {{Ubl
+| engine_name = Red Bull RBPTH001<hr>{{convert|1.6|L|cuin|0|abbr=on|lk=on}}
+| engine_position = 
+| length = 
+| drivers = {{ubl|{{0}}1. Max Verstappen|11. Sergio Pérez}}
+| debut = 2022 Bahrain Grand Prix
+| first_win = 2022 Saudi Arabian Grand Prix
+| last_win = 2022 Abu Dhabi Grand Prix
+| last_event = 2022 Abu Dhabi Grand Prix
+| races = 22
+| wins = 17
+| poles = 8
+| constructors_championships = 1 (2022)
+| drivers_championships = 1 (2022, Max Verstappen)
+===== Red_Bull_RB19
+| designer = {{Ubl
+| engine_name = Honda RBPTH001<hr>{{convert|1.6|L|cuin|0|abbr=on|lk=on}}
+| engine_position = 
+| length = {{convert|NNNN|mm|in|1|abbr=on}}
+| drivers = {{ubl|{{0}}1. Max Verstappen|11. Sergio Pérez}}
+| debut = 2023 Bahrain Grand Prix
+| first_win = 2023 Bahrain Grand Prix
+| last_win = 2023 Abu Dhabi Grand Prix
+| last_event = 2023 Abu Dhabi Grand Prix
+| races = 22
+| wins = 21
+| poles = 14
+| constructors_championships = 1 (2023)
+| drivers_championships = 1 (2023, Max Verstappen)
+===== Red_Bull_RB2
+| designer = Mark Smith (Technical Director)<br> Rob Taylor (Chief Designer)<br> Anton Stipinovich (Head of R&D - Controls and Development)<br /> Andrew Green (Head of R&D - Testing and Vehicle Dynamics)<br /> Ben Agathangelou (Head of Aerodynamics)
+| drivers = 14. David Coulthard<br>15. Christian Klien<br>15. Robert Doornbos
+| engine_name = Ferrari Tipo 056 90-degree V8
+| debut = 2006 Bahrain Grand Prix
+|last_event=2006 Brazilian Grand Prix
+| races = 18
+| wins = 0
+| constructors_championships = 0
+| drivers_championships = 0
+| poles = 0
+===== Red_Bull_RB20
+| designer = {{Ubl
+| engine_name = Honda RBPTH002
+| drivers = {{ubl|{{0}}1. Max Verstappen|11. Sergio Pérez}}
+| races = 24
+| wins = 9
+| poles = 8
+| constructors_championships = 
+| drivers_championships = 1 (2024, Max Verstappen)
+| debut = 2024 Bahrain Grand Prix
+| first_win = 2024 Bahrain Grand Prix
+| last_win = 2024 Qatar Grand Prix
+| last_event = 2024 Abu Dhabi Grand Prix
+===== Red_Bull_RB3
+
+===== Red_Bull_RB6
+| designer = Adrian Newey (Chief Technical Officer)<br>Rob Marshall (Chief Designer)<br /> Steve Winstanley (Deputy Chief Designer, Composites and Structures)<br /> David Worner (Deputy Chief Designer, Mechanics and Suspension)<br />Mark Ellis (Chief Engineer, Performance)<br /> Andrew Green (Head o
+| drivers = 5. Sebastian Vettel <br/>6. Mark Webber 
+| engine_name = Renault RS27-2010
+| engine_position = mid-mounted
+| debut = 2010 Bahrain Grand Prix
+|first_win=2010 Malaysian Grand Prix
+|last_win=2010 Abu Dhabi Grand Prix
+|last_event=2010 Abu Dhabi Grand Prix
+| races = 19
+| wins = 9
+| poles = 15
+| constructors_championships = 1 (2010)
+| drivers_championships = 1 (2010, Sebastian Vettel)
+===== Red_Bull_RB7
+| designer = Adrian Newey (Chief Technical Officer)<br>Rob Marshall (Chief Designer)<br />Mark Ellis (Chief Engineer, Performance)<br /> Giles Wood (Chief Engineer, Simulation and Analysis)<br /> Steve Winstanley (Deputy Chief Designer, Composites and Structures)<br /> David Worner (Deputy Chief Des
+| drivers = 1. Sebastian Vettel <br/>2. Mark Webber
+| length = {{convert|NNNN|mm|in|1|abbr=on}}
+| engine_name = Renault RS27-2011
+| engine_position = mid-mounted
+| debut = 2011 Australian Grand Prix
+| first_win = 2011 Australian Grand Prix
+| last_win = 2011 Brazilian Grand Prix
+| last_event = 2011 Brazilian Grand Prix
+| races = 19
+| wins = 12
+| poles = 18
+| constructors_championships = 1 (2011)
+| drivers_championships = 1 (2011, Sebastian Vettel)
+===== Red_Bull_RB8
+| designer = Adrian Newey (Chief Technical Officer)<br>Rob Marshall (Chief Designer)<br />Mark Ellis (Chief Engineer, Performance)<br /> Giles Wood (Chief Engineer, Simulation and Analysis)<br /> Steve Winstanley (Deputy Chief Designer, Composites and Structures)<br /> David Worner (Deputy Chief Des
+| drivers = 1. Sebastian Vettel<br />2. Mark Webber
+| length = {{convert|NNNN|mm|in|1|abbr=on}}
+| engine_name = Renault RS27-2012
+| engine_position = mid-mounted 750 hp @ 18,000 rpm
+| debut = 2012 Australian Grand Prix
+| first_win = 2012 Bahrain Grand Prix
+| last_win = 2012 Indian Grand Prix
+| last_event = 2012 Brazilian Grand Prix
+| races = 20
+| wins = 7
+| poles = 8
+| constructors_championships = 1 (2012)
+| drivers_championships = 1 (2012, Sebastian Vettel)
+===== Williams_FW07
+|first_win=1979 British Grand Prix
+|last_win=1981 Caesars Palace Grand Prix
+|last_event=1982 United States Grand Prix West
+ |races = 43 |
+===== Williams_FW08
+| designer = Patrick Head (Technical Director)<br /> Frank Dernie (Head of Aerodynamics and R&D)
+| drivers = 5. Derek Daly<br>6./1. Keke Rosberg<br>2. Jacques Laffite<br>42. Jonathan Palmer
+| engine_position = mid-engine, longitudinally mounted
+| engine_name = Ford Cosworth DFV,
+| debut = 1982 Belgian Grand Prix
+| first_win = 1982 Swiss Grand Prix
+| last_win = 1983 Monaco Grand Prix
+| last_event = 1983 European Grand Prix
+| races = 27
+| constructors_championships = 0
+| drivers_championships = 1 (1982 – Keke Rosberg)
+| wins = 2
+| poles = 2
+===== Williams_FW14
+| designer = Patrick Head (Technical Director)<br />Adrian Newey (Chief Designer)<br />Paddy Lowe (Head of Special Projects)<br /> Steve Wise (Head of Electronics)<br />Frank Dernie (Head of Chassis)<br />Eghbal Hamidy (Chief Aerodynamicist)<br>Bernard Dudot (Chief Engine Designer)
+| drivers = 5. Nigel Mansell<br>6. Riccardo Patrese
+| engine_name = 1991–1992: Renault RS3C, {{convert|3493|cc|cuin|1|abbr=on}}, 67° V10, NA, mid-engine, longitudinally mounted. <br> 1992: Renault RS4, {{convert|3493|cc|cuin|1|abbr=on}}, 67° V10, NA, mid-engine, longitudinally mounted.
+| debut = 1991 United States Grand Prix
+|first_win=1991 Mexican Grand Prix
+|last_win=1992 Japanese Grand Prix
+|last_event=1992 Australian Grand Prix
+| races = 32
+| wins = 17
+| constructors_championships = 1 (1992)
+| drivers_championships = 1 (1992, Nigel Mansell)
+| poles = 21
+===== Williams_FW16
+| designer = Patrick Head (Technical Director)<br />Adrian Newey (Chief Designer)<br />Eghbal Hamidy (Chief Aerodynamicist)<br />Bernard Dudot (Chief Engine Designer (Renault Sport))
+| drivers = 0. Damon Hill<br />2. Ayrton Senna<br />2. Nigel Mansell<br />2. David Coulthard
+| length = {{convert|NNNN|mm|in|1|abbr=on}}
+| engine_name = ''Renault RS6'' / ''RS6B'' / ''RS6C'',
+| engine_position = mid-engine, longitudinally mounted
+| debut = 1994 Brazilian Grand Prix
+| first_win = 1994 Spanish Grand Prix
+| last_win = 1994 Australian Grand Prix
+| last_event = 1994 Australian Grand Prix
+| races = 16
+| wins = 7
+| constructors_championships = 1 (1994)
+| drivers_championships = 0
+| poles = 6
+===== Williams_FW19
+| designer = Patrick Head (Technical Director)<br />Adrian Newey (Chief Designer)<br />Geoff Willis (Chief Aerodynamicist)<br>Bernard Dudot (Chief Engine Designer (Renault))
+| drivers = 3. Jacques Villeneuve<br />4. Heinz-Harald Frentzen
+| engine_name = Renault RS9 / RS9A / RS9B
+| engine_position = mid-engined
+| debut = 1997 Australian Grand Prix
+|first_win=1997 Brazilian Grand Prix
+|last_win=1997 Luxembourg Grand Prix
+|last_event=1997 European Grand Prix
+| races = 17
+| wins = 8
+| constructors_championships = 1 (1997)
+| drivers_championships = 1 (1997, Jacques Villeneuve)
+| poles = 11
+===== Williams_FW24
+| designer = Patrick Head (Technical Director)<br/>Gavin Fisher (Chief Designer)<br/> Brian O'Roake (Chief Composites Engineer)<br /> Mark Tatham (Chief Mechanical Engineer)<br /> Steve Wise (Head of Electronics)<br /> Geoff Willis (Head of Aerodynamics)<br /> Jason Somerville (Principal Aerodynamic
+| drivers = 5. Ralf Schumacher<br />6. Juan Pablo Montoya
+| engine_name = BMW P82
+| debut = 2002 Australian Grand Prix
+| first_win = 2002 Malaysian Grand Prix
+| last_win = 2002 Malaysian Grand Prix
+| last_event = 2002 Japanese Grand Prix
+| races = 17
+| wins = 1
+| constructors_championships = 0
+| drivers_championships = 0
+| poles = 7
+| length = 4540 mm
+===== Williams_FW27
+| designer = Patrick Head {{small|(Engineering Director)}}<br />Sam Michael {{small|(Technical Director)}}<br />Gavin Fisher {{small|(Chief Designer)}}<br/> Brian O'Roarke (Chief Composites Engineer)<br /> Mark Tatham (Chief Mechanical Engineer)<br /> Steve Wise (Head of Electronics)<br />Loïc Bigoi
+| drivers = 7. Mark Webber<br />8. Nick Heidfeld<br />8. Antônio Pizzonia
+| engine_position = Mid-mounted
+| engine_name = BMW P84/5
+| debut = 2005 Australian Grand Prix
+|last_event=2005 Chinese Grand Prix
+| races = 19
+| constructors_championships = 0
+| drivers_championships = 0
+| wins = 0
+| poles = 1
+===== Williams_FW28
+|last_event=2006 Brazilian Grand Prix|
+===== Williams_FW30
+| designer = Sam Michael {{small|(Technical Director)}}<br/>Ed Wood {{small|(Chief Designer)}}<br/>Clive Cooper {{small|(Head of Design - Composites and Structures)}}<br /> Christopher Brawn {{small|(Head of Design - Suspension, Steering, Breaks)}}<br /> Mark Loasby {{small|(Head of Design - Systems
+| drivers = 7. Nico Rosberg<br>8. Kazuki Nakajima
+| engine_name = Toyota ''RVX-08''
+| engine_position = mid-mounted.
+| debut = 2008 Australian Grand Prix
+| last_event = 2008 Brazilian Grand Prix
+| races = 18
+| wins = 0
+| constructors_championships = 
+| drivers_championships = 
+| poles = 0
+===== Williams_FW32
+| designer = Sam Michael {{small|(Technical Director)}}<br />Ed Wood {{small|(Chief Designer)}}<br />Clive Cooper {{small|(Head of Design - Composites and Structures)}}<br /> Christopher Brawn {{small|(Head of Design - Suspension, Steering, Breaks)}}<br /> Mark Loasby {{small|(Head of Design - Syste
+| drivers = 9. Rubens Barrichello<br/>10. Nico Hülkenberg
+| length = {{convert|NNNN|mm|in|1|abbr=on}}
+| engine_name = Cosworth CA2010
+| engine_position = mid-mounted
+| debut = 2010 Bahrain Grand Prix
+| last_event = 2010 Abu Dhabi Grand Prix
+| races = 19
+| wins = 0
+| poles = 1
+===== Williams_FW34
+| designer = Mike Coughlan (Technical Director)<br/>Ed Wood (Chief Designer)<br />Clive Cooper {{small|(Head of Design - Composites and Structures)}}<br /> Christopher Brawn {{small|(Head of Design - Suspension, Steering, Breaks)}}<br /> Mark Loasby {{small|(Head of Design - Systems)}}<br>Jason Some
+| drivers = 18. Pastor Maldonado<br/>19. Bruno Senna
+| length = {{convert|NNNN|mm|in|1|abbr=on}}
+| engine_name = Renault RS27-2012
+| engine_position = mid-mounted
+| debut = 2012 Australian Grand Prix
+| first_win = 2012 Spanish Grand Prix
+| last_win = 2012 Spanish Grand Prix
+| last_event = 2012 Brazilian Grand Prix
+| races = 20
+| wins = 1
+| poles = 1
+===== Williams_FW35
+| designer = Mike Coughlan (Technical Director)<br>Ed Wood (Chief Designer)<br />Clive Cooper (Head of Design - Composites and Structures)<br /> Christopher Brawn (Head of Design - Suspension, Steering, Breaks)<br /> Mark Loasby (Head of Design - Systems)<br>Richard Ashford (Head of Design - Transmi
+| drivers = 16. Pastor Maldonado<br> 17. Valtteri Bottas
+| length = {{convert|NNNN|mm|in|1|abbr=on}}
+| engine_name = Renault RS27-2013
+| engine_position = mid-mounted.
+| debut = 2013 Australian Grand Prix
+| last_event = 2013 Brazilian Grand Prix
+| races = 19
+| wins = 0
+| poles = 0
+===== Williams_FW48
+| designer = {{ubl
+| length = {{convert|NNNN|mm|in|1|abbr=on}}
+| engine_name = Mercedes-AMG M17
+| engine_position = 
+| drivers = {{ubl|23. Alexander Albon|55. Carlos Sainz Jr.}}
+| debut = 2026 Australian Grand Prix
+| last_event = 2026 Abu Dhabi Grand Prix
+| races = {{sum|{{F1cstat|WIL|entries}}|-851}}
+| wins = {{sum|{{F1cstat|WIL|wins}}|-114}}
+| poles = {{sum|{{F1cstat|WIL|poles}}|-128}}

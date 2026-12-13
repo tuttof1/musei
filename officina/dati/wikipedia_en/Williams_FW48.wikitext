@@ -1,0 +1,188 @@
+{{Short description|2026 Formula One car}}
+{{Racing car
+| name = Williams FW48
+| image = FIA F1 Austria 2026 Nr. 23 Albon (1).jpg
+| caption = Williams FW48 driven by [[Alexander Albon]] at the [[2026 Austrian Grand Prix]]
+| category = [[Formula One]]
+| designer = {{ubl
+  |[[Pat Fry]] {{small|(Chief Technical Officer)}} 
+  |[[Matt Harman]] {{small|(Technical Director, Engineering)}}
+  |[[Angelos Tsiaparas]] {{small|(Chief Engineer)}}
+  |Steve Winstanley {{small|(Chief Engineer - Composites and Structures)}}
+  |Fabrice Moncade {{small|(Chief Engineer - Vehicle Dynamics & Computer Science)}}
+  |Jonathan Carter {{small|(Deputy Chief Designer)}}
+  |[[Richard Frith (engineer)|Richard Frith]] {{small|(Head of Performance Systems)}}
+  |[[Adam Kenyon]] {{small|(Head of Aerodynamics)}}
+  |Juan Molina {{small|(Chief Aerodynamicist)}}
+  }}
+| predecessor = [[Williams FW47]]
+| successor = Williams FW50
+| chassis = Carbon-fibre monocoque, laminated from carbon epoxy and honeycomb
+| front_suspension = Double wishbone, pull-rod activated springs and anti-roll bar
+| rear_suspension = Multi-link, push-rod activated springs and anti-roll bar
+| length = {{convert|NNNN|mm|in|1|abbr=on}}
+| width = {{convert|NNNN|mm|in|1|abbr=on}}
+| height = {{convert|NNNN|mm|in|1|abbr=on}}
+| track = {{convert|NNNN|mm|in|1|abbr=on}}
+| wheelbase = {{convert|NNNN|mm|in|1|abbr=on}}
+| engine_name = [[Mercedes AMG High Performance Powertrains|Mercedes-AMG M17]]
+| capacity = {{convert|NNNN|cc|cuin|1|abbr=on}}
+| configuration = 
+| engine_position = 
+| gearbox_name = Mercedes-AMG
+| gears = 8 forward + 1 reverse gear
+| transmission_type = seamless sequential semi-automatic shift plus reverse gear, gear selection electro-hydraulically actuated
+| battery = Lithium-ion battery
+| power = {{convert|NNN|hp|kW PS|0|abbr=on}}
+| weight = 772.4 kg (including driver, excluding fuel)
+| fuel = [[Gulf Oil|Gulf]]
+| lubricants = [[Gulf Oil|Gulf]]
+| tyres = [[Pirelli]] P Zero (dry)<br />[[Pirelli]] Cinturato (wet)
+| image_size = 
+| constructor = [[Williams Racing|Williams F1 Team]]
+| technical_ref = 
+| electric_motor = [[Kinetic energy recovery system|Kinetic]] and [[Exhaust heat recovery system|thermal]] energy recovery systems
+| brakes = 
+| Steering = 
+| entrants = [[Williams Racing|Atlassian Williams F1 Team]]
+| drivers = {{ubl|23. {{flagicon|THA}} [[Alexander Albon]]|55. {{flagicon|ESP}} [[Carlos Sainz Jr.]]}}
+| debut = [[2026 Australian Grand Prix]]
+| last_event = [[2026 Abu Dhabi Grand Prix]]
+| races = {{sum|{{F1cstat|WIL|entries}}|-851}}
+| wins = {{sum|{{F1cstat|WIL|wins}}|-114}}
+| podiums = {{sum|{{F1cstat|WIL|podiums}}|-315}}
+| poles = {{sum|{{F1cstat|WIL|poles}}|-128}}
+| fastest_laps = {{sum|{{F1cstat|WIL|fastestlaps}}|-134}}
+}}
+The '''Williams FW48''' is a [[Formula One car|Formula One racing car]] designed and built by [[Williams Racing|Atlassian Williams F1 Team]] to compete in the [[2026 Formula One World Championship]]. The car is currently being driven by [[Alexander Albon]] and [[Carlos Sainz Jr.]], both in their fifth and second seasons with the team respectively.  
+
+A B-Spec version of the FW48 debuted at the 2026 Azerbaijan Grand Prix. Team Principal James Vowles confirmed that the B-Spec version of the FW48 will be carried over into the 2027 season. 
+
+On 15 October 2026 it was revealed that the 2027 car will be named the FW50 celebrating Williams 50th Anniversary.<ref>{{Cite web |date=15 October 2026 |title=Williams outline plans for 50th anniversary year with calendar of special events |url=https://www.formula1.com/en/latest/article/williams-outline-plans-for-50th-anniversary-year-with-calendar-of-special-events.wxPd7X2kbw2bUHstwFeZB |website=Formula 1}}</ref>
+
+== Background ==
+
+=== Development ===
+Williams prioritised the development of the FW48 before any other team, with development of the [[Williams FW47|FW47]] cut early, allowing for full focus on the FW48 from 1 January 2025.<ref>{{Cite web |last=Diaz-Ndisang |first=Jaden |date=11 December 2025 |title=How Williams unlocked a head start on their 2026 development |url=https://lastwordonsports.com/motorsports/2025/12/11/how-williams-unlocked-a-head-start-with-their-2026-car/ |access-date=4 February 2026 |website=Last Word on Motorsports |language=en-US}}</ref> However, the FW48's development has been marked by production delays that saw the team miss the private shakedown test in [[Circuit de Barcelona-Catalunya|Barcelona]] in late January 2026. However, the car was still through simulator prep, recording 500 laps with the [[Mercedes AMG High Performance Powertrains|Mercedes]] power unit. Rumours circulated that this was because the car was overweight, however, this was not the case as Williams published the technical specifications showing the cars weight to be 772.4kg, just 0.4kg heavier than the [[Mercedes W17|W17]].<ref>{{Cite web |last=Harden |first=Oliver |date=4 February 2026 |title=Williams confirms car weight for 2026 after alarming rumours eased |url=https://www.planetf1.com/news/williams-fw48-f1-2026-car-weight |access-date=4 February 2026 |website=PlanetF1 |language=en}}</ref> The car made its track debut during a shakedown at [[Silverstone Circuit|Silverstone]] on 4 February 2026, using a special one-off livery voted by fans.<ref>{{Cite web |date=5 February 2026 |title=Williams FW48 hits the track for first time at Silverstone |url=https://www.formula1.com/en/latest/article/williams-fw48-hits-track-for-first-time-at-silverstone.66xs7oREdYguYrt033I9DJ |access-date=5 February 2026 |website=www.formula1.com |language=en}}</ref> The car made its official on-track debut at the first public pre-season test in [[Bahrain International Circuit|Bahrain]] on 11 February 2026.<ref>{{Cite web |last=Harrington |first=Alex |date=4 February 2026 |title=James Vowles explains the gamble that caused Williams to miss the Barcelona test |url=https://www.motorsport.com/f1/news/james-vowles-explains-the-gamble-that-caused-williams-to-miss-the-barcelona-test/10795080/ |access-date=4 February 2026 |website=www.motorsport.com |language=en}}</ref>
+
+=== Sponsorship and livery ===
+The livery was unveiled on 3 February 2026, at [[Grove, Oxfordshire|Grove]]. The livery was similar to its predecessor, [[Williams FW47|FW47]]. However it differs, featuring a gloss blue base. It incorporates a heritage-inspired red and white keyline, a tribute to the championship-winning [[Williams FW14|FW14B]] and [[Williams FW18|FW18]], alongside prominent light blue and white sections on the sidepods and wings to accommodate new partners, including [[Barclays]].<ref>{{Cite web |date=3 February 2026 |title=Atlassian Williams F1 Team reveals bold new racing livery for 2026 {{!}} Atlassian Williams F1 Team |url=https://www.williamsf1.com/articles/5363520c-1e22-4d62-a568-7f1c7b6ff529/atlassian-williams-f1-team-reveals-bold-new-racing-livery-for-2026 |access-date=4 February 2026 |website=williamsf1 |language=en}}</ref><ref>{{Cite web |last=Foster |first=Michelle |date=3 February 2026 |title=‘Brave’ Williams unveils FW48 to complete F1 2026 grid |url=https://www.planetf1.com/news/williams-fw48-launch-final-f1-2026-car |access-date=4 February 2026 |website=PlanetF1 |language=en}}</ref> At [[2026 British Grand Prix|Williams' home race]], the team sported stripes of the Union Jack on the suspension side of the car.
+
+For the first [[2026 Spanish Grand Prix|Spanish Grand Prix]] held at the new Madring circuit, Williams sported their 1981 livery, the year this team last time visited the Spanish capital. At the [[2026 São Paulo Grand Prix|São Paulo Grand Prix]], ​​the team honoured [[Alan Jones (racing driver)|Alan Jones]], who died during the week of the Grand Prix, with a logo on the nose of the car.
+
+Williams have showcased cars that featured liveries based on ''[[Dandadan]]'' and ''[[Avengers: Doomsday]]'' (2026). The latter was featured through special race suits and helmet designs at the [[2026 United States Grand Prix]].
+
+== Complete Formula One results ==
+{{hidden
+| style = width: 25%;
+| headerstyle = background: #ccccff; font-size: 110%;
+| contentstyle = text-align: center; color: green;
+| header = Key
+| content = {{F1 driver results legend 8}}
+}}
+<div style="overflow-x: auto; margin: 1em 0">
+{| class="wikitable" style="text-align:center; font-size:90%"
+|-
+! rowspan="2" | Year
+! rowspan="2" | Entrant
+! rowspan="2" | Power unit
+! rowspan="2" | Tyres
+! rowspan="2" | Driver name
+! colspan="23" | Grands Prix
+! rowspan="2" | Points
+! rowspan="2" | {{abbr|WCC pos.|World Constructors' Championship position}}
+|-
+![[2026 Australian Grand Prix|AUS]]
+![[2026 Chinese Grand Prix|CHN]]
+![[2026 Japanese Grand Prix|JPN]]
+![[2026 Miami Grand Prix|MIA]]
+![[2026 Canadian Grand Prix|CAN]]
+![[2026 Monaco Grand Prix|MON]]
+![[2026 Barcelona-Catalunya Grand Prix|BCN]]
+![[2026 Austrian Grand Prix|AUT]]
+![[2026 British Grand Prix|GBR]]
+![[2026 Belgian Grand Prix|BEL]]
+![[2026 Hungarian Grand Prix|HUN]]
+![[2026 Dutch Grand Prix|NED]]
+![[2026 Italian Grand Prix|ITA]]
+![[2026 Spanish Grand Prix|ESP]]
+![[2026 Azerbaijan Grand Prix|AZE]]
+![[2026 Bahrain Grand Prix|BHR]]
+![[2026 Singapore Grand Prix|SIN]]
+![[2026 United States Grand Prix|USA]]
+![[2026 Mexico City Grand Prix|MXC]]
+![[2026 São Paulo Grand Prix|SAP]]
+![[2026 Las Vegas Grand Prix|LVG]]
+![[2026 Qatar Grand Prix|QAT]]
+![[2026 Abu Dhabi Grand Prix|ABU]]
+|-
+! rowspan="4" | {{F1|2026}}
+| rowspan="2" | [[Williams Racing|Williams F1 Team]]
+| rowspan="4" | [[Mercedes AMG High Performance Powertrains|Mercedes]] 1.6 [[V6 engine|V6]] [[Turbocharger|t]]
+| rowspan="4" | {{tire|Pirelli}}
+|align=left|{{nowrap|{{flagicon|THA}} [[Alexander Albon]]}}
+|{{F1R2026|ALB|AUS}}
+|{{F1R2026|ALB|CHN}}
+|{{F1R2026|ALB|JPN}}
+|{{F1R2026|ALB|MIA}}
+|{{F1R2026|ALB|CAN}}
+|{{F1R2026|ALB|MON}}
+|{{F1R2026|ALB|BCN}}
+|{{F1R2026|ALB|AUT}}
+|{{F1R2026|ALB|GBR}}
+|{{F1R2026|ALB|BEL}}
+|{{F1R2026|ALB|HUN}}
+|{{F1R2026|ALB|NED}}
+|{{F1R2026|ALB|ITA}}
+|{{F1R2026|ALB|ESP}}
+|{{F1R2026|ALB|AZE}}
+|{{F1R2026|ALB|BHR}}
+|{{F1R2026|ALB|SIN}}
+|{{F1R2026|ALB|USA}}
+|{{F1R2026|ALB|MXC}}
+|{{F1R2026|ALB|SAP}}
+|{{F1R2026|ALB|LVG}}
+|{{F1R2026|ALB|QAT}}
+|{{F1R2026|ALB|ABU}}
+!rowspan="4" {{F1cstat|WIL|seasonpoints}}
+!rowspan="4" {{F1cstat|WIL|seasonposition}}
+|-
+|align=left|{{nowrap|{{flagicon|ESP}} [[Carlos Sainz Jr.]]}}
+|{{F1R2026|SAI|AUS}}
+|{{F1R2026|SAI|CHN}}
+|{{F1R2026|SAI|JPN}}
+|{{F1R2026|SAI|MIA}}
+|{{F1R2026|SAI|CAN}}
+|{{F1R2026|SAI|MON}}
+|{{F1R2026|SAI|BCN}}
+|{{F1R2026|SAI|AUT}}
+|{{F1R2026|SAI|GBR}}
+|{{F1R2026|SAI|BEL}}
+|{{F1R2026|SAI|HUN}}
+|{{F1R2026|SAI|NED}}
+|{{F1R2026|SAI|ITA}}
+|{{F1R2026|SAI|ESP}}
+|{{F1R2026|SAI|AZE}}
+|{{F1R2026|SAI|BHR}}
+|{{F1R2026|SAI|SIN}}
+|{{F1R2026|SAI|USA}}
+|{{F1R2026|SAI|MXC}}
+|{{F1R2026|SAI|SAP}}
+|{{F1R2026|SAI|LVG}}
+|{{F1R2026|SAI|QAT}}
+|{{F1R2026|SAI|ABU}}
+|}
+</div>
+
+==Notes==
+{{reflist|group=note}}
+== References ==
+{{Reflist}}
+
+== External links ==
+{{Portal|Formula One}}
+{{F1 cars 2026}}
+{{Williams}}
+
+[[Category:2026 Formula One season cars]]
+[[Category:Williams Formula One cars]]

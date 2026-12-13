@@ -1,0 +1,231 @@
+{{Short description|2024 Formula One car}}
+{{Use dmy dates|date=February 2024}}
+{{Racing car
+| name = Red Bull Racing RB20
+| designer = {{Ubl
+  | [[Adrian Newey]] {{smaller|(Chief Technical Officer)}}
+  | [[Pierre Waché]] {{smaller|(Technical Director)}}
+  | [[Paul Monaghan (engineer)|Paul Monaghan]] {{smaller|(Chief Engineer, Car Engineering)}}
+  | [[Craig Skinner (engineer)|Craig Skinner]] {{smaller|(Chief Designer)}}
+  | Jerome Lafarge {{smaller|(Chief Designer, Composites and Structures)}}
+  | Edward Aveling {{smaller|(Chief Designer, Mechanical and Systems)}}
+  | [[Ben Waterhouse]] {{smaller|(Head of Performance Engineering)}}
+  | Alistair Brizell {{smaller|(Head of Vehicle Performance)}}
+  | [[Enrico Balbo]] {{smaller|(Head of Aerodynamics)}}
+  | Toyoharu Tanabe {{smaller|(Power Unit Technical Director - Honda)}}
+  }}
+| category = [[Formula One]]
+| predecessor = [[Red Bull Racing RB19|Red Bull RB19]]
+| successor   = [[Red Bull Racing RB21|Red Bull RB21]]
+| entrants = [[Red Bull Racing|Oracle Red Bull Racing]]
+| chassis = 
+| engine_name = [[Honda V6 hybrid Formula One power unit (2015–2025)|Honda RBPTH002]]<ref>{{Cite web |date=2024-02-15 |title= Honda RBPTH002|url=https://honda.racing/f1/machines/honda-rbpth-002 |access-date=2024-02-20 |website=Honda Racing |language=en}}</ref>
+| configuration = <hr>{{convert|1.6|L|cuin|0|abbr=on|lk=on}}
+[[Gasoline direct injection|direct injection]] [[V6 engine|V6]] [[Turbocharger|turbocharged]] engine limited to 15,000 [[Revolutions per minute|rpm]] in a [[Rear mid-engine, rear-wheel-drive layout|rear mid-mounted, rear-wheel-drive layout]]
+| electric_motor = Honda
+----[[Kinetic energy recovery system|Kinetic]] and [[Waste heat recovery unit|thermal energy recovery systems]]
+| battery = Honda Lithium-ion battery
+| power = 1,021 hp (750 kw)
+| weight = 798&nbsp;kg (1,759 lbs)
+| fuel = [[Esso]] / [[Mobil]] Synergy
+| lubricants = [[Mobil 1]]
+| tyres = [[Pirelli]] P Zero (Dry)<br />
+[[Pirelli]] Cinturato (Wet)
+| alt = 
+| constructor = [[Red Bull Racing]] (chassis)<br>[[Honda Racing Corporation]] (power unit)
+| front_suspension = Multi-link pull-rod actuated dampers and anti-roll bar
+| rear_suspension = Double wishbone push-rod springs, dampers, and anti-roll bar
+| drivers = {{ubl|{{0}}1. {{flagicon|NED}} [[Max Verstappen]]|11. {{flagicon|MEX}} [[Sergio Pérez]]}}
+| races = 24
+| wins = 9
+| podiums = 18
+| poles = 8
+| fastest_laps = 4
+| constructors_championships = 
+| drivers_championships = 1 ({{F1|2024}}, [[Max Verstappen]])
+| image = Max Verstappen 2024 Chinese GP.jpg
+| image_size = 270px
+| caption = [[Max Verstappen]] driving the RB20 during qualifying for the [[2024 Chinese Grand Prix|Chinese Grand Prix]]
+| debut = [[2024 Bahrain Grand Prix]]
+| first_win = 2024 Bahrain Grand Prix
+| last_win = [[2024 Qatar Grand Prix]]
+| last_event = [[2024 Abu Dhabi Grand Prix]]
+}}
+
+The '''Red Bull Racing RB20''' is a championship-winning [[Formula One car]] designed and constructed by [[Red Bull Racing]] and powered by the [[Honda V6 hybrid Formula One power unit (2015–2025)|Honda RBPTH002]] power unit to compete in the [[2024 Formula One World Championship]]. The car, which is the successor to the highly successful [[Red Bull Racing RB19|Red Bull RB19]], was unveiled at the team factory in [[Milton Keynes]] on 15 February 2024.<ref>{{Cite web |date=2024-02-15 |title=The exciting new Oracle Red Bull Racing RB20 takes off|url=https://www.redbull.com/us-en/oracle-red-bull-racing-2024-launch-live-broadcast |access-date=2024-02-20 |website=Red Bull |language=en}}</ref><ref>{{Cite web |title=Oracle Red Bull Racing 2024 Launch |url=https://www.redbull.com/int-en/events/oracle-red-bull-racing-2024-launch |access-date=2024-02-20 |website=Red Bull |language=en}}</ref><ref>{{cite web |title=Join defending triple World Champion, Max Verstappen and Checo Pérez from the Red Bull Technology Campus in Milton Keynes as the Team gear up for another season of racing. |url=https://www.redbullracing.com/int-en/projects/2024-season-launch |website=Red Bull |access-date=27 February 2024 |language=en}}</ref> The RB20 was driven by defending World Champion [[Max Verstappen]] and teammate [[Sergio Pérez]], the latter in what turned out to be his final season for the team,<ref>{{Cite web |url=https://www.autosport.com/f1/news/perez-leaves-red-bull-with-immediate-effect/10683043/ |title=Perez leaves Red Bull with immediate effect |last=Noble |first=Jonathan |date=18 December 2024 |website=[[Autosport]] |publisher=[[Motorsport Network]] |access-date=18 December 2024 |issn=0269-946X}}</ref> and made its competitive debut at the [[2024 Bahrain Grand Prix|Bahrain Grand Prix]].
+
+Early-season rounds saw dominant pace, which was confirmed when Red Bull repeated their dominant performances shown throughout [[2023 Formula One World Championship|the previous year]], but as the season progressed, the team found itself pressured and outpaced by rival teams, particularly by [[McLaren]] and their [[McLaren MCL38|MCL38]]. While the team attempted to introduce upgrades and changes to their car to return to their season-opening dominance, an uptick of performance from McLaren and [[Scuderia Ferrari|Ferrari]] saw them drop to third in the Constructors' Championship. However, Verstappen took two more wins at the [[2024 São Paulo Grand Prix|São Paulo]] and [[2024 Qatar Grand Prix|Qatar]] Grands Prix, the former victory contributing to Verstappen ultimately sealing the Drivers' Championship at the following [[2024 Las Vegas Grand Prix|Las Vegas Grand Prix]], but even so, Pérez's poor performance in particular - finishing in eighth with 152 points to Verstappen's 437 - meant that Red Bull was knocked out of contention for the Constructors' Championship at the aforementioned Qatar Grand Prix, where, despite Verstappen's victory, Pérez failed to finish the race due to a clutch issue. Ultimately, Red Bull finished in third in the Constructors' Championship behind Ferrari and eventual winners McLaren. The RB20 achieved 9 wins (plus 4 sprint wins, the last being at the [[2024 United States Grand Prix|United States Grand Prix]]), 18 podiums, and 8 pole positions – plus 4 sprint pole positions – and it holds 4 fastest laps.
+
+The RB20 was the last Red Bull Formula One car to be designed by former Chief Technical Officer [[Adrian Newey]], who left the team for [[Aston Martin in Formula One|Aston Martin]] midway through the season.<ref>{{Cite web|url=https://www.formula1.com/en/latest/article/breaking-adrian-newey-to-join-aston-martin-as-silverstone-squad-win-race-to.4hHfMt6Z5FX1KiLDqWRV4C|title=Adrian Newey to join Aston Martin as Silverstone squad win race to sign F1 design guru|website=Formula1.com|date=9 September 2024|access-date=10 September 2024}}</ref>
+
+== Competitive history ==
+=== Pre-season ===
+After the pre-season test in Sakhir at the [[Bahrain International Circuit]], reigning champion Max Verstappen was reported to be 'pleased' with the car's characteristics; Red Bull, who only topped the first day of testing, opted not to focus on lap times.<ref>{{cite report|url=https://www.formula1.com/en/latest/article.verstappen-explains-red-bulls-focus-after-final-day-of-very-positive-pre.gNljRgBCw04rx49JVuJN1.html|date=23 Feb 2024|access-date=23 Feb 2024|website=www.formula1.com|title=Verstappen hails 'very positive test' for Red Bull as he gives verdict on RB20}}</ref>
+
+=== Opening rounds: Dominant form ===
+[[File:Verstappen_&_Perez_Chinese_GP_2024.jpg|thumb|left|Verstappen leads teammate Pérez during qualifying for the Chinese Grand Prx.]]
+
+The RB20's pace was confirmed in the subsequent [[2024 Bahrain Grand Prix|Bahrain Grand Prix]], where Verstappen took pole position; he then proceeded to score his fifth career [[grand chelem]] during the race itself. His teammate Pérez finished in second, 22 seconds behind him.<ref>{{cite news |last1=Benson |first1=Andrew |title=F1 Bahrain Grand Prix: Max Verstappen takes dominant win for Red Bull |url=https://www.bbc.co.uk/sport/formula1/68457644 |access-date=4 March 2024 |work=BBC Sport |date=2 March 2024}}</ref> Verstappen took another dominant victory at the {{f1 gp|2024|Saudi Arabian}}. Meanwhile, teammate Pérez finished in second place once more, this time 13 seconds behind him. This marked Verstappen's 100th career podium.<ref>{{cite web |title='It's 88 missed podiums!' – Verstappen reflects on 100th F1 rostrum appearance as he praises 'fantastic' Bearman |date=9 March 2024 |work=[[Formula One Management]]|url=https://www.formula1.com/en/latest/article.its-88-missed-podiums-verstappen-reflects-on-100th-f1-rostrum-appearance-as.4WpkyUZDh8agq8FasXlNdK.html }}</ref>
+
+The {{f1 gp|2024|Australian}} saw polesitter Verstappen run into early trouble after suffering a brake failure, marking his first retirement in over two years (having retired at the [[2022 Australian Grand Prix|same event]] in {{f1|2022}}), which allowed [[Scuderia Ferrari]]'s [[Carlos Sainz Jr.]] to score a victory.<ref>{{cite web |title=Sainz storms to victory amid drama in Australia |url=https://www.formula1.com/en/latest/article/sainz-storms-to-victory-amid-drama-in-australia-as-verstappen-retires-and.4ZVm82EhKLMcVIHurBPr8N |publisher=Formula One |access-date=24 March 2024 |language=en |date=24 March 2024}}</ref> Further wins and double podium finishes in the {{f1 gp|2024|Japanese}}<ref>{{cite web |title=Verstappen leads home Perez for Red Bull one-two at Japanese GP after early drama |url=https://www.formula1.com/en/latest/article/verstappen-leads-home-perez-for-red-bull-one-two-at-japanese-gp-after-early.1rtPVvnBYJgZIEppNtk6ZD |publisher=Formula One |access-date=7 April 2024 |language=en |date=7 April 2024}}</ref> and {{f1 gp|2024|Chinese}}<ref>{{cite web |title=Verstappen charges to victory over Norris and Perez in action-packed Chinese GP |url=https://www.formula1.com/en/latest/article/verstappen-charges-to-victory-over-norris-and-perez-in-action-packed-chinese.3Uz5CwNh5tEQt62umIGhob |publisher=Formula One |access-date=21 April 2024 |language=en |date=21 April 2024}}</ref> followed. At the {{f1 gp|2024|Miami}}, Verstappen was set to win the race, having won the sprint, but hit a bollard and damaged his floor. A [[safety car]] period then allowed [[Lando Norris]] to overtake Verstappen and take his maiden Grand Prix victory. Meanwhile, Pérez finished in fourth.<ref>{{cite web|url=https://www.formula1.com/en/latest/article/norris-beats-verstappen-for-breakthrough-maiden-f1-victory-in-action-packed.7f9W6X9L3kPQILyO3NljL1|title=Norris beats Verstappen for breakthrough maiden F1 victory in action-packed Miami Grand Prix|publisher=Formula One |access-date=5 May 2024 |language=en |date=5 May 2024}}</ref>
+
+=== Mid-season rounds: Falling behind rivals ===
+At the {{f1 gp|2024|Emilia Romagna}}, Verstappen led a majority of the race from pole position and would go on to win, despite Norris closing in by the closing stages, while Pérez finished in eighth, his first finish outside of the top five this season.<ref>{{cite news |date=19 May 2024 |title=Verstappen holds off thrilling late charge from Norris to win Emilia-Romagna Grand Prix |website=Formula1.com |url=https://www.formula1.com/en/latest/article/verstappen-holds-off-thrilling-late-charge-from-norris-to-win-emilia-romagna.2CgBWm3GodjE3QIYIMWL0x|access-date=20 May 2024}}</ref> At the {{f1 gp|2024|Monaco}}, Verstappen qualified and finished sixth while Pérez had a heavy tangle with the [[Haas F1 Team|Haas]] cars, sending all three drivers into retirement.<ref>{{cite news |date=26 May 2024 |title=Leclerc clinches long-awaited home win in Monaco ahead of Piastri and Sainz after early drama |website=Formula1.com |url=https://www.formula1.com/en/latest/article/leclerc-clinches-long-awaited-home-win-in-monaco-ahead-of-piastri-and-sainz.4EmeQeb2P27aS8yGIVMOEO|access-date=26 May 2024}}</ref> Verstappen won the {{f1 gp|2024|Canadian}} after a close qualifying session with George Russell, with the race being held under intermediate conditions that facilitated changes to the wet compounds.<ref>{{cite news |date=9 June 2024 |title=Verstappen beats Norris to victory in thrilling wet/dry Canadian GP |website=Formula1.com |url=https://www.formula1.com/en/latest/article/verstappen-beats-norris-to-victory-in-thrilling-wet-dry-canadian-gp.6ytkbh7iDTWC3pJBwiaboI|access-date=10 June 2024}}</ref> He also won the {{f1 gp|2024|Spanish}}.<ref>{{cite news |date=23 June 2024 |title=Verstappen just holds off Norris to win super-tight Spanish Grand Prix as Hamilton claims first podium of 2024 |website=Formula1.com |url=https://www.formula1.com/en/latest/article/verstappen-holds-of-norris-challenge-to-seal-victory-at-the-spanish-grand.7a5UhXMAtkhbslSDNiPVes|access-date=30 June 2024}}</ref> Verstappen finished ahead of Norris in both races. Meanwhile, however, Pérez failed to finish within the top five in both races; retiring in Canada after he spun the car and broke his rear wing, and finishing in eighth in Spain.
+
+Verstappen took pole position and won the {{f1 gp|2024|Austrian}} sprint event. He was on course to win the main race, also from pole position, before a slow stop brought Norris into contention. The two fought for the lead before colliding on lap 64, giving both cars punctures with Norris in particular being handed race-ending damage. Verstappen also received a time penalty for causing the incident, which did not affect his final finishing position of fifth. Meanwhile, Pérez finished in seventh behind [[Nico Hülkenberg]] after Hülkenberg passed him in the closing stages of the race.<ref>{{cite news |date=30 June 2024 |title=Russell claims surprise win in Austria after Verstappen and Norris dramatically collide in battle for the lead |website=Formula1.com |url=https://www.formula1.com/en/latest/article/russell-claims-surprise-win-in-austria-after-verstappen-and-norris.2Kmxvn4a42JYDFhvklagYk|access-date=30 June 2024}}</ref> The {{f1 gp|2024|British}} was particularly tricky for both Red Bull drivers, with Verstappen and Pérez making errors during qualifying that sent the latter out of Q1 and the former gaining floor damage. Verstappen, whose floor was replaced following qualifying, finished in second after making his way up the field while Pérez finished in seventeenth.<ref>{{cite news |date=7 July 2024 |title=Hamilton beats Verstappen to first win since 2021 with record-breaking 9th British Grand Prix victory |website=Formula1.com |url=https://www.formula1.com/en/latest/article/hamilton-beats-verstappen-to-first-win-since-2021-with-record-breaking-9th.3teU9bznaWJlC2TGAYh0Vl}}</ref> The {{f1 gp|2024|Hungarian}} was not any better, with Verstappen struggling with the car's handling and pace while Pérez crashed out of Q1 for the second consecutive race in a row. While Pérez recovered to seventh, Verstappen finished in fifth after colliding with [[Lewis Hamilton]], dropping him behind [[Charles Leclerc]].<ref>{{Cite web|url=https://www.formula1.com/en/latest/article/piastri-wins-hungarian-grand-prix-as-norris-belatedly-hands-back-lead-in.70F4mNzYrbmvNYaj8KXm18|title=Piastri wins Hungarian Grand Prix as Norris belatedly hands back lead in McLaren intra-team drama|website=www.formula1.com|accessdate=22 July 2024}}</ref> The {{f1 gp|2024|Belgian}} saw Verstappen, who set the fastest time in qualifying, take a grid penalty. Teammate Pérez, who set the second-fastest time in qualifying, started on the front row for the first time since the Chinese Grand Prix. However, during the race, Pérez dropped down from second to finish in seventh, while Verstappen, who started eleventh, finished in fourth (following the disqualification of [[George Russell (racing driver)|George Russell]]).<ref>{{Cite web|url=https://www.formula1.com/en/latest/article/russell-takes-incredible-victory-in-belgium-on-aging-tyres-after-thrilling.3FufXdo4r40I7kv5mJLMMR|title=Hamilton wins thrilling Belgian Grand Prix with team mate Russell disqualified|website=www.formula1.com|accessdate=28 July 2024}}</ref>
+
+[[File:2024-08-25 Motorsport, Formel 1, Großer Preis der Niederlande 2024 STP 3857 by Stepro.jpg|thumb|right|Verstappen during the Dutch Grand Prix]]
+The {{f1 gp|2024|Dutch}} saw Verstappen take the second-fastest time in qualifying. He briefly took the lead after Norris had a poor start, but the [[McLaren]] driver showed consistent pace behind his rival. On lap 18, Norris took the lead and extended the gap to Verstappen by over 22 seconds as he took the win; for comparison, Verstappen, while in the lead, could only muster a gap that was under 1.5 seconds to Norris, and he suffered issues with turning the car.<ref>{{Cite web|url=https://www.formula1.com/en/latest/article/norris-fights-back-against-verstappen-to-end-home-heros-run-of-dutch-gp-wins.3IPKJnhPnBEjWGAfrGeZQo|title=Norris fights back against Verstappen to end home hero's run of Dutch GP wins|website=www.formula1.com|accessdate=25 August 2024}}</ref>
+
+The {{f1 gp|2024|Italian}} saw both Red Bulls qualify seventh and eighth for Verstappen and Pérez respectively. Pérez finished where he started in eighth while Verstappen made up one place to finish sixth, but ended up 37 seconds behind race winner [[Charles Leclerc]].<ref>{{Cite web|url=https://www.formula1.com/en/latest/article/leclerc-thrills-the-tifosi-to-triumph-at-monza-ahead-of-piastri-and-norris.1aiYZF3rWZp2Q9yQtcuvqV|title=Leclerc thrills the Tifosi as he triumphs at Monza ahead of Piastri and Norris with bold Ferrari strategy paying off|website=Formula1.com|date=1 September 2024|access-date=1 September 2024}}</ref>
+
+=== Closing rounds: Fending off rivals and drivers' championship victory ===
+The {{f1 gp|2024|Azerbaijan}} saw Pérez, who qualified fourth, outqualify Verstappen for the first time this season; Verstappen started sixth. Pérez was in the fight for a podium the whole race until he collided with Sainz, taking both out of the race at the very end. Verstappen's title rival Norris worked his way up from a lowly sixteenth on the grid to overtake him for fourth during the race's closing stages.<ref>{{cite web|url=https://www.formula1.com/en/latest/article/piastri-edges-out-leclerc-for-dramatic-azerbaijan-gp-win-amid-late-race.3ZnRWkx1JNAx8lX8HbS2py|title=Piastri edges out Leclerc for dramatic Azerbaijan GP win amid late-race chaos|website=Formula 1.com|date=15 September 2024|access-date=15 September 2024}}</ref> McLaren's large points haul in this Grand Prix enabled them to surge ahead of Red Bull in the Constructor's Championship for the first time.<ref>{{Cite news|url=https://www.formula1.com/en/latest/article/im-very-proud-stella-reacts-to-mclaren-leading-the-constructors-championship.5QbwwjzubxCrq35JL1pAfq|title=‘I’m very proud’ – Stella reacts to McLaren leading the constructors’ championship for the first time since 2014|date=17 September 2024|access-date=13 December 2024|website=www.formula1.com}}</ref> The RB20 was expected to struggle at the [[2024 Singapore Grand Prix|Singapore Grand Prix]], given its issues with kerb-riding. However, set-up changes during practice drastically improved the car's driveability, enabling Verstappen to qualify and finish second, although he still finished over twenty seconds behind race winner [[Lando Norris|Norris]].<ref>{{Cite web|title=Verstappen calls P2 in Singapore 'good achievement' but insists Red Bull 'have to improve' for future races|url=https://www.formula1.com/en/latest/article/verstappen-calls-p2-in-singapore-good-achievement-but-insists-red-bull-have.8hWF4xX3GhGg33mCxPBGe|date=22 September 2024|access-date=13 Dec 2024|website=www.formula1.com}}</ref> Perez struggled for pace relative to his teammate, finishing only tenth.
+
+Following a four-week break, Red Bull introduced an upgrade package at the [[2024 United States Grand Prix|United States Grand Prix]] to reverse their recent slump in the pecking order.<ref>{{Cite web|url=https://www.formula1.com/en/latest/article/tech-weekly-inside-the-red-bull-upgrade-that-helped-verstappen-to-sprint.4LVSGlR5D3O8ze4sOyrRHv|title=TECH WEEKLY: Inside the Red Bull upgrade that helped Verstappen to Sprint victory in Austin|date=22 October 2024|access-date=13 Dec 2024|website=www.formula1.com}}</ref> Verstappen reaped the benefits of the upgrades to qualify on pole for the sprint. He converted this advantage into a sprint victory after holding off Norris and the charging Ferrari drivers. However, the RB20 struggled for race pace during the main race, as Verstappen found himself outpaced by both Ferrari drivers and Norris. Norris overtook Verstappen on lap 52, but was subsequently penalised for overtaking off the track, promoting Verstappen to the podium.<ref>{{Cite report|title=Lando Norris: McLaren driver's controversial penalty for Max Verstappen pass at United States GP analysed|url=https://www.skysports.com/f1/news/12433/13237742/lando-norris-mclaren-drivers-controversial-penalty-for-max-verstappen-pass-at-united-states-gp-analysed|date=21 October 2024|access-date=13 December 2024|website=www.skysports.com}}</ref> Perez only managed to finish seventh, and lost out to [[George Russell (racing driver)|George Russell]] despite the latter starting from the pit-lane.
+
+Red Bull endured a miserable weekend in [[2024 Mexico City Grand Prix|Mexico]], as Verstappen endured multiple power unit issues during free practice, reporting a "weird noise" coming from the engine.<ref>{{Cite report|url=https://www.autosport.com/f1/news/verstappens-friday-useless-after-engine-issue-hampered-mexico-gp-practice/10666837/#:~:text=Verstappen%20power%20unit%20issue%20in,suspected%20to%20be%20a%20leak&text=Max%20Verstappen%20rued%20a%20%22useless,his%20running%20throughout%20the%20day.|title=Verstappen's Friday "useless" after engine issue hampered Mexico GP practice|date=26 October 2024|access-date=13 December 2024|website=www.autosport.com}}</ref> Perez was knocked out of Q1 in his home race, and his race was hardly better, finishing seventeenth and last of the classified drivers after picking up a ten-second penalty for starting outside of his grid box.<ref>{{Cite web|url=https://www.formula1.com/en/latest/article/i-dont-think-it-was-a-very-clever-move-perez-unhappy-with-lawson-over-battle.h2f9hn7RoSo5SpoXsj4QI|title='I don't think it was a very clever move' – Perez unhappy with Lawson over battle that 'took the whole side of the car off' in Mexico|date=28 October 2024|access-date=13 December 2024|website=www.formula1.com}}</ref> Verstappen qualified second, and took the lead from polesitter [[Carlos Sainz Jr.|Sainz]] on the opening lap. However, Verstappen picked up twenty seconds' worth of penalties for twice running Norris off the track on lap 10.<ref>{{Cite web|website=www.skysports.com|url=https://www.skysports.com/f1/news/12433/13242756/mexico-city-grand-prix-dangerous-max-verstappen-slated-as-lando-norris-battle-boils-over-with-penalties-in-hectic-race|title=Mexico City Grand Prix: 'Dangerous' Max Verstappen slated as Lando Norris battle boils over with penalties in hectic race|date=28 October 2024|access-date=13 December 2024}}</ref> Verstappen struggled for race pace and was only able to recover to sixth. With Ferrari drivers Sainz and [[Charles Leclerc|Leclerc]] finishing 1st and 3rd respectively, Red Bull dropped to third in the Constructor's Championship behind McLaren and Ferrari.
+
+Before the São Paulo Grand Prix, Red Bull opted to change Verstappen's ICE, resulting in an automatic five-place grid penalty for the main race.<ref>{{Cite news|title=Verstappen handed grid penalty for Sao Paulo Grand Prix|url=https://www.bbc.co.uk/sport/formula1/articles/cr5m27ndp1lo#:~:text=Championship%20leader%20Max%20Verstappen%20will,his%20allocation%20for%20the%20year.|date=1 November 2024|access-date=15 December 2024|website=www.bbc.co.uk}}</ref> The RB20 demonstrated strong race pace at the [[2024 São Paulo Grand Prix|São Paulo Grand Prix]] sprint, with Verstappen finishing third on the road just behind the two McLarens, while Perez climbed up to eighth from a lowly thirteenth on the grid. However, Verstappen was penalised five seconds for a VSC infringement, demoting him to fourth behind Leclerc.<ref>{{Cite news|title=Verstappen demoted in Interlagos Sprint after VSC infringement|url=https://www.formula1.com/en/latest/article/verstappen-demoted-in-interlagos-sprint-after-vsc-infringement.64fJ6Nk9koqtKVdoAxmDeZ|access-date=15 December 2024|date=2 November 2024|website=www.formula1.com}}</ref> Both drivers were knocked out in Q2 after the [[Aston Martin Aramco Cognizant F1 Team|Aston Martin]] of [[Lance Stroll]] crashed late into the session, preventing Verstappen and Perez from attempting another fast lap. Verstappen's twelfth place classification in qualifying meant he would start seventeenth after his five-place grid penalty was applied, while title rival Norris qualified on pole.<ref>{{Cite web|date=3 November 2024|title=Sao Paulo GP: Lando Norris on pole, Max Verstappen eliminated early after five crashes in dramatic Brazil Qualifying|url=https://www.skysports.com/f1/news/12433/13247374/sao-paulo-gp-lando-norris-on-pole-max-verstappen-eliminated-early-after-five-crashes-in-dramatic-brazil-qualifying|access-date=15 December 2024|website=www.skysports.com}}</ref> In tricky conditions, Verstappen would scythe through the field to win against the odds in the main race, marking his and the RB20's first victory since the [[2024 Spanish Grand Prix|Spanish Grand Prix]].<ref>{{Cite web|title=Verstappen wins chaotic Sao Paulo Grand Prix after stunning recovery from P17 as Alpine score shock double podium|url=https://www.formula1.com/en/latest/article/verstappen-wins-chaotic-sao-paulo-grand-prix-after-stunning-recovery-from.1DIc8pzRmGbC3jHJmvtBi1|date=3 November 2024|access-date=15 December 2024|website=www.formula1.co}}</ref> Perez would have a much tougher time in this Grand Prix as he spun on the opening lap and finished eleventh, outside the points-paying positions.
+
+At the [[2024 Las Vegas Grand Prix|Las Vegas Grand Prix]], the RB20 struggled to match the straight-line speed of its rivals as the team did not design a low-downforce rear wing spec ideal for the circuit configuration.<ref>{{Cite web|url=https://www.autosport.com/f1/news/what-has-happened-with-red-bulls-rear-wing-in-las-vegas/10675374/|title=What has happened with Red Bull's rear wing in Las Vegas|date=22 November 2024|access-date=15 December 2024|website=www.autosport.com}}</ref> This meant Verstappen only qualified fifth for the main race, while Perez was knocked out in Q1. Verstappen climbed up to second in the race's opening stint after passing Leclerc and Sainz, who both experienced severe tyre graining. Verstappen struggled for race pace on the hard tyre in the second and third stints and was overtaken by Hamilton, Sainz and Leclerc before the end of the race. However, as Verstappen finished ahead of Lando Norris, he mathematically secured the 2024 World Driver's championship with two races to spare.<ref>{{Cite report|url=https://www.formula1.com/en/latest/article/verstappen-crowned-champion-as-russell-heads-mercedes-1-2-in-las-vegas.3TZdhZEthj8sADUPU8p6Ni|title=Verstappen crowned champion as Russell heads Mercedes 1-2 in Las Vegas|date=24 November 2024|access-date=15 December 2024|website=www.formula1.com}}</ref> Perez recovered to tenth in a drive that included a double overtake on [[Liam Lawson]] and [[Kevin Magnussen]] on lap 38.
+
+The RB20 was initially uncompetitive around [[Lusail International Circuit]] at the [[2024 Qatar Grand Prix|Qatar Grand Prix]]. Verstappen qualified only 6th in sprint qualifying, while Perez would start from the pit lane after being knocked out in SQ1. Verstappen lost three places at the start of the sprint race, while Perez spent the entirety of the race in 20th, pitting mid-race to replace his front-wing. Verstappen overtook [[Pierre Gasly]] for 8th during the sprint, but he was unable to catch [[Nico Hülkenberg|Nico Hulkenberg]] in 7th, citing struggles with oversteer.<ref>{{Cite report|url=https://www.autosport.com/f1/news/verstappen-rally-car-red-bull-was-undriveable-in-qatar-gp-sprint/10677957/|title=Verstappen: "Rally car" Red Bull was undriveable in Qatar GP sprint|website=www.autosport.com|date=30 Nov 2024|access-date=19 Dec 2024}}</ref> In the 3 hours between the sprint and qualifying sessions, Red Bull tweaked their set-up, resulting in a significantly improved balance in the RB20 that enabled Verstappen to set the fastest time in Q3.<ref>{{Cite news|title=Verstappen shocked by 'crazy' turnaround after P1 qualifying as he prepares for 'tough' race in Qatar|url=https://www.formula1.com/en/latest/article/verstappen-shocked-by-crazy-turnaround-to-take-first-pole-since-june-as-he.2XSs4SbhsyUyx1F29tdUny|website=www.formula1.com|date=30 November 2024|access-date=19 December 2024}}</ref> This would have been Verstappen and the RB20's first pole since the [[2024 Austrian Grand Prix|Austrian Grand Prix]] but for a one-place grid penalty for driving too slow in a cooldown lap.<ref>{{Cite news|title=Verstappen loses Qatar GP pole after one-place grid penalty|url=https://www.motorsport.com/f1/news/verstappen-loses-qatar-gp-pole-after-one-place-grid-penalty/10678153/|date=30 November 2024|access-date=19 December 2024|website=www.motorsport.com}}</ref> Nevertheless, Verstappen took the lead from polesitter [[George Russell (racing driver)|George Russell]] at turn 1, while Perez overtook [[Lewis Hamilton|Hamilton]] for 7th. Both drivers held their positions until a safety car was called out due to debris on track. However, Perez spun out during the safety car restart, causing a clutch failure and forcing him to retire from the race.<ref>{{Cite news|title=Perez explains reasons behind his Qatar GP spin as promising start ended in retirement|url=https://www.formula1.com/en/latest/article/perez-explains-reasons-behind-his-qatar-gp-spin-as-promising-start-ended-in.3XEeiXIBABwPKc94GyWmKc|date=2 December 2024|access-date=19 December 2024|website=www.formula1.com}}</ref> Verstappen held onto the lead for the rest of the race to claim his 9th victory of the season, but despite this, Red Bull fell out of contention for the World Constructor's Championship with one race to go.<ref>{{Cite news|title=What do McLaren need to do to win the 2024 constructors' championship in Abu Dhabi?|date=29 November 2024|access-date=21 December 2024|url=https://www.formula1.com/en/latest/article/what-do-mclaren-need-to-do-to-win-the-2024-constructors-championship-in.6wkARNJU3HGjZnq2vaLeAM|website=www.formula1.com}}</ref>
+
+At the season finale in [[2024 Abu Dhabi Grand Prix|Abu Dhabi]], the RB20 struggled with balance throughout the practice and qualifying sessions, with Verstappen qualifying only fifth after sliding on the exit of the final corner in Q3.<ref>{{Cite news|title=Verstappen explains "spicy" slide towards the wall in Abu Dhabi GP qualifying|url=https://www.autosport.com/f1/news/verstappen-explains-spicy-slide-towards-the-wall-in-abu-dhabi-gp-qualifying/10680367/|date=7 December 2024|access-date=21 December 2024|website=www.autosport.com}}</ref> Verstappen was later promoted to fourth on the grid after Hulkenberg was given a grid penalty for illegally overtaking two cars on the pit exit road.<ref>{{Cite news|title=Tunnel pass penalty spoils Hulkenberg's heroic qualifying|date=7 December 2024|access-date=21 December 2024|url=https://www.the-race.com/formula-1/tunnel-pass-penalty-spoils-hulkenbergs-heroic-qualifying/|website=www.the-race.com}}</ref> Both Red Bull drivers had a disastrous opening lap, with Verstappen dropping to eleventh after colliding with [[Oscar Piastri]] at turn 1, while Perez collided with [[Valtteri Bottas]] at turn 6, after which he lost drive and retired from the race.<ref>{{Cite news|title=Perez says collision with Bottas in Abu Dhabi 'sums it up' as he admits uncertainty around his future|url=https://www.formula1.com/en/latest/article/perez-says-collision-with-bottas-in-abu-dhabi-sums-it-up-as-he-admits.28DF4FwRahTOcEAvMzd6r|date=8 December 2024|access-date=21 December 2024|website=www.formula1.com}}</ref> Verstappen was given a 10-second penalty for his opening lap collision, and only recovered to sixth as the RB20 once again exhibited poor race pace.<ref>{{Cite news|url=https://www.formula1.com/en/latest/article/verstappen-and-piastri-give-their-take-on-first-lap-clash-as-both-endure.4NzTFagtVBRUXiCGTVgm3w|title=Verstappen and Piastri give their take on first-lap clash as both endure tough outing in Abu Dhabi|website=www.formula1.com|date=8 December 2024|access-date=21 December 2024}}</ref>
+
+== Characteristics ==
+While initially dominant, the RB20 was quickly challenged by rival constructors McLaren, Ferrari and Mercedes. One of the main issues Red Bull has tried to fix is a balance issue which leads to understeer, which was most apparent during the [[2024 Hungarian Grand Prix|Hungarian]] and [[2024 Dutch Grand Prix|Dutch]] Grands Prix. Additionally, the RB20 struggled with kerb-riding, which was particularly apparent at the [[2024 Monaco Grand Prix|Monaco Grand Prix]].<ref>{{Cite web |last=Boxall-Legge |first=Jake |date=2024-06-03 |title=Red Bull braced for tough Canada test amid F1 kerb struggles |url=https://www.motorsport.com/f1/news/f1-red-bull-braced-for-tough-canada-test-kerb-struggles/10618957/ |access-date=2024-06-04 |website=[[Motorsport.com]] |publisher=[[Motorsport Network]]}}</ref>
+
+During the [[2024 Hungarian Grand Prix|Hungarian Grand Prix]], Verstappen experienced understeer, complaining to team radio that despite having a -5 setting on his brake bias, the car continued to exhibit understeer.<ref>{{cite web|url=https://www.f1technical.net/news/25059|title=Horner blames understeer for subpar performance at the Hungaroring|website=F1 Technical|date=23 July 2024|accessdate=31 October 2024}}</ref> After the race, Verstappen suggested that the car's pace had now fallen behind McLaren's [[McLaren MCL38|MCL38]].<ref>{{cite web|url=https://www.formula1.com/en/latest/article/i-want-things-to-be-done-better-fumes-verstappen-after-hungarian-gp-as-he.4FBWinVnmuhICOvt8rIg6c|title='I want things to be done better' fumes Verstappen after Hungarian GP as he admits Red Bull now behind McLaren|website=formula1.com|date=21 July 2024|accessdate=21 July 2024}}</ref> Team principal Horner acknowledged after the [[2024 Italian Grand Prix|Italian Grand Prix]] that Red Bull had a balance issue that caused a downwards trend in performance the team has since then attempted to fix.<ref>{{Cite web |last=Noble |first=Jonathan |date=2024-09-02 |title=Red Bull trapped in "vicious circle" with RB20 problems |url=https://www.motorsport.com/f1/news/red-bull-trapped-in-vicious-circle-with-rb20-problems/10650526/ |access-date=2024-10-31 |website=[[Motorsport.com]] |publisher=[[Motorsport Network]] |quote="We've got a disconnection in balance that just isn't working," [Horner] revealed. [...] "I think Max can't lean on the rear on the way into the corner, or Checo. And you then end up compensating for that. Then you create understeer. And it's on such a fine line."}}</ref> Following the [[2024 Azerbaijan Grand Prix|Azerbaijan Grand Prix]], where Red Bull lost the lead of the Constructors' Championship to McLaren, Horner revealed that said issues, which also coincided with a downwards slump in form for Pérez, stemmed from an upgrade to the RB19 introduced at the [[2023 Spanish Grand Prix]]; the team began to focus their development on Verstappen's car over fixing any potential issues with their ultimately dominant 2023 car.<ref>{{Cite web |last=Schmidt |first=Michael |date=2024-09-16 |access-date=2024-11-12 |title=Wie schlecht ist der RB20 wirklich? |url=https://www.auto-motor-und-sport.de/formel-1/red-bull-aserbaidschan-verstappen-setup-perez-crash/ |website=[[Auto Motor und Sport]] |language=de}}</ref>
+
+== Liveries ==
+[[File:2024 British Grand Prix, Verstappen (1) (cropped).jpg|thumb|left|RB20 with the “Stallion Red” livery driven by Verstappen at Silverstone]]
+In March 2024, Red Bull announced REBL CUSTMS, a fan design livery competition for the RB20. The winning designs would be used on the car at three races: the British, Singapore, and United States Grands Prix.<ref>{{cite web|url=https://driven.site/news/red-bull-announces-fan-livery-competition|title=Red Bull announces fan livery competition|website=driven.site|date=24 March 2024|accessdate=22 September 2024}}</ref>
+
+During the British Grand Prix, the team ran the first of the special liveries. The design was described as “Stallion Red” and was designed by Chalaj Suvanish from Thailand.<ref>{{cite web|url=https://www.crash.net/f1/news/1051632/1/red-bull-reveal-special-fan-designed-f1-livery-british-gp|title=Red Bull reveal special fan designed F1 livery for British GP|website=crash.net|date=3 July 2024|accessdate=22 September 2024}}</ref>
+
+Before the Singapore Grand Prix, Red Bull announced that they would no longer be using the fan-designed livery for the Singapore and United States Grands Prix, citing weight issues as the reason.<ref>{{cite web|url=https://www.motorsport.com/f1/news/red-bull-abandons-f1-livery-takeovers-because-of-car-weight-concerns/10655322/|title=Red Bull abandons F1 livery takeovers because of car weight concerns|website=motorsport.com|date=18 September 2024|accessdate=22 September 2024}}</ref>
+
+{{clear}}
+
+== Complete Formula One results ==
+{{hidden
+| style = width: 25%;
+| headerstyle = background: #ccccff; font-size: 110%;
+| contentstyle = text-align: center; color: green;
+| header = Key
+| content = {{F1 driver results legend 8}}
+}}
+<div style="overflow-x: auto; margin: 1em 0">
+{| class="wikitable" style="text-align:center; font-size:90%"
+|-
+! rowspan="2" | Year
+! rowspan="2" | Entrant
+! rowspan="2" | Power unit
+! rowspan="2" | Tyres
+! rowspan="2" | Driver name
+! colspan="24" | Grands Prix
+! rowspan="2" | Points
+! rowspan="2" | {{abbr|WCC pos.|World Constructor' Championship position}}
+|-
+![[2024 Bahrain Grand Prix|BHR]]
+![[2024 Saudi Arabian Grand Prix|SAU]]
+![[2024 Australian Grand Prix|AUS]]
+![[2024 Japanese Grand Prix|JPN]]
+![[2024 Chinese Grand Prix|CHN]]
+![[2024 Miami Grand Prix|MIA]]
+![[2024 Emilia Romagna Grand Prix|EMI]]
+![[2024 Monaco Grand Prix|MON]]
+![[2024 Canadian Grand Prix|CAN]]
+![[2024 Spanish Grand Prix|ESP]]
+![[2024 Austrian Grand Prix|AUT]]
+![[2024 British Grand Prix|GBR]]
+![[2024 Hungarian Grand Prix|HUN]]
+![[2024 Belgian Grand Prix|BEL]]
+![[2024 Dutch Grand Prix|NED]]
+![[2024 Italian Grand Prix|ITA]]
+![[2024 Azerbaijan Grand Prix|AZE]]
+![[2024 Singapore Grand Prix|SIN]]
+![[2024 United States Grand Prix|USA]]
+![[2024 Mexico City Grand Prix|MXC]]
+![[2024 São Paulo Grand Prix|SAP]]
+![[2024 Las Vegas Grand Prix|LVG]]
+![[2024 Qatar Grand Prix|QAT]]
+![[2024 Abu Dhabi Grand Prix|ABU]]
+|-
+! rowspan="2" | {{F1|2024}}
+| rowspan="2" | [[Red Bull Racing]]
+| rowspan="2" | [[Honda RBPT|Honda]] RBPTH002
+| rowspan="2" | {{tire|Pirelli}}
+|align=left|{{nowrap|{{flagicon|NED}} [[Max Verstappen]]}}
+|{{F1R2024|VER|BHR}}
+|{{F1R2024|VER|SAU}}
+|{{F1R2024|VER|AUS}}
+|{{F1R2024|VER|JPN}}
+|{{F1R2024|VER|CHN}}
+|{{F1R2024|VER|MIA}}
+|{{F1R2024|VER|EMI}}
+|{{F1R2024|VER|MON}}
+|{{F1R2024|VER|CAN}}
+|{{F1R2024|VER|ESP}}
+|{{F1R2024|VER|AUT}}
+|{{F1R2024|VER|GBR}}
+|{{F1R2024|VER|HUN}}
+|{{F1R2024|VER|BEL}}
+|{{F1R2024|VER|NED}}
+|{{F1R2024|VER|ITA}}
+|{{F1R2024|VER|AZE}}
+|{{F1R2024|VER|SIN}}
+|{{F1R2024|VER|USA}}
+|{{F1R2024|VER|MXC}}
+|{{F1R2024|VER|SAP}}
+|{{F1R2024|VER|LVG}}
+|{{F1R2024|VER|QAT}}
+|{{F1R2024|VER|ABU}}
+!rowspan="2" style="background:#FFDF9F;"|589
+!rowspan="2" style="background:#FFDF9F;"|3rd
+|-
+|align=left|{{flagicon|MEX}} [[Sergio Pérez]]
+|{{F1R2024|PER|BHR}}
+|{{F1R2024|PER|SAU}}
+|{{F1R2024|PER|AUS}}
+|{{F1R2024|PER|JPN}}
+|{{F1R2024|PER|CHN}}
+|{{F1R2024|PER|MIA}}
+|{{F1R2024|PER|EMI}}
+|{{F1R2024|PER|MON}}
+|{{F1R2024|PER|CAN}}
+|{{F1R2024|PER|ESP}}
+|{{F1R2024|PER|AUT}}
+|{{F1R2024|PER|GBR}}
+|{{F1R2024|PER|HUN}}
+|{{F1R2024|PER|BEL}}
+|{{F1R2024|PER|NED}}
+|{{F1R2024|PER|ITA}}
+|{{F1R2024|PER|AZE}}
+|{{F1R2024|PER|SIN}}
+|{{F1R2024|PER|USA}}
+|{{F1R2024|PER|MXC}}
+|{{F1R2024|PER|SAP}}
+|{{F1R2024|PER|LVG}}
+|{{F1R2024|PER|QAT}}
+|{{F1R2024|PER|ABU}}
+|-
+! colspan="31" | Source:
+|}
+</div>
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{official website|https://www.redbullracing.com/int-en/}}
+
+{{F1 cars 2024}}
+{{Red Bull Racing}}
+
+{{DEFAULTSORT:Red Bull RB20}}
+[[Category:2024 Formula One season cars]]
+[[Category:Red Bull Formula One cars]]
+[[Category:Formula One championship–winning cars]]

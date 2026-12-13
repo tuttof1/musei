@@ -1,0 +1,185 @@
+{{Short description|Formula One racing car}}
+{{Redirect|RB2|the 1998 video game|Real Bout Fatal Fury 2: The Newcomers|the 2008 video game|Rock Band 2}}
+{{more citations needed|date=August 2011}}
+{{Infobox racing car
+| name     = Red Bull RB2
+| image = [[Image:Red Bull Racing F1 2006 EMS.jpg|260px]]
+|caption=[[David Coulthard]]'s RB2
+| category = [[Formula One]]
+| constructor = [[Red Bull Racing|Red Bull]]
+| designer = [[Mark Smith (racing engineer)|Mark Smith]] {{smaller|(Technical Director)}}<br> [[Rob Taylor (engineer)|Rob Taylor]] {{smaller|(Chief Designer)}}<br> [[Anton Stipinovich]] {{smaller|(Head of R&D - Controls and Development)}}<br /> [[Andrew Green (Formula One)|Andrew Green]] {{smaller|(Head of R&D - Testing and Vehicle Dynamics)}}<br /> [[Ben Agathangelou]] {{smaller|(Head of Aerodynamics)}}
+| predecessor = [[Red Bull RB1|RB1]]
+| successor = [[Red Bull RB3|RB3]]
+| entrants = [[Red Bull Racing]]
+| drivers = 14. {{flagicon|GBR}} [[David Coulthard]]<br>15. {{flagicon|AUT}} [[Christian Klien]]<br>15. {{flagicon|NED}} [[Robert Doornbos]]
+| technical_ref = {{citation needed|date=September 2019}}
+| chassis = carbon-fibre and honeycomb composite structure 
+| front_suspension = aluminium uprights, upper and lower carbon wishbones with pushrods, torsion bar springs and anti-roll bars
+| rear_suspension = aluminium uprights, upper and lower carbon wishbones with pushrods, torsion bar springs and anti-roll bars
+| engine_name = [[Ferrari V8 F1 engine|Ferrari Tipo 056]] 90-degree [[V8 engine|V8]]
+| power = 735-785 hp @ 19,000+ rpm<ref>{{Cite web|url=https://www.redbullracing.com/int-en/cars/rb2/|title = The Cars}}</ref>
+| gearbox_name = [[Red Bull Racing|Red Bull]] seven-speed longitudinal
+| fuel = [[Shell V-Power]]
+| tyres = [[Michelin]]
+| debut = [[2006 Bahrain Grand Prix]]
+|last_event=[[2006 Brazilian Grand Prix]]
+| races = 18
+| wins = 0
+| podiums = 1
+| constructors_championships = 0
+| drivers_championships = 0
+| poles = 0
+| fastest_laps = 0
+}}
+
+The '''Red Bull RB2''' is the car with which the [[Red Bull Racing]] team competed in the [[2006 Formula One World Championship|2006 Formula One season]]. The chassis was designed by [[Mark Smith (racing engineer)|Mark Smith]], [[Rob Taylor (Formula One)|Rob Taylor]] and [[Ben Agathangelou]] and the engines were supplied by [[Scuderia Ferrari|Ferrari]]. It was driven by [[David Coulthard]] and [[Christian Klien]], who had both driven for the team in its debut year, {{F1|2005}}. However, Klien was replaced after the [[2006 Italian Grand Prix|Italian GP]] by third driver [[Robert Doornbos]] after the [[Austria]]n refused the team's offer of a [[ChampCar|Champ Car]] seat for 2007 once it became apparent that he was going to be replaced by [[Mark Webber (racing driver)|Mark Webber]] for the [[2007 Formula One season|next season]].
+
+The RB2 was also the first customer [[Scuderia Ferrari|Ferrari]]-powered [[Formula One car]] outside [[Sauber]] since the [[Acer Inc.|Acer]]-badged [[Prost AP04]] in the {{F1|2001}} season.
+== History ==
+After the good results of the previous inaugural season, 2006 was a poor season for [[Red Bull Racing|Red Bull]]. The year was treated as a consolidation season and proved to be a traditionally tough second year for a new team. The new [[Scuderia Ferrari|Ferrari]] engines caused cooling problems pre-season which saw testing time limited, and for the most part the team were bogged down in the midfield. This situation was exacerbated by RBR abandoning development on the RB2 during the season to let new Chief Technical Officer [[Adrian Newey]] concentrate on 2007's challenger.
+
+However, there were still highlights in a largely depressing season. Foremost among these was Coulthard scoring the team's first podium at [[2006 Monaco Grand Prix|Monaco]]. As this coincided with a one-race deal to promote the [[Superman Returns|new Superman film]], the veteran driver wore a red cape on the podium, and Team Principal [[Christian Horner]] later honoured a pre-race promise of jumping into the team's pool wearing nothing but one of the capes.<ref>{{Cite news|url=https://www.eurosport.com/formula-1/horner-a-man-of-his-word_sto895038/story.shtml|archive-url=https://web.archive.org/web/20241126180608/https://www.eurosport.com/formula-1/horner-a-man-of-his-word_sto895038/story.shtml|url-status=dead|archive-date=November 26, 2024|title=Horner, a Man of His Word|work=Eurosport|date=30 May 2006|access-date=4 June 2023}}</ref>
+
+The team eventually finished seventh in the Constructors' Championship, with 16 points.
+
+== Sponsorship and livery ==
+The livery of the RB2 is essentially identical to that of its predecessor, the RB1. The only differences are the reversal of the color scheme of the three side stripes and the removal of the checkered flag motif from the bonnet and the outside of the rear wing side bulkheads. In this last position the motif has been replaced by a continuation of the three aforementioned bands.
+
+For the [[2006 Monaco Grand Prix|Monaco Grand Prix]] the two RB2s compete with a special livery aimed at promoting the release of the film ''[[Superman Returns]]''. It varies from the usual one due to the appearance of a red cape, inspired by that of [[Superman]], which starts from the cockpit and wraps around the upper part of the bellies and the rear wing, where, on the outside of the bulkheads, the insignia of Superman. All decorative elements of the original livery are eliminated, except for a gray line on the sides of the survival cell. An image of the Man of Steel's chest also appears on the muzzle. For this race the Red Bull pit crew wore white overalls Among the drivers, Klien wore a blue overall on the day of the race.<ref>{{cite web|url=https://www.motorsportimages.com/photos/?race_type_id=&search=red+bull+monaco+2006&p=1|title=Images|website=Motorsportimages.com|access-date=24 September 2022}}</ref>
+
+At the [[2006 Japanese Grand Prix|Japanese Grand Prix]], the sponsor [[7-Eleven]] appeared on the endplate of the car's [[Bargeboard (aerodynamics)|bargeboards]] and rear wing.
+
+<gallery>
+Image:David Coulthard USA 2006.jpg|[[David Coulthard]] at the [[2006 United States Grand Prix]].
+Image:Coulthard cheste 2006-02.jpg|[[Christian Klien]] testing at [[Circuit de Valencia|Valencia]].
+Image:Robert Doornbos 2006 Brazil.jpg|[[Robert Doornbos]] at the [[2006 Brazilian Grand Prix]].
+</gallery>
+{{Clear}}
+
+==Complete Formula One results==
+([[:Template:F1 driver results legend 2|key]]) (results in '''bold''' indicate pole position) 
+{| class="wikitable" style="text-align:center; font-size:95%"
+! Year
+! Entrant
+! Engine
+! Tyres
+! Drivers
+! 1
+! 2
+! 3
+! 4
+! 5
+! 6
+! 7
+! 8
+! 9
+! 10
+! 11
+! 12
+! 13
+! 14
+! 15
+! 16
+! 17
+! 18
+! Points
+! WCC
+|-
+!rowspan="4"| [[2006 Formula One season|2006]]
+|rowspan="4"| [[Red Bull Racing]]
+|rowspan="4"| [[Scuderia Ferrari|Ferrari]] [[V8 engine|V8]]
+|rowspan="4"| {{tire|Michelin}}
+|  
+| [[2006 Bahrain Grand Prix|BHR]]
+| [[2006 Malaysian Grand Prix|MAL]]
+| [[2006 Australian Grand Prix|AUS]]
+| [[2006 San Marino Grand Prix|SMR]]
+| [[2006 European Grand Prix|EUR]]
+| [[2006 Spanish Grand Prix|ESP]]
+| [[2006 Monaco Grand Prix|MON]]
+| [[2006 British Grand Prix|GBR]]
+| [[2006 Canadian Grand Prix|CAN]]
+| [[2006 United States Grand Prix|USA]]
+| [[2006 French Grand Prix|FRA]]
+| [[2006 German Grand Prix|GER]]
+| [[2006 Hungarian Grand Prix|HUN]]
+| [[2006 Turkish Grand Prix|TUR]]
+| [[2006 Italian Grand Prix|ITA]]
+| [[2006 Chinese Grand Prix|CHN]]
+| [[2006 Japanese Grand Prix|JPN]]
+| [[2006 Brazilian Grand Prix|BRA]]
+!rowspan="4"| 16
+!rowspan="4"| 7th
+|-
+| {{flagicon|GBR}} [[David Coulthard]]
+|style="background:#CFCFFF;"| 10
+|style="background:#EFCFFF;"| Ret
+|style="background:#DFFFDF;"| 8
+|style="background:#EFCFFF;"| Ret
+|style="background:#EFCFFF;"| Ret
+|style="background:#CFCFFF;"| 14
+|style="background:#FFDF9F;"| 3
+|style="background:#CFCFFF;"| 12
+|style="background:#DFFFDF;"| 8
+|style="background:#DFFFDF;"| 7
+|style="background:#CFCFFF;"| 9
+|style="background:#CFCFFF;"| 11
+|style="background:#DFFFDF;"| 5
+|style="background:#CFCFFF;"| 15<sup>†</sup>
+|style="background:#CFCFFF;"| 12
+|style="background:#CFCFFF;"| 9
+|style="background:#EFCFFF;"| Ret 
+|style="background:#EFCFFF;"| Ret 
+|-
+| {{flagicon|AUT}} [[Christian Klien]]
+|style="background:#DFFFDF;"| 8
+|style="background:#EFCFFF;"| Ret
+|style="background:#EFCFFF;"| Ret
+|style="background:#EFCFFF;"| Ret
+|style="background:#EFCFFF;"| Ret
+|style="background:#CFCFFF;"| 13
+|style="background:#EFCFFF;"| Ret
+|style="background:#CFCFFF;"| 14
+|style="background:#CFCFFF;"| 11
+|style="background:#EFCFFF;"| Ret
+|style="background:#CFCFFF;"| 12
+|style="background:#DFFFDF;"| 8
+|style="background:#EFCFFF;"| Ret
+|style="background:#CFCFFF;"| 11
+|style="background:#CFCFFF;"| 11
+|
+|
+|
+|-
+| {{flagicon|NLD}} [[Robert Doornbos]]
+|style="background:#F0F8FF;"| TD
+|style="background:#F0F8FF;"| TD 
+|style="background:#F0F8FF;"| TD 
+|style="background:#F0F8FF;"| TD 
+|style="background:#F0F8FF;"| TD 
+|style="background:#F0F8FF;"| TD 
+|style="background:#F0F8FF;"| TD 
+|style="background:#F0F8FF;"| TD 
+|style="background:#F0F8FF;"| TD 
+|style="background:#F0F8FF;"| TD
+|style="background:#F0F8FF;"| TD 
+|style="background:#F0F8FF;"| TD 
+|style="background:#F0F8FF;"| TD 
+|style="background:#F0F8FF;"| TD 
+|style="background:#F0F8FF;"| TD 
+|style="background:#CFCFFF;"| 12
+|style="background:#CFCFFF;"| 13 
+|style="background:#CFCFFF;"| 12
+|}
+
+==References==
+*{{cite book| editor-last =Henry| editor-first =Alan| editor-link =Alan Henry| title =[[AUTOCOURSE]] 2006-2007| publisher =Crash Media Group| year =2006| pages =72–74| isbn =1-905334-15-X}}
+<references/>
+{{commons category}}
+
+{{RBR}}
+{{F1 cars 2006}}
+{{Red Bull}}
+
+[[Category:Red Bull Formula One cars|Red Bull RB02]]
+[[Category:2006 Formula One season cars]]

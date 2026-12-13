@@ -1,0 +1,279 @@
+{{Short description|1993 Formula One racing car by Williams}}
+{{Infobox racing car
+| name     = Williams FW15C
+| image = File:Williams FW15C front-left 2017 Williams Conference Centre.jpg
+|caption=The FW15C of [[Alain Prost]] on display at the Williams Conference Centre
+| category = [[Formula One]]
+| constructor = [[Williams Grand Prix Engineering|Williams]] (chassis, transmission, electronics)<br>[[Renault Sport]] (engine)
+| designer = [[Patrick Head]] {{smaller|(Technical Director)}}<br />[[Adrian Newey]] {{smaller|(Chief Designer)}}<br />[[Paddy Lowe]] {{smaller|(Head of Special Projects)}}<br /> Steve Wise {{smaller|(Head of Electronics)}}<br />[[Eghbal Hamidy]] {{smaller|(Chief Aerodynamicist)}}<br>[[Bernard Dudot]] {{smaller|(Chief Engine Designer ([[Renault Sport|Renault]]))}}
+| predecessor = [[Williams FW14|FW14B]]
+| successor = [[Williams FW16|FW16]]
+| entrants = [[Canon Inc.|Canon]] [[Williams Grand Prix Engineering|Williams]] [[Renault in Formula One|Renault]]
+| drivers = 0. {{flagicon|GBR}} [[Damon Hill]]<br>2. {{flagicon|FRA}} [[Alain Prost]]
+| technical_ref =<ref>{{cite web|url=http://www.ultimatecarpage.com/car/1241/Williams-FW15C-Renault.html |title=1993 Williams FW15C Renault - Images, Specifications and Information |publisher=Ultimatecarpage.com |access-date=2010-08-23}}</ref>
+| chassis = [[Carbon fiber|Carbon fibre]] and [[Aramid]] [[monocoque]]
+| front_suspension = Pushrod, Williams hydropneumatic active suspension system
+| rear_suspension = Pushrod, Williams hydropneumatic active suspension system
+| wheelbase = {{convert|2921|mm|in||abbr=on}}
+| track = Front: {{convert|1670|mm|in||abbr=on}}<br>Rear: {{convert|1600|mm|in||abbr=on}}
+| engine_name = [[Renault RS engine|Renault RS5]],
+| capacity = {{convert|3493|cc|cuin|1|abbr=on}},
+| configuration = 67° [[V10 engine|V10]],
+| aspiration = [[Naturally aspirated engine|NA]],
+| engine_position = [[mid-engine]], [[longitudinal engine|longitudinally-mounted]]
+| power = {{Convert|760-780|bhp|kW PS|0|abbr=on}} @ 13,800 rpm
+| gearbox_name = [[Williams Grand Prix Engineering|Williams]]
+| transmission_type = [[continuously variable transmission]]
+| differential = 
+| fuel = [[Elf Aquitaine|Elf]]
+| tyres = [[Goodyear Tire and Rubber Company|Goodyear]]
+| weight = {{convert|505|kg|lb||abbr=on}}
+| debut = [[1993 South African Grand Prix]]
+|first_win=1993 South African Grand Prix
+|last_win=[[1993 Italian Grand Prix]]
+|last_event=[[1993 Australian Grand Prix]]
+| races = 16
+| wins = 10
+| constructors_championships = 1 ({{f1|1993}})
+| drivers_championships = 1 ({{f1|1993}}, [[Alain Prost]])
+| poles = 15
+| fastest_laps = 10
+}}
+
+The '''Williams FW15C''' is a [[Formula One]] car designed by [[Adrian Newey]] and built by [[Williams Grand Prix Engineering]] for use in the [[1993 Formula One World Championship]].
+
+As the car that won both the Drivers' and Constructors' Championships in the last season before the [[Fédération Internationale de l'Automobile|FIA]] banned [[Advanced driver-assistance systems|electronic driver aids]], the FW15C (along with its racing predecessor [[Williams_FW14#Williams_FW14B|FW14B]]) was, in 2005, considered to be one of the most technologically sophisticated Formula One cars of all time, incorporating [[anti-lock brakes]], [[traction control]], [[active suspension]], and a [[Semi-automatic transmission|semi-automatic]] and [[Automatic transmission|fully-automatic gearbox]].<ref>{{cite news |url=https://news.bbc.co.uk/sport1/hi/motorsport/formula_one/cars_guide/4272031.stm |title=The changing face of F1 |publisher=BBC Sport |date=2005-02-28 |access-date=2008-01-23}}</ref>
+
+==Predecessors==
+
+===FW15===
+The original FW15 was a new car designed in 1991 to incorporate the active suspension changes developed by [[Frank Dernie]] and implemented on the 1992 season's [[Williams FW14#Williams FW14B|FW14B]]. The FW14B had initially been designed as a passive car (FW14) and had been pushed into being active. This meant it had various new active components implemented on the car which had not been in the original design brief. It was therefore considered a relatively overweight package. The original FW15 was an active car from the start which enabled a much tidier package closer to the minimum weight limit. However, the success of the FW14B meant that the FW15 was not needed in 1992.
+
+===FW15B===
+The FW15B was a 1992 FW15 hastily converted to the 1993 regulations featuring narrower front suspension, narrower rear tyres, raised nose and wing endplates, and narrower wings to enable early season testing for 1993.<ref>Autosport 1992 Grand Prix Racing Review Published 24/31 December 1992</ref>
+
+==Design and technical development==
+===Chassis===
+Building on the successful [[Williams FW14|FW14B]] which took [[Nigel Mansell]] and Williams to both titles in 1992, the car was the first all-new car to be produced by [[Patrick Head]] and [[Adrian Newey]] in collaboration (Head had designed many of Williams's previous cars, while Newey had designed cars for the [[March Engineering|March]] and [[Leyton House Racing]] teams).
+
+With Newey's aerodynamic input the FW15 was a significant improvement on its predecessor, with a narrower nose, sleeker airbox and engine cover and carefully sculpted sidepods. Another new feature was the larger rear wing used at high-downforce circuits which featured an extra element ahead and above the main wing (similar to the 'winglets' seen in Grand Prix racing in {{f1|1983}} and {{f1|1984}}).
+
+The car was available in August 1992, but given the success and improved reliability of the FW14B, prudence dictated that the new car did not make its debut until the following year's season-opener in [[1993 South African Grand Prix|South Africa]]. As a result of the huge difference in build of their two drivers (Alain Prost was nearly half a foot shorter than Damon Hill), Williams eventually opted to build two slightly different FW15C tubs, so as to accommodate Hill's [[Shoe size#United Kingdom|size 12]] feet, as he had repeatedly complained of cramp in the tight confines around the pedals.
+
+The FW15C had 12% better aerodynamics (downforce/drag) and an engine with 30 additional horsepower than the FW14B. Newey said in an interview in 1994 that the aerodynamics on the FW14B were messy due to the switch to active suspension from passive suspension, and that the FW15C was an aerodynamically cleaned up version of the aero on the FW14B.<ref>Nigel Mansell commentating on Kyalami '93 on Australian television</ref>
+
+In addition, the FW15C featured an ABS braking system which was not available on the FW14B and featured a 210L fuel tank, compared to the 230L tank in the FW14B.<ref>{{Cite web|url=https://www.motorsportmagazine.com/opinion/f1/great-racing-cars-williams-f14-14b-and-fw15c|title=Latest F1 Opinion • Opinion & Previews &#124; MotorSport Magazine|date=14 June 2023 }}</ref>
+
+===Engine===
+[[Renault F1|Renault]] went into their fifth year with Williams and again proved to be the class of the field, with their [[Renault RS engine#Naturally-aspirated V10 engines|RS5 67° V10 engine]] producing at least {{convert|760-780|bhp|abbr=on}}, at least {{convert|80-100|hp|abbr=on}} more than [[Benetton Formula|Benetton]] and [[McLaren]]'s [[Cosworth#HB|Ford]] [[V8 engine|V8]] (before having to settle on customer Fords, McLaren boss [[Ron Dennis]] had even tried unsuccessfully to get a supply of 1992 spec (RS4) Renault V10s for his team to use),<ref>[http://www.allf1.info/engines/index.php F1 Info Engines]</ref> and with less of a penalty in terms of extra fuel carried than [[Scuderia Ferrari|Ferrari]]'s powerful but thirsty 041 3.5&nbsp;litre [[V12 engine|V12]]. Renault had acquired a reputation for almost bullet-proof reliability but Williams did suffer three engine failures during races in 1993, although on each occasion the sister car won the race.
+
+The [[1993 French Grand Prix|French Grand Prix]] was a PR dream for Renault, with a French driver leading home the team's only 1–2 finish of the year, while Hill's victory at the Belgian race was Renault's 50th Formula One win.
+
+===Transmission===
+The FW15C used a semi-automatic transmission very similar to the FW14B, but with changes to the hydraulic activation system. A press button starting device by means of which the clutch comes under automatic control attracted the drivers' unreserved approval during a succession of tests, but they did not use it in races, preferring the notional, psychological reassurance of controlling the clutch pedal at the start.
+
+The transmission also featured an [[Automatic transmission|automatic system]]. If the "auto-up" button is pressed, which could be at any time on the circuit, it will do automatic changes until the next time drivers call for a gear change with the levers. The software is so programmed that it recognises when a driver calls for a gear change before the automatic system is ready to do so and immediately hands back control to the manual system.
+
+===Electronics===
+By 1993, Formula One had become very much a high-tech arena and the FW15C was at the very forefront, featuring [[active suspension]], [[anti-lock brakes]], [[traction control system|traction control]], [[telemetry]], [[drive-by-wire]] controls, [[pneumatic valve springs|pneumatic engine valve springs]], [[power steering]], [[semi-automatic transmission]], a [[Automatic transmission|fully-automatic transmission]], and also a [[continuously variable transmission]] (CVT), although the latter was only used in testing. As a result, Alain Prost described the car as "a little [[Airbus]]".<ref>{{cite web | url=https://www.sportscarmarket.com/profile/1993-williams-renault-fw15c | title=1993 Williams-Renault FW15C | date=October 2006 }}</ref> CVTs have the potential to dramatically increase average engine power over a lap, providing a significant advantage over competing teams. They would have also required the engine to run at a constant speed for a longer period of time, posing design challenges. CVTs were explicitly banned from Formula 1 in 1994, just two weeks after successful tests of the CVT in 1993.<ref>{{Cite web|url=https://www.highpowermedia.com/Archive/ArtMID/380/ArticleID/4145/Transmission|title = Transmission}}</ref><ref>{{Cite web|url=https://www.highpowermedia.com/Archive/formula-one-cvt-part-2|title = Formula One CVT (Part 2)}}</ref><ref>{{Cite web|url=https://www.racefans.net/2007/05/03/banned-continuously-variable-transmission-cvt/|title = Banned! Continuously Variable Transmission (CVT) · RaceFans|date = 3 May 2007}}</ref><ref>{{Cite web|url=https://www.auto123.com/en/news/f1-technique-williams-tested-a-cvt-transmission-back-in-1993-video/34642/|title=F1 Technique: Williams tested a CVT transmission back in 1993 (+video) &#124; Car News &#124; Auto123|date=2 January 2014 }}</ref>
+
+While anti-lock brakes and traction control made driving the car on the limit easier, an added complication arose from occasions when the computer systems wrongly interpreted the information they were receiving from their [[sensor]]s, the active suspension being particularly prone to this from time to time.
+
+With so many computer systems onboard the car required three laptop computers to be connected to it every time it was fired up: one each for the engine, the telemetry, and the suspension.
+
+The FW15C also featured a ''push-to-pass'' system (left yellow button on the steering wheel), which would use the active suspension to lower the car at the rear and eliminate the drag from the diffuser, effectively increasing speed through a lack of [[downforce]]. Williams was able to use the electronics, so they could sync up a flawless link that would simultaneously set the engine for another 300 revs, and raise the active suspension for when the driver needed extra speed while overtaking.
+
+This system could be seen being used by Hill and Prost numerous times in 1993 while attempting passing manoeuvres.<ref>{{Cite web|url=https://www.formula1.com/en/latest/article.tech-tuesday-wizardry-behind-williams-fw15c.6IzOXYuuPYOWyaaGGS4AgS.html|title=TECH TUESDAY: Why the Williams FW15C remains F1's technological Tour de Force}}</ref>
+
+So great was the level of technology on the cars that [[Fédération Internationale de l'Automobile|FIA]] decided to ban several of what they considered to be "driver aids" with immediate effect following the British Grand Prix, leading to the so-called "Weikershof Protocol", by which the ban was postponed to the start of 1994.<ref>{{Cite web|url=https://www.racefans.net/2007/05/17/banned-active-suspension/|title = Banned: Active suspension · RaceFans|date = 17 May 2007}}</ref>
+
+==Drivers==
+An all new driver line-up was featured. Triple world champion [[Alain Prost]] had signed with Williams for the 1993 season, having spent the previous year out of motorsport competition on a sabbatical. Reigning Champion [[Nigel Mansell]] departed Formula One, over a dispute with [[Frank Williams (Formula One)|Frank Williams]] about money and the signing of Prost as despite Mansell being the reigning World Champion, Frank Williams would not guarantee him No.1 Driver status over 3 time Champion Prost (plus Mansell wasn't too keen on having the Frenchman as a team mate again after their {{F1|1990}} season as team mates at [[Scuderia Ferrari|Ferrari]]). Thus Mansell decided to race in the American [[Championship Auto Racing Teams|CART]] series for 1993, while [[Riccardo Patrese]] moved to Benetton-Ford. The unfortunate Patrese, who had been with the team since the last race of the {{F1|1987}} season in [[1987 Australian Grand Prix|Australia]] during which time he had won 4 races and finished 2nd in the 1992 Championship to Mansell as well as finishing 3rd in the {{F1|1989}} title race, had signed with Benetton in the belief that Prost and Mansell would be the Williams drivers in 1993 and did not know he could have stayed with the [[Grove, Oxfordshire|Grove]]-based team until Mansell announced his departure from Formula One. [[Mika Häkkinen]] was considered for the vacancy, though it was largely known that he intended to sign with [[McLaren]], and [[Frank Williams (Formula One)|Frank Williams]] admitted to Prost at a pre-season test at [[Circuito do Estoril|Estoril]] that the team's engineers were pushing him to sign the team's test driver for the past two years [[Damon Hill]] largely based on his speed and knowledge of the car. In the end, Williams and Patrick Head opted to sign Hill, the son of late 2-time World Champion [[Graham Hill]], despite the fact that he had made only two previous Grand Prix starts for [[Brabham]] in 1992.<ref>[https://www.youtube.com/watch?v=LQIPaa7KDTs The Making of the Williams FW15C]</ref>
+
+Williams retained this driver pairing in all 16 races in 1993.
+
+With McLaren having lost its supply of [[Honda F1|Honda]] engines after the Japanese company pulled out of the sport at the end of 1992, triple World Champion [[Ayrton Senna]], who had previously had a test with Williams in 1983, had repeatedly tried to get Frank Williams to sign him and even went so far as to offer his services for free, but a clause in Prost's contract specifically forbade Williams signing Senna as Prost's team-mate and the Brazilian instead opted to remain at McLaren on a race-by-race basis (until finally re-signing with them for the remainder of the season just before the [[1993 British Grand Prix|British Grand Prix]]). However, Prost's clause only covered the 1993 season and after he announced his impending retirement at the [[1993 Portuguese Grand Prix|Portuguese Grand Prix]], it was later announced that Senna would be joining Williams in {{F1|1994}}.
+
+==Racing history==
+===Season performance===
+Williams quickly established themselves as the team to beat, with Prost winning in [[1993 South African Grand Prix|South Africa]] by a margin of almost a lap over Senna's [[McLaren MP4/8|McLaren]]. The FW15C was so dominant in qualifying that Prost and Hill often qualified 1.5 to 2 seconds in front of Schumacher or Senna. For example, at the [[1993 Brazilian Grand Prix|Brazilian Grand Prix]], Prost out-qualified his teammate by a whole second at [[Autódromo José Carlos Pace|Interlagos]], who was again a second ahead of the eventual winner Senna. In the race Prost retired midway through, a victim of someone else's accident, and Senna managed to get past Hill to win, with the Englishman registering his first podium and points in F1 in second. The third race of the season at [[1993 European Grand Prix|Donington Park]] saw Senna's most dominant performance, with Hill taking second with Prost inheriting third from the [[Jordan Grand Prix|Jordan]]-[[Hart Racing Engines|Hart]] of [[Rubens Barrichello]] late on after the Brazilian lost fuel pressure resulting in his retirement. The Frenchman's race was hampered by intermittent gearbox problems in addition to seven pit stops to change tyres in the changeable conditions.
+
+With three races gone Senna lay 12 points ahead of Prost, but it was already becoming clear that even Senna in his prime would struggle to keep ahead of Prost and the superior Williams-Renault, and so it proved with the team going on a run of nine wins in the next ten races. Dominant displays from Prost at [[1993 San Marino Grand Prix|Imola]] and [[1993 Spanish Grand Prix|Spain]] lifted him above Senna in the standings, but Senna regained the lead with his sixth and final win at [[1993 Monaco Grand Prix|Monaco]] before Prost's [[1993 Canadian Grand Prix|Canada]] win gave him back the lead.
+
+By now Hill was starting to consistently challenge his teammate. The Englishman was in touch with Prost nose to tail virtually throughout the [[1993 French Grand Prix|French Grand Prix]] at [[Circuit de Nevers Magny-Cours|Magny-Cours]], and seemed to be set fair for his debut win in the [[1993 British Grand Prix|British Grand Prix]] before a rare engine failure 18 laps from the end left the home crowd disappointed. In [[1993 German Grand Prix|Germany]], Hill came even closer after a stop-go penalty held Prost up, but this time the Englishman's rear tyre suffered a puncture on the penultimate lap, with Prost again claiming the win.
+
+In [[1993 Hungarian Grand Prix|Hungary]] Hill finally got his first win, a task made easier after Prost stalled on the warm-up lap and had to start from the rear of the grid. Prost fought his way up to fourth before a rear wing failure ended his bid for a points finish, but a retirement for Senna meant there was no ground lost. Hill made up for lost time completing a [[hat trick]] of wins in [[1993 Belgian Grand Prix|Belgium]] and [[1993 Italian Grand Prix|Italy]]. Hill and Prost's 1-3 finishes, respectively, at [[Circuit de Spa-Francorchamps|Spa]] secured Williams their sixth Constructors' Championship.
+
+Senna experienced a terrible run of fortune but was still in with a mathematical chance of the title as the teams met in [[1993 Portuguese Grand Prix|Portugal]], but Prost's second place was enough to secure his fourth World Drivers' Championship, prompting the Frenchman to announce his retirement at the end of the year. In the last two races in [[1993 Japanese Grand Prix|Japan]] and [[1993 Australian Grand Prix|Australia]] respectively, Prost followed Senna home, which meant Hill dropped to third behind the Brazilian in the final Championship standings.<ref>{{Cite web|url=http://www.motorsportretro.com/2015/05/making-the-williams-renault-fw15c/|title = Sunday Docco: The Making of the Williams Renault FW15C|date = 9 May 2015}}</ref>
+
+===Criticisms===
+The primary criticism of the FW15C was an inconsistent handling manner arising from occasions when the computer systems wrongly interpreted the information they were receiving from their sensors, or due to air being present in the hydraulics of the active system.{{citation needed|date=October 2012}} Slight changes to the weight distribution of this latest Williams produced a car that was slightly more responsive than its immediate predecessor, if rather more nervous when driven on the limit.{{citation needed|date=October 2012}} In particular this trait manifested itself in slight rear-end instability under braking, most notable on high speed circuits such as Hockenheim when the car was operating in a low downforce trim.<ref>Sippel, Egmont (2014-05-01). [http://www.wheels24.co.za/News/Death-of-Senna-Seismic-and-sinister-20140501 "Death of Senna: Seismic - and sinister?"]. Wheels24. Retrieved 2014-10-16.</ref> It was a trait that particularly caused problems for the smoother driving style of Alain Prost who could set up the car best when it had even handling characteristics.{{citation needed|date=October 2012}}
+
+Alain Prost was quoted as saying:
+
+<blockquote>"I think that an active suspension car with traction control needs to be thrown around quite a lot, whereas I like to drive a little more quietly, perhaps using the throttle more sensitively, which perhaps is not needed quite so much in an active car".<ref>Williams, Triumph out of tragedy, Alan Henry".</ref></blockquote>
+
+In the wet the car also exhibited a tendency to momentarily lock the rear wheels during downchanges.{{citation needed|date=October 2012}} This however was alleviated with the fitting of a power throttle system at Imola ensuring that the revs could be perfectly matched when the clutch was engaged.{{citation needed|date=October 2012}}
+
+Prost also later said that although he was amazed at the general quality and technology of the car, the FW15C was not his favorite car to drive and work with, as it was such a different car to drive and work with than any of the other cars he had driven before.
+
+==Livery==
+This was the final year that Williams had title sponsorship from [[Canon Inc.|Canon]], who had sponsored the team since 1985 and cigarette brand [[Camel (cigarette)|Camel]] since 1991. Williams used the 'Camel' logos, except at the French, British, German and European Grands Prix, where they were replaced with either a Camel emblem or "Williams" text.
+
+Japanese video game company [[Sega]] joined as the team's major sponsor. Some of the Sega related decals including a [[Sonic the Hedgehog|Sonic]]'s foot on the pedal, shifting and race winning trophies on the rear wing.
+
+==FW15D==
+[[File:Williams FW15D front-left 2017 Williams Conference Centre.jpg|thumb|Williams FW15D on display at the Williams Conference Centre in [[Grove, Oxfordshire]].]]
+In early 1994, two FW15C chassis were modified to run without electronic driving aids, which were banned for 1994.  The FW15D was an interim car with passive suspension, and no traction control.  The cars were tested by Senna and Hill in January 1994, but the car was far from optimal, as it was originally designed around an active suspension system.  The FW15D was used during the Rothmans Williams Renault launch at Estoril, on 19 January 1994 (Notably with Hill driving with an onboard camera recorder, and not Senna as many have incorrectly assumed).  The car was retired once the [[Williams FW16|FW16]] became available, yet it was notably the quicker car of the two in early season testing laptimes.
+{{Clear}}
+
+==Complete Formula One results==
+([[:Template:F1 driver results legend 2|key]]) (results in '''bold''' indicate pole position; results in ''italics'' indicate fastest lap)
+{| class="wikitable" style="text-align:center; font-size:95%"
+|-
+! Year
+! Team
+! Engine
+! Tyres
+! Drivers
+! 1
+! 2
+! 3
+! 4
+! 5
+! 6
+! 7
+! 8
+! 9
+! 10
+! 11
+! 12
+! 13
+! 14
+! 15
+! 16
+! Pts.
+! WCC
+|-
+| rowspan="3"| {{f1|1993}}
+| rowspan="3"| [[Canon (company)|Canon]] [[WilliamsF1|Williams]]
+| rowspan="3"| [[Renault F1|Renault]] RS5<br> [[V10 engine|V10]]
+| rowspan="3"| {{tire|Goodyear}}
+|
+| [[1993 South African Grand Prix|RSA]]
+| [[1993 Brazilian Grand Prix|BRA]]
+| [[1993 European Grand Prix|EUR]]
+| [[1993 San Marino Grand Prix|SMR]]
+| [[1993 Spanish Grand Prix|ESP]]
+| [[1993 Monaco Grand Prix|MON]]
+| [[1993 Canadian Grand Prix|CAN]]
+| [[1993 French Grand Prix|FRA]]
+| [[1993 British Grand Prix|GBR]]
+| [[1993 German Grand Prix|GER]]
+| [[1993 Hungarian Grand Prix|HUN]]
+| [[1993 Belgian Grand Prix|BEL]]
+| [[1993 Italian Grand Prix|ITA]]
+| [[1993 Portuguese Grand Prix|POR]]
+| [[1993 Japanese Grand Prix|JPN]]
+| [[1993 Australian Grand Prix|AUS]]
+| rowspan="3" style="background:#fbffbf;"|'''168'''
+| rowspan="3" style="background:#fbffbf;"|'''1st'''
+|-
+|{{flagicon|GBR}} [[Damon Hill]]
+|style="background:#efcfff;"| Ret
+|style="background:#dfdfdf;"| 2
+|style="background:#dfdfdf;"| 2
+|style="background:#efcfff;"| Ret
+|style="background:#efcfff;"| Ret
+|style="background:#dfdfdf;"| 2
+|style="background:#ffdf9f;"| 3
+|style="background:#dfdfdf;"| '''2'''
+|style="background:#efcfff;"| ''Ret''
+|style="background:#cfcfff;"| 15
+|style="background:#ffffbf;"| 1
+|style="background:#ffffbf;"| 1
+|style="background:#ffffbf;"| ''1''
+|style="background:#ffdf9f;"| '''''3'''''
+|style="background:#dfffdf;"| 4
+|style="background:#ffdf9f;"| ''3''
+|-
+|{{flagicon|FRA}} [[Alain Prost]]
+|style="background:#ffffbf;"| '''''1'''''
+|style="background:#efcfff;"| '''Ret'''
+|style="background:#ffdf9f;"| '''3'''
+|style="background:#ffffbf;"| '''''1'''''
+|style="background:#ffffbf;"| '''1'''
+|style="background:#dfffdf;"| '''''4'''''
+|style="background:#ffffbf;"| '''1'''
+|style="background:#ffffbf;"| 1
+|style="background:#ffffbf;"| '''1'''
+|style="background:#ffffbf;"| '''1'''
+|style="background:#cfcfff;"| '''''12'''''
+|style="background:#ffdf9f;"| '''''3'''''
+|style="background:#cfcfff;"| '''12'''
+|style="background:#dfdfdf;"| 2
+|style="background:#dfdfdf;"| '''''2'''''
+|style="background:#dfdfdf;"| 2
+|-
+!colspan="23"|{{center|{{small|Source:<ref>{{cite book|last=Small|first=Steve|title=Grand Prix Who's Who|edition=3|date=2000|publisher=Travel Publishing|pages=276 & 457 |isbn=1902007468}}</ref>}}}}
+|}
+
+==Sponsors==
+
+{| class="wikitable"
+|-
+! Brand
+! Country
+! Placed on
+|-
+|[[Canon (company)|Canon]]
+|{{JPN}}
+|Sidepods, nose, front wing, rear wing
+|-
+|[[Save The Children]]
+|{{GBR}}
+|Side
+|-
+|[[Marelli Europe|Magnetti Marelli]]
+|{{ITA}}
+|Nose
+|-
+|[[Renault]]
+|{{FRA}}
+|Sides, nose
+|-
+|[[Elf Aquitaine|Elf]]
+|{{FRA}}
+|Sides, nose
+|-
+|[[Labatt Brewing Company|Labatt's]]
+|{{CAN}}
+|Sidepods
+|-
+|[[Camel (cigarette)|Camel]]
+|{{USA}}
+|Fin, nose
+|-
+|[[Groupe Bull|Bull]]
+|{{FRA}}
+|Front wing end plate
+|-
+|[[Sega]]
+|{{JPN}}
+|Side
+|}
+
+==References==
+{{reflist}}
+
+{{s-start}}
+{{s-ach|aw}}
+{{succession box | before = [[Williams FW14B]] | title = [[Autosport]]<br />Racing Car Of The Year | after = [[Benetton B194]]| years = 1993}}
+{{s-end}}
+
+{{F1 cars 1993}}
+{{Williams}}
+
+[[Category:Williams Formula One cars]]
+[[Category:Vehicles with continuously variable transmission]]
+[[Category:Formula One championship–winning cars]]

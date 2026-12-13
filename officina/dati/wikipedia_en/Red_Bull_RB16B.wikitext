@@ -1,0 +1,285 @@
+{{short description|2020–2021 Formula One racing car}}
+{{Use dmy dates|date=December 2021}}{{Use British English|date=February 2020}}{{Racing car
+| name = Red Bull Racing RB16<br/>Red Bull Racing RB16B
+| image = Alexander Albon-Red Bull RB16 (4).jpg
+| image_size = 270px
+| caption = An RB16 driven by [[Alexander Albon]] at the [[2020 Formula One pre-season testing]]
+| category = [[Formula One]]
+| constructor = [[Red Bull Racing]] (chassis)<br>[[Honda in Formula One|Honda Racing Development Sakura]] (power unit)
+| designer = [[Adrian Newey]] {{smaller|(Chief Technical Officer)}}<br /> [[Pierre Waché]] {{smaller|(Technical Director)}}<br /> [[Rob Marshall (Formula One)|Rob Marshall]] {{smaller|(Chief Engineering Officer)}}<br />[[Paul Monaghan (engineer)|Paul Monaghan]] {{smaller|(Chief Engineer, Car Engineering)}}<br/>[[Guillaume Cattelani]] {{smaller|(Chief Engineer, Technology and Analysis Tools)}}<br />[[Rob Gray (engineer)|Rob Gray]] {{smaller|(Chief Designer)}}<br />Steve Winstanley {{smaller|(Chief Designer - Composites and Structures)}} <br /> Edward Aveling {{smaller|(Chief Designer - Mechanical and Systems)}}<br />[[Ben Waterhouse]] {{smaller|(Head of Performance Engineering)}} <br /> [[Dan Fallows]] {{smaller|(Head of Aerodynamics)}}<br />[[Enrico Balbo]] {{smaller|(Head of Aerodynamic Development)}}<br /> [[Craig Skinner (engineer)|Craig Skinner]] {{smaller|(Chief Aerodynamicist)}}<br />Toyoharu Tanabe {{smaller|(Power Unit Technical Director - Honda)}}
+| predecessor = [[Red Bull Racing RB15|Red Bull RB15]]
+| successor = [[Red Bull Racing RB18|Red Bull RB18]]
+| entrants = 2020:<br>[[Red Bull Racing|Aston Martin Red Bull Racing]]<br>2021:<br>[[Red Bull Racing|Red Bull Racing Honda]]
+| technical_ref = <ref>{{Cite web|url=https://www.gptoday.net/en/news/f1/253992/hear-the-2020-honda-power-unit-fire-up|title=Hear the 2020 Honda power unit fire up|website=GPToday.net|language=en-GB|access-date=14 February 2020}}</ref>
+| chassis = 
+| front_suspension = 
+| rear_suspension = 
+| engine_name = '''2020'''<br>[[Honda V6 hybrid Formula One power unit| Honda RA620H]], {{convert|1.6|L|cuin|0|abbr=on|lk=on}} [[Gasoline direct injection|direct injection]] [[V6 engine|V6]] [[Turbocharger|turbocharged]] engine limited to 15,000 [[Revolutions per minute|rpm]] peak power produced 1010 [[Horsepower|hp]] weight 150 [[Kilograms|kg]] in a [[Rear mid-engine, rear-wheel-drive layout|mid-mounted, rear-wheel drive layout]]<ref>{{cite web | url=https://www.redbullracing.com/int-en/cars/rb16/ | title=The Cars }}</ref><br><br>'''2021'''<br>[[Honda V6 hybrid Formula One power unit|Honda RA621H]], {{convert|1.6|L|cuin|0|abbr=on|lk=on}} [[Gasoline direct injection|direct injection]] [[V6 engine|V6]] [[Turbocharger|turbocharged]] engine limited to 15,000 [[Revolutions per minute|rpm]] peak power produced 1040 [[horsepower|hp]] weight 145 [[kilograms|kg]] in a [[Rear mid-engine, rear-wheel-drive layout|mid-mounted, rear-wheel drive layout]]<ref>{{cite web | url=https://www.redbullracing.com/int-en/cars/rb16b/ | title=The Cars }}</ref>
+| capacity = 
+| configuration = 
+| engine_position = 
+| electric_motor = Honda [[Kinetic energy recovery system|kinetic]] and [[Waste heat recovery unit|thermal energy recovery systems]]
+| gearbox_name = 
+| gears = 
+| transmission_type = 
+| differential = 
+| power = 
+| battery = Honda lithium-ion batteries
+| length = 
+| width = 
+| height = 
+| weight = 
+| tyres = [[Pirelli]]
+| brakes = 
+| fuel = [[Exxon]]/[[Esso]] ([[Exxon]] for US race only in 2021) Synergy and [[Mobil]] High Performance Unleaded (Mexican race only in 2021) 94.25% gasoline + 5.75% bio fuel
+| lubricants = [[Mobil 1]] 0W-40 fully-synthetic motor oil
+| drivers = 11. {{flagicon|MEX}} [[Sergio Pérez]] <br> 23. {{flagicon|THA}} [[Alexander Albon]] <br> 33. {{flagicon|NED}} [[Max Verstappen]]
+| debut = {{F1GP||2020 Austrian}}
+| first_win = [[70th Anniversary Grand Prix]]
+| last_win = [[2021 Abu Dhabi Grand Prix]]
+| last_event = 2021 Abu Dhabi Grand Prix
+| races = 39
+| wins = 13
+| podiums = 36
+| poles = 11
+| fastest_laps = 11
+| constructors_championships = 0
+| drivers_championships = 1 ({{F1|2021}}, [[Max Verstappen]])
+}}
+The '''Red Bull Racing RB16''' and '''RB16B''' are [[Formula One car|Formula One racing cars]] designed and constructed by [[Red Bull Racing]] to compete during the [[2020 Formula One World Championship|2020]] and [[2021 Formula One World Championship]]s, respectively. They were powered by [[Honda in Formula One|Honda]]'s [[Honda V6 hybrid Formula One power unit|RA620H]] (2020) and [[Honda V6 hybrid Formula One power unit|RA621H]] (2021) power units, being the second and third Red Bull to use the Japanese manufacturer's engines. The 2021 car won [[2021 Formula One World Championship|the drivers' title]] with [[Max Verstappen]], marking the team's first World Championship title in 8 years since [[Sebastian Vettel]] won the drivers' title and the team won the constructors' title in [[2013 Formula One World Championship|2013]].<ref>{{cite news|last=van Leeuwen|first=Andrew|date=19 June 2018|title=Red Bull drops Renault for 2019 Honda Formula 1 engine deal|work=[[Autosport|autosport.com]]|publisher=[[Motorsport Network]]|url=https://www.autosport.com/f1/news/136852/red-bull-announces-2019-honda-engine-deal|access-date=19 June 2018}}</ref> The drivers for 2020 were [[Max Verstappen]] and [[Alexander Albon]], both of whom were retained by the team for a fifth and second season respectively, with [[Sergio Pérez]] taking Albon's place for 2021.<ref>{{cite news|url=https://www.formula1.com/en/latest/article.2020-f1-grid-all-the-drivers-and-teams-racing.3UN6F7Q0mf7lVGzjv8l7ze.html|title=Red Bull retains Verstappen and Albon|work=[[Formula One]]|publisher=[[Formula One]]|date=28 November 2019|access-date=10 August 2020}}</ref> Albon became the team's test and reserve driver for the 2021 season. The RB16 was planned to make its competitive debut at the [[2020 Australian Grand Prix]], but this was delayed when the race was cancelled and the next three events in [[2020 Bahrain Grand Prix|Bahrain]], [[Vietnamese Grand Prix|Vietnam]] and [[2020 Chinese Grand Prix|China]] were postponed in response to the [[COVID-19 pandemic]].<ref name="aus gp off">{{cite news|url=https://speedcafe.com/confirmed-australian-grand-prix-cancelled/|title=Confirmed: F1 cancelled at Australian Grand Prix|first=Mat|last=Coch|date=13 March 2020|access-date=13 March 2020|archive-date=10 April 2020|archive-url=https://web.archive.org/web/20200410140234/https://www.speedcafe.com/2020/03/13/confirmed-australian-grand-prix-cancelled/|url-status=live}}</ref><ref>{{Cite web|url=https://www.formula1.com/en/latest/article.bahrain-and-vietnam-grands-prix-postponed.6M04wEKPBevqVc6Mg2kfgH.html|title=Bahrain and Vietnam Grands Prix postponed|date=13 March 2020|website=formula1.com|language=en|access-date=13 March 2020}}</ref> The RB16 made its debut at the [[2020 Austrian Grand Prix]], while the RB16B made its debut at the [[2021 Bahrain Grand Prix]].
+
+The pandemic prompted the delay of technical regulations that had been planned for introduction in {{F1|2021}}. Under an agreement between teams and the [[Fédération Internationale de l'Automobile]], 2020-specification cars&mdash;including the RB16&mdash;saw their lifespan extended to compete in 2021, with Red Bull producing an updated chassis called the RB16B, which used Honda's upgraded RA621H power unit.<ref name="19 chassis">{{cite news|last=Herrero|first=Daniel|date=20 March 2020|title=Formula 1's new regulations delayed until 2022|work=[[Speedcafe|speedcafe.com]]|publisher=[[Speedcafe]]|url=https://speedcafe.com/formula-1s-new-regulations-delayed-until-2022/|access-date=20 March 2020|archive-date=21 October 2020|archive-url=https://web.archive.org/web/20201021124823/https://www.speedcafe.com/2020/03/20/formula-1s-new-regulations-delayed-until-2022/|url-status=live}}</ref><ref>{{Cite web|last1=Rencken|first1=Dieter|last2=Collantine|first2=Keith|date=14 October 2020|title=Red Bull will address current car problems in RB16B - Horner|url=https://www.racefans.net/2020/10/14/red-bull-will-address-current-car-problems-in-next-years-rb16b-horner/|access-date=15 October 2020|website=RaceFans}}</ref>
+
+== Design ==
+
+=== 2020 ===
+With largely unchanged technical regulations for the 2020 season, the RB16 was based on its predecessor the [[Red Bull RB15|RB15]].<ref>{{cite web|url=https://www.formula1.com/en/latest/article.rapid-reaction-our-first-take-on-red-bulls-rb16.4Z50n2DYFGTUgZDU3RwkUz.html|title=RAPID REACTION: Our first take on Red Bull's RB16|website=formula1.com|first=Mark|last=Hughes|date=12 February 2020|access-date=29 May 2020}}</ref> The RB16 featured a narrower nose with two additional inlets at its front, as well as a redesigned [[Bargeboard (aerodynamics)|barge-board]] area and smaller [[Glossary of motorsport terms#S|side-pod]] inlets.<ref>{{cite web|url=https://www.racecar-engineering.com/cars/red-bull-racing-rb16/|title=Red Bull Racing RB16 - Technical analysis|website=racecar-engineering.com|first=Gemma|last=Hatton|access-date=29 May 2020}}</ref><ref>{{cite web|url=https://www.grandprix247.com/2020/02/17/piston-broke-analysing-the-red-bull-rb16-honda/|title=Piston Broke: Analysing the Red-Bull RB16-Honda|website=grandprix247.com|first=Michele|last=Lupini|date=17 February 2020|access-date=29 May 2020}}</ref> The car also featured a large 'cape' element below the nose, bodywork that was popularised by [[Mercedes in Formula One|Mercedes]] in {{F1|2017}} but that Red Bull had not yet adopted. Parts of the rear suspension were raised, and the rear wing featured two supporting pillars compared to its predecessor's one.<ref>{{cite web|url=https://www.motorsport.com/f1/news/red-bull-hidden-technical-secrets-rb16/4686671/|title=Discover the hidden technical secrets of Red Bull's new RB16|website=motorsport.com|date=16 February 2020|access-date=29 May 2020}}</ref> The team also redesigned the front [[multi-link suspension]] of the car, with team principal [[Christian Horner]] stating that the intention was to improve the performance of the car in low-speed corners.<ref>{{Cite news|url=https://www.autosport.com/f1/news/red-bulls-innovative-multi-link-2020-f1-front-suspension-design-4983946/4983946/|title=Red Bull's innovative multi-link 2020 F1 front suspension design|work=Autosport|date=22 February 2020|access-date=17 January 2024|last=Sommerfield|first=Matt|last2=Piola|first2=Giorgio}}</ref>
+
+=== 2021 ===
+Red Bull used its development tokens to change the shape of the gearbox casing, allowing it to rearrange the rear suspension and significantly increase rear downforce.<ref>{{Cite magazine|last=Benson|first=Andrew|date=November 2021|title=Pure Bull|magazine=[[GP Racing]]|edition=Australian|location=London|publisher=[[Motorsport Network]]|page=42|issn=1361-4487}}</ref>
+
+==== Honda RA621H ====
+[[File:Honda Racing Gallery - Honda RA621H.jpg|thumb|left|Honda RA621H power unit]]
+Due to difficulties caused by the COVID-19 pandemic, [[Honda in Formula One|Honda]] had initially decided to postpone the introduction of its all-new power unit design to the 2022 season.<ref name=":0">{{Cite web|date=22 January 2021|title=Honda's plan to win the 2021 F1 title with a 2022 engine|url=https://the-race.com/formula-1/hondas-plan-to-win-the-2021-f1-title-with-a-2022-engine/|access-date=24 June 2021|website=The Race|language=en-GB}}</ref> However, following a reassessment of the situation after its decision to leave the sport at the end of the 2021 season, it decided to bring the new design forward by a year to 2021 in a bid to try to beat [[Mercedes AMG High Performance Powertrains|Mercedes]] and win the championship in its final official season, although it would only have six months to complete the design before pre-season testing with a risk of significant reliability issues if it encountered problems.<ref name=":0" /><ref>{{Cite web|date=25 March 2021|title=Honda's 'almost miraculous' new F1 engine achievement|url=https://the-race.com/formula-1/hondas-almost-miraculous-new-f1-engine-achievement/|access-date=24 June 2021|website=The Race|language=en-GB}}</ref>
+
+The RA621H was Honda's biggest change since 2017, as it used the same basic concept between 2017 and 2020, though it did not feature a new engine layout like in 2017.<ref name=":0" /> Some features of the RA621H include a notably more compact [[camshaft]] layout that is placed lower, a different valve angle and shorter cylinder bore spacing compared to the previous season's RA620H.<ref name=":1">{{Cite web|date=19 March 2021|title=How Honda made its 2021 F1 engine 'smaller than size zero'|url=https://the-race.com/formula-1/how-honda-made-its-2021-f1-engine-smaller-than-size-zero/|access-date=24 June 2021|website=The Race|language=en-GB}}</ref> These changes altered the shape of the combustion chamber and the airflow characteristics within the engine and created a significantly smaller engine with a lower centre of gravity.<ref name=":1" /> Honda believed that the engine is even smaller than the "size zero" design it initially used with McLaren when it returned to the sport in 2015, while having significantly improved performance.<ref name=":1" /> Other features of the RA621H include a way to increase the power output of the internal combustion engine without decreasing the MGU-H's output, modifications to the turbine and compressor as well as new plating on the cylinder block from the company's [[List of Honda facilities|Kumamoto motorcycle mass production facility]] to improve durability.<ref name=":1" />
+
+==== Special livery ====
+[[File:Suzuka Fan Thanksgiving Day 2022 (36) - RedBull Honda RB16-01 in 2022 Formula 1.jpg|thumb|left|An RB16B with the Honda-themed livery which was used at the [[2021 Turkish Grand Prix]]]]
+At the [[2021 Turkish Grand Prix]], the livery of the RB16B and drivers' overalls were red and white, inspired by the livery with which Honda won their first Formula One race, the [[1965 Mexican Grand Prix]]. The colouring was originally to be used at Honda's home race, the Japanese Grand Prix, which was cancelled due to the COVID-19 pandemic.<ref>{{cite web|url=https://www.formula1.com/en/latest/article.revealed-check-out-red-bulls-honda-tribute-livery-for-the-turkish-grand-prix.Cz19wsw5xrsRNBfGTdWps.html|title=REVEALED: Check out Red Bull's Honda tribute livery for the Turkish Grand Prix|website=formula1.com|date=7 October 2021|access-date=10 February 2022}}</ref>
+{{clear|left}}
+
+==Competition summary==
+=== 2020 ===
+[[File:Alexander Albon 2020 Tuscan Grand Prix - race day.jpg|thumb|Albon during the [[2020 Tuscan Grand Prix]], the race in which he took his maiden podium.|left]]
+Verstappen and Albon started second and fourth on the grid respectively for the season-opening [[2020 Austrian Grand Prix|Austrian Grand Prix]], however both cars would go on to retire with electrical failures during the race.<ref>{{cite web|url=https://the-race.com/formula-1/honda-electrical-issues-caused-red-bull-retirements/|title=Honda: Electrical issues caused Red Bull retirements|website=the-race.com|first=Scott|last=Mitchell|date=5 July 2020|access-date=5 July 2020}}</ref> Despite being reasonably competitive in the hands of Verstappen who scored several podiums including a victory at the [[70th Anniversary Grand Prix]] at [[Silverstone Circuit]], the car was generally no match for the combination of [[Lewis Hamilton]] and the [[Mercedes-AMG F1 W11 EQ Performance|Mercedes F1 W11]] as [[Mercedes-Benz in Formula One|Mercedes]] retained the Constructors' title and Hamilton the Drivers'. Albon struggled to find good form and was outperformed by his teammate, scoring two podium finishes to Verstappen's 11 including 2 wins. The team ended the year on a high, with Verstappen scoring a dominant victory in Abu Dhabi, the first time Red Bull won at the circuit since [[2013 Formula One World Championship|2013]]. Albon also ended the year on a high, being able to pressure Mercedes and prevent them from trying an alternate strategy, finishing fourth.<ref>{{Cite web|title=Abu Dhabi Grand Prix 2020 race report & highlights: Dominant Verstappen comfortably holds off Mercedes to seal victory in Abu Dhabi season finale|url=https://www.formula1.com/en/latest/article.dominant-verstappen-comfortably-holds-off-mercedes-to-seal-victory-in-abu.iUJfe6XZHW1QrnLpFI8JJ.html|access-date=13 December 2021|website=www.formula1.com|language=en}}</ref> Overall, the team finished second in the constructors championship,<ref name=":2"/> with Verstappen and Albon finishing third and seventh, respectively.<ref name=":2"/>
+
+=== 2021 ===
+[[File:FIA F1 Austria 2021 Nr. 33 Verstappen (side).jpg|thumb|Max Verstappen in the RB16B during practice at the [[2021 Austrian Grand Prix|Austrian Grand Prix 2021]].|left]]
+At the season-opening [[2021 Bahrain Grand Prix|Bahrain Grand Prix]], Verstappen finished second and Pérez fifth.<ref>{{Cite web|title=2021 Bahrain Grand Prix race report & highlights: Hamilton wins epic season opener by just 0.7s after thrilling battle with Verstappen in Bahrain|url=https://www.formula1.com/en/latest/article.hamilton-holds-off-verstappen-to-win-thrilling-season-opener-in-bahrain.7tmfUOaLpSS1fHrEtU9n2x.html|access-date=13 December 2021|website=www.formula1.com|language=en}}</ref> During qualifying Verstappen achieved 1st and Pérez 11th.<ref>{{Cite web|date=27 March 2021|title=What the teams said – Qualifying in Bahrain|url=https://www.formula1.com/en/latest/article.what-the-teams-said-qualifying-in-bahrain-2021.7ttNw2BuA6McIbrmhlQkPb.html|access-date=29 March 2021|website=Formula 1|language=en}}</ref> Again Verstappen outperformed his teammate throughout the season, getting 10 wins and 18 podiums, while Pérez got one win<ref>{{Cite web|title=2021 Azerbaijan Grand Prix race report and highlights: Perez beats Vettel to Baku victory after Verstappen crashes out from lead late on|url=https://www.formula1.com/en/latest/article.perez-beats-vettel-to-baku-victory-after-verstappen-crashes-out-from-lead.aLIxuNGxwBFgZ4Z8OhuRw.html|access-date=13 December 2021|website=www.formula1.com|language=en}}</ref> and 5 podiums. Verstappen fought for the championship with [[Lewis Hamilton]] all season long,<ref>{{Cite web|title=Hamilton vs Verstappen: Who is in the best shape to win the 2021 world title?|url=https://www.formula1.com/en/latest/article.hamilton-vs-verstappen-who-is-in-the-best-shape-to-win-the-2021-world-title.6Rz6OvNjwWZzb36W2gWykl.html|access-date=13 December 2021|website=www.formula1.com|language=en}}</ref> winning it on the last lap of the [[2021 Abu Dhabi Grand Prix|Abu Dhabi Grand Prix]], after a last-minute restart, caused by a crash from [[Nicholas Latifi]]. Peréz finished fourth in the championship, after being as high as third.<ref name=":2">{{Cite web|title=Standings|url=https://www.formula1.com/en/results.html|access-date=13 December 2021|website=Formula 1}}</ref> Even with Verstappen's success in the Drivers' Championship, Red Bull still finished second in the Constructors' Championship, again behind [[Mercedes-Benz in Formula One|Mercedes]] by 28 points.<ref name=":2" />
+
+Overall, the RB16 and RB16B competed in 39 races, winning 13 (success rate of 33.33%).<ref name=":2" /> The RB16B became the first non-Mercedes car to win any championship since [[2013 Formula One World Championship|2013]], Honda became the first Japanese and Asian engine supplier world champions of the turbo-hybrid era, and became one of two championship cars with the [[Mercedes W12|Mercedes-AMG F1 W12]] (Red Bull won drivers, and Mercedes won constructors).<ref>{{Cite web|title=Vettel, su borrachera en India tras ser campeón y un elefante|url=https://es.motorsport.com/f1/news/vettel-anecdota-borracho-india-elefante/4884160/|access-date=13 December 2021|website=es.motorsport.com|language=es}}</ref>
+{{clear|left}}
+
+==Complete Formula One results==
+([[:Template:F1 driver results legend 5|key]])
+<div style="overflow-x: auto; margin: 1em 0">
+{| class="wikitable" style="text-align:center; font-size:90%"
+|-
+! Year
+! Entrant
+! Chassis
+! Power unit
+! Tyres
+! Driver name
+! colspan="22" | Grands Prix
+! Points
+! WCC
+|-
+! rowspan="3" |{{F1|2020}}
+| rowspan="3" |[[Aston Martin Red Bull Racing]]
+| rowspan="3" | RB16
+| rowspan="3" |[[Honda V6 hybrid Formula One power unit|Honda RA620H]]
+| rowspan="3" |{{tire|Pirelli}}
+|
+|[[2020 Austrian Grand Prix|AUT]]
+|[[2020 Styrian Grand Prix|STY]]
+|[[2020 Hungarian Grand Prix|HUN]]
+|[[2020 British Grand Prix|GBR]]
+|[[70th Anniversary Grand Prix|70A]]
+|[[2020 Spanish Grand Prix|ESP]]
+|[[2020 Belgian Grand Prix|BEL]]
+|[[2020 Italian Grand Prix|ITA]]
+|[[2020 Tuscan Grand Prix|TUS]]
+|[[2020 Russian Grand Prix|RUS]]
+| [[2020 Eifel Grand Prix|EIF]]
+| [[2020 Portuguese Grand Prix|POR]]
+| [[2020 Emilia Romagna Grand Prix|EMI]]
+| [[2020 Turkish Grand Prix|TUR]]
+| [[2020 Bahrain Grand Prix|BHR]]
+| [[2020 Sakhir Grand Prix|SKH]]
+| [[2020 Abu Dhabi Grand Prix|ABU]]
+|
+|
+|
+|
+|
+!rowspan=3 style="background:#DFDFDF;" | 319
+!rowspan=3 style="background:#DFDFDF;" | 2nd
+|-
+|align=left|{{nowrap|{{flagicon|THA}} [[Alexander Albon]]}}
+|{{F1R2020|ALB|AUT}}
+|{{F1R2020|ALB|STY}}
+|{{F1R2020|ALB|HUN}}
+|{{F1R2020|ALB|GBR}}
+|{{F1R2020|ALB|70A}}
+|{{F1R2020|ALB|ESP}}
+|{{F1R2020|ALB|BEL}}
+|{{F1R2020|ALB|ITA}}
+|{{F1R2020|ALB|TUS}}
+|{{F1R2020|ALB|RUS}}
+|{{F1R2020|ALB|EIF}}
+|{{F1R2020|ALB|POR}}
+|{{F1R2020|ALB|EMI}}
+|{{F1R2020|ALB|TUR}}
+|{{F1R2020|ALB|BHR}}
+|{{F1R2020|ALB|SKH}}
+|{{F1R2020|ALB|ABU}}
+|
+|
+|
+|
+|
+|-
+|align=left|{{flagicon|NLD}} [[Max Verstappen]]
+|{{F1R2020|VER|AUT}}
+|{{F1R2020|VER|STY}}
+|{{F1R2020|VER|HUN}}
+|{{F1R2020|VER|GBR}}
+|{{F1R2020|VER|70A}}
+|{{F1R2020|VER|ESP}}
+|{{F1R2020|VER|BEL}}
+|{{F1R2020|VER|ITA}}
+|{{F1R2020|VER|TUS}}
+|{{F1R2020|VER|RUS}}
+|{{F1R2020|VER|EIF}}
+|{{F1R2020|VER|POR}}
+|{{F1R2020|VER|EMI}}
+|{{F1R2020|VER|TUR}}
+|{{F1R2020|VER|BHR}}
+|{{F1R2020|VER|SKH}}
+|{{F1R2020|VER|ABU}}
+|
+|
+|
+|
+|
+|-
+! rowspan=3 |{{F1|2021}}
+| rowspan=3 |[[Red Bull Racing|Red Bull Racing Honda]]
+| rowspan=3 | RB16B
+| rowspan=3 |[[Honda V6 hybrid Formula One power unit|Honda RA621H]]
+| rowspan=3 |{{tire|Pirelli}}
+|
+|[[2021 Bahrain Grand Prix|BHR]]
+|[[2021 Emilia Romagna Grand Prix|EMI]]
+|[[2021 Portuguese Grand Prix|POR]]
+|[[2021 Spanish Grand Prix|ESP]]
+|[[2021 Monaco Grand Prix|MON]]
+|[[2021 Azerbaijan Grand Prix|AZE]]
+|[[2021 French Grand Prix|FRA]]
+|[[2021 Styrian Grand Prix|STY]]
+|[[2021 Austrian Grand Prix|AUT]]
+|[[2021 British Grand Prix|GBR]]
+|[[2021 Hungarian Grand Prix|HUN]]
+|[[2021 Belgian Grand Prix|BEL]]{{sup|‡}}
+|[[2021 Dutch Grand Prix|NED]]
+|[[2021 Italian Grand Prix|ITA]]
+|[[2021 Russian Grand Prix|RUS]]
+|[[2021 Turkish Grand Prix|TUR]]
+|[[2021 United States Grand Prix|USA]]
+|[[2021 Mexico City Grand Prix|MXC]]
+|[[2021 São Paulo Grand Prix|SAP]]
+|[[2021 Qatar Grand Prix|QAT]]
+|[[2021 Saudi Arabian Grand Prix|SAU]]
+|[[2021 Abu Dhabi Grand Prix|ABU]]
+! rowspan="3" style="background:#DFDFDF;"| 585.5
+! rowspan="3" style="background:#DFDFDF;"| 2nd
+|-
+|align=left|{{flagicon|MEX}} [[Sergio Pérez]]
+|{{F1R2021|PER|BHR}}
+|{{F1R2021|PER|EMI}}
+|{{F1R2021|PER|POR}}
+|{{F1R2021|PER|ESP}}
+|{{F1R2021|PER|MON}}
+|{{F1R2021|PER|AZE}}
+|{{F1R2021|PER|FRA}}
+|{{F1R2021|PER|STY}}
+|{{F1R2021|PER|AUT}}
+|{{F1R2021|PER|GBR}}
+|{{F1R2021|PER|HUN}}
+|{{F1R2021|PER|BEL}}
+|{{F1R2021|PER|NED}}
+|{{F1R2021|PER|ITA}}
+|{{F1R2021|PER|RUS}}
+|{{F1R2021|PER|TUR}}
+|{{F1R2021|PER|USA}}
+|{{F1R2021|PER|MXC}}
+|{{F1R2021|PER|SAP}}
+|{{F1R2021|PER|QAT}}
+|{{F1R2021|PER|SAU}}
+|{{F1R2021|PER|ABU}}
+|-
+|align=left|{{flagicon|NLD}} [[Max Verstappen]]
+|{{F1R2021|VER|BHR}}
+|{{F1R2021|VER|EMI}}
+|{{F1R2021|VER|POR}}
+|{{F1R2021|VER|ESP}}
+|{{F1R2021|VER|MON}}
+|{{F1R2021|VER|AZE}}
+|{{F1R2021|VER|FRA}}
+|{{F1R2021|VER|STY}}
+|{{F1R2021|VER|AUT}}
+|{{F1R2021|VER|GBR}}
+|{{F1R2021|VER|HUN}}
+|{{F1R2021|VER|BEL}}
+|{{F1R2021|VER|NED}}
+|{{F1R2021|VER|ITA}}
+|{{F1R2021|VER|RUS}}
+|{{F1R2021|VER|TUR}}
+|{{F1R2021|VER|USA}}
+|{{F1R2021|VER|MXC}}
+|{{F1R2021|VER|SAP}}
+|{{F1R2021|VER|QAT}}
+|{{F1R2021|VER|SAU}}
+|{{F1R2021|VER|ABU}}
+|-
+|}
+</div>
+;Notes
+* † Driver failed to finish the race, but was classified as they had completed over 90% of the winner's race distance.
+* ‡ Half points awarded as less than 75% of race distance completed.
+
+==References==
+{{reflist}}
+
+==External links==
+*[http://redbullracing.redbull.com Red Bull Racing Official Website]
+*[http://en.hondaracingf1.com Honda Racing F1 Official Website]
+
+{{s-start}}
+{{s-ach|aw}}
+{{succession box | before = [[Mercedes-AMG F1 W11 EQ Performance]] | title = [[Autosport]]<br />Racing Car of the Year | after = [[Red Bull Racing RB18]]| years = 2021}}
+{{s-end}}
+
+{{F1 cars 2020}}
+{{F1 cars 2021}}
+{{Red Bull Racing}}
+{{Red Bull}}
+
+{{DEFAULTSORT:Red Bull RB16}}
+[[Category:Red Bull Formula One cars]]
+[[Category:2020 Formula One season cars]]
+[[Category:2021 Formula One season cars]]
+[[Category:Formula One championship–winning cars]]
+[[Category:Controversial racing cars]]

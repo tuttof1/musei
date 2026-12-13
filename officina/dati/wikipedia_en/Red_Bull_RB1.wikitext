@@ -1,0 +1,209 @@
+{{Short description|Formula One racing car}}
+{{More citations needed|date=August 2022}}
+{{Infobox racing car
+| image = [[File:Coulthard RedBull Canada2005.jpg|260px]]
+| caption = David Coulthard driving the RB1 during the [[2005 Canadian Grand Prix]]
+| category = [[Formula One]]
+| name = Red Bull RB1
+| constructor = [[Jaguar in Formula One|Jaguar]]/[[Red Bull Racing|Red Bull]]
+| entrants = [[Red Bull Racing]]
+| designer = [[David Pitchforth]] {{smaller|(Managing Director - Technical)}}<br /> [[Ian Pocock]] {{smaller|(Engineering Director)}}<br /> [[Rob Taylor (engineer)|Rob Taylor]] {{smaller|(Chief Designer)}}<br /> Chris Hammond  {{smaller|(Head of Vehicle Science)}}<br /> [[Ben Agathangelou]] {{smaller|(Head of Aerodynamics)}}<br /> [[Alex Hitzinger]] {{smaller|(Engine Chief Designer - Cosworth)}}
+| predecessor = [[Jaguar R5]]
+| successor = [[Red Bull RB2|RB2]]
+| drivers = 14. {{flagicon|UK}} [[David Coulthard]]<br />15. {{flagicon|Austria}} [[Christian Klien]]<br />15. {{flagicon|Italy}} [[Vitantonio Liuzzi]]
+| chassis = Carbon fibre [[monocoque]]
+| front_suspension = 
+| rear_suspension = 
+| engine_name = [[Cosworth TJ / CA engine|Cosworth TJ2005]]
+| engine_position = mid engined
+| capacity = 3.0-litre
+| aspiration = [[naturally-aspirated]]
+| configuration = 90° [[V10 engine|V10]]
+| power = {{convert|915|hp|kW|1|abbr=on}} @ 19,000 rpm
+| gearbox_name = Red Bull
+| gears = 7-speed
+| transmission_type = [[Sequential manual transmission|sequential]]
+| differential = 
+| tyres = [[Michelin]]<br />Oz Wheels
+| fuel = [[BP]]
+| lubricants = [[Castrol]]
+| debut = [[2005 Australian Grand Prix]]
+| last_event = [[2005 Chinese Grand Prix]]
+| races = 19
+| constructors_championships = 0
+| drivers_championships = 0
+| wins = 0
+| poles = 0
+| fastest_laps = 0
+}}
+The '''Red Bull RB1''' (originally known as '''Jaguar R6''' prior to Red Bull's purchase of Jaguar Racing from Ford) is a [[Formula One]] racing car designed by [[Jaguar in Formula One|Jaguar Racing]] for use in the [[2005 Formula One season|2005 season]]. However, with the Red Bull buyout of the Jaguar Racing team, it was used instead by [[Red Bull Racing]]. The Red Bull RB1 was officially launched at [[Circuito de Jerez]], Spain on 7 February.
+
+== Design ==
+The chassis was designed by [[Mark Smith (racing engineer)|Mark Smith]], [[Rob Taylor (Formula One)|Rob Taylor]] and [[Ben Agathangelou]] and the car's engine was a [[Cosworth TJ / CA engine|Cosworth TJ2005]] {{convert|3.0|L|cuin|0}} [[V10 engine|V10]]. The RB1 was the technically last-ever car built by Jaguar Racing but rebadged as Red Bull Racing after the [[energy drinks]] manufacturer bought the [[Jaguar in Formula One|Jaguar Racing]] team in late 2004.
+
+The RB1 is rather traditional and conservative, therefore, although only partially detaching itself from its Jaguar ancestor, it presents some characterizing elements. The nose is particularly raised from the ground and the front wing has a distinct spoon shape, with a sinuous shape and very similar to that of the Renault. The side bulkheads, similarly to the system of deflectors placed behind the front wheels, follow the layout of the old car and are inspired by those of Ferrari, especially in the detail of the flow diverters, taking on the characteristic shark tooth shape in the lower part. The mouth of the sides is very similar to the old Jaguar while the rear part appears very different, abandoning the curious vent system of the R5 in favor of a more traditional design featuring long fins, chimneys and exhaust fairings.
+
+The chassis stands out for its accentuated height from the ground, which presupposes the search for maximum aerodynamic load: the bonnet has been slightly modified as, although the squared air intake inherited from the R5 is maintained, in the area of the roll-bar a small profile has been added.
+
+== Racing history ==
+[[File:Klien (Red Bull) in practice at USGP 2005.jpg|thumb|270px|left|Christian Klien driving the RB1 during the [[2005 United States Grand Prix]]]]
+Briton [[David Coulthard]] drove for the entire season, with Austrian [[Christian Klien]] and Italian [[Vitantonio Liuzzi]] sharing the other car. Liuzzi raced in four of the rounds, with Klien racing in the other 15 rounds. The team had two test drivers: American [[Scott Speed]] and Swiss driver [[Neel Jani]].
+
+The RB1's best result was a fourth-place finish on its debut at the [[2005 Australian Grand Prix]] in Melbourne, and at the [[2005 European Grand Prix]] held at the [[Nürburgring]]. Both results were achieved by David Coulthard. Christian Klien's best finish was fifth at the [[2005 Chinese Grand Prix|season finale]] in Shanghai. Vitantonio Liuzzi's best finish in the RB1 was eighth in his debut race, the [[2005 San Marino Grand Prix]] at Imola.
+
+The chassis was reused for the [[Toro Rosso STR1]] in 2006.
+
+== Sponsorship and livery ==
+The main colours used for the livery reflect those typical of the can of the Red Bull energy drink, i.e. blue, used as a base, and grey, used for the wing profiles as on the bargeboards, on the flow diverters in front of the rear wheels, on the profile upper part of the front wing and lower part of the rear wing. On the tip of the nose and in the area between the airscope and the bonnet there is the logo with the two red bulls charging on the yellow disc; they are positioned so that one is on the right side and one on the left side and that they both point towards the front of the car. Three thin bands also run along the sides (red, blue and gray from top to bottom) which start from the bulls positioned on the nose, continue along the sides of the survival cell and on the bellies and end in the rear part of the bonnet. Finally, there are motifs that recall the checkered flag on the nose, on the bonnet and on the outside of the rear wing bulkheads. Another sponsor is tire supplier [[Michelin]].
+
+For the [[2005 Monaco Grand Prix|Monaco Grand Prix]] the two RB1s compete with a special livery aimed at promoting the film ''[[Star Wars: Episode III - Revenge of the Sith]]'' and, for this race, the pit crew dressed up as [[Imperial Stormtroopers]]. Compared to the original one, it features decorative flames on the sides and an image of the character [[Darth Vader]] appears on the nose. Furthermore, the team logos located on the rear wing and on the bellies are replaced by those of the [[Star Wars]] franchise.
+
+The [[Wings for Life World Run|Wings for Life]] logo was seen on the barge boards of the cars in Britain, Germany, Hungary and Belgium.
+
+== Later uses ==
+The RB1 was featured in Episode 5 of Season 14 of ''[[Top Gear (2002 TV series)|Top Gear]]'', where it was used by both [[Jeremy Clarkson]] and Coulthard for one of their car art projects. They started by shooting paintballs from the car's exhaust and one of the paintballs hits Clarkson in his nether region, causing the two to use an aluminium canvas instead. They later soaked the car in ultraviolet paint, which caused Coulthard's visor to be blurry.<ref>{{Cite episode|title=Make An Automotive Art Gallery To Prove Cars Are More Popular Than Traditional Art|series=Top Gear|series-link=Top Gear (2002 TV series)|network=[[BBC]]|date=April 12, 2010|season=14|number=5}}</ref>
+
+==Media==
+{{Listen
+ |filename = Red Bull-Cosworth RB1 (2005).ogg
+ |title    = Mark Webber in the Red Bull-Cosworth RB1
+ |type     = sound
+ |style    = float:right;clear:none
+}}
+<gallery>
+Image:Buemi Goodwood 2008.jpg|[[Sébastien Buemi]] demonstrating a RB1 at the 2008 [[Goodwood Festival of Speed]].
+</gallery>
+
+==Complete Formula One results==
+([[:Template:F1 driver results legend 2|key]])  (results in '''bold''' indicate pole position; races in ''italics'' indicate fastest laps)
+{| class="wikitable" style="text-align:center; font-size:95%"
+! Year
+! Entrant
+! Engine
+! Tyres
+! Drivers
+! 1
+! 2
+! 3
+! 4
+! 5
+! 6
+! 7
+! 8
+! 9
+! 10
+! 11
+! 12
+! 13
+! 14
+! 15
+! 16
+! 17
+! 18
+! 19
+! Points
+! WCC
+|-
+!rowspan="4"| [[2005 Formula One season|2005]]
+|rowspan="4"| [[Red Bull Racing]]
+|rowspan="4"| [[Cosworth]] [[Cosworth TJ / CA engine|TJ2005]] [[V10 engine|V10]]
+|rowspan="4"| {{tire|Michelin}}
+| 
+| [[2005 Australian Grand Prix|AUS]]
+| [[2005 Malaysian Grand Prix|MAL]]
+| [[2005 Bahrain Grand Prix|BHR]]
+| [[2005 San Marino Grand Prix|SMR]]
+| [[2005 Spanish Grand Prix|ESP]]
+| [[2005 Monaco Grand Prix|MON]]
+| [[2005 European Grand Prix|EUR]]
+| [[2005 Canadian Grand Prix|CAN]]
+| [[2005 United States Grand Prix|USA]]
+| [[2005 French Grand Prix|FRA]]
+| [[2005 British Grand Prix|GBR]]
+| [[2005 German Grand Prix|GER]]
+| [[2005 Hungarian Grand Prix|HUN]]
+| [[2005 Turkish Grand Prix|TUR]]
+| [[2005 Italian Grand Prix|ITA]]
+| [[2005 Belgian Grand Prix|BEL]]
+| [[2005 Brazilian Grand Prix|BRA]]
+| [[2005 Japanese Grand Prix|JPN]]
+| [[2005 Chinese Grand Prix|CHN]]
+!rowspan="4"| 34
+!rowspan="4"| 7th
+|-
+|align="left"| {{flagicon|GBR}} [[David Coulthard]]
+|style="background:#DFFFDF;"| 4
+|style="background:#DFFFDF;"| 6
+|style="background:#DFFFDF;"| 8
+|style="background:#CFCFFF;"| 11
+|style="background:#DFFFDF;"| 8
+|style="background:#EFCFFF;"| Ret
+|style="background:#DFFFDF;"| 4
+|style="background:#DFFFDF;"| 7
+|style="background:#FFFFFF;"| DNS
+|style="background:#CFCFFF;"| 10
+|style="background:#CFCFFF;"| 13
+|style="background:#DFFFDF;"| 7
+|style="background:#EFCFFF;"| Ret
+|style="background:#DFFFDF;"| 7
+|style="background:#CFCFFF;"| 15
+|style="background:#EFCFFF;"| Ret
+|style="background:#EFCFFF;"| Ret
+|style="background:#DFFFDF;"| 6
+|style="background:#CFCFFF;"| 9
+|-
+|align="left"| {{flagicon|AUT}} [[Christian Klien]]
+|style="background:#DFFFDF;"| 7
+|style="background:#DFFFDF;"| 8
+|style="background:#FFFFFF;"| DNS
+| 
+| 
+| 
+| 
+|style="background:#DFFFDF;"| 8
+|style="background:#FFFFFF;"| DNS
+|style="background:#EFCFFF;"| Ret
+|style="background:#CFCFFF;"| 15
+|style="background:#CFCFFF;"| 9
+|style="background:#EFCFFF;"| Ret
+|style="background:#DFFFDF;"| 8
+|style="background:#CFCFFF;"| 13
+|style="background:#CFCFFF;"| 9
+|style="background:#CFCFFF;"| 9
+|style="background:#CFCFFF;"| 9
+|style="background:#DFFFDF;"| 5
+|-
+|align="left"| {{flagicon|ITA}} [[Vitantonio Liuzzi]]
+| 
+| 
+| 
+|style="background:#DFFFDF;"| 8
+|style="background:#EFCFFF;"| Ret
+|style="background:#EFCFFF;"| Ret
+|style="background:#CFCFFF;"| 9
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|
+|}
+
+==References==
+{{reflist}}
+
+==External links==
+{{Commons category}}
+{{F1 cars 2005}}
+{{RBR}}
+{{Red Bull}}
+
+[[Category:2005 Formula One season cars]]
+[[Category:Red Bull Formula One cars|Red Bull RB01]]
+{{F1-stub}}

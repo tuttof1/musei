@@ -1,0 +1,169 @@
+{{Short description|2014 Formula One racing car}}
+{{Racing car
+| name = Red Bull RB10
+| image = Sebastian Vettel 2014 China Race (cropped).jpg
+| image_size = 270px
+| caption = Sebastian Vettel driving the RB10 in the {{F1 GP|2014|Chinese}}
+| category = [[Formula One]]
+| constructor = [[Red Bull Racing|Red Bull]]
+| designer = [[Adrian Newey]] {{smaller|(Chief Technical Officer)}}<br />[[Rob Marshall (Formula One)|Rob Marshall]] {{smaller|(Chief Designer)}}<br />[[Pierre Waché]] {{smaller|(Chief Engineer, Performance)}}<br /> [[Giles Wood]] {{smaller|(Chief Engineer, Simulation and Analysis)}} <br /> [[Steve Winstanley]] {{smaller|(Deputy Chief Designer, Composites and Structures)}}<br /> [[David Worner]] {{smaller|(Deputy Chief Designer, Mechanics and Suspension)}}<br /> [[Rob Gray (engineer)|Rob Gray]] {{smaller|(Head of R&D)}}<br />[[Peter Prodromou]] {{smaller|(Chief Engineer, Aerodynamics)}}<br /> [[Dan Fallows]] {{smaller|(Chief Aerodynamicist)}}<br /> [[Rob White (Formula One)|Rob White]] {{smaller|(Managing Director - Renault)}}<br /> [[Naoki Tokunaga]] {{smaller|(Technical Director - Renault)}}
+| predecessor = [[Red Bull RB9]]
+| successor = [[Red Bull RB11]]
+| entrants = [[Red Bull Racing|Infiniti Red Bull Racing]]
+| drivers = 1. {{flagicon|DEU}} [[Sebastian Vettel]]<ref name="Vettel">{{cite news|title=Horner pleased to end Vettel rumours|url=http://www.autosport.com/news/report.php/id/89914|first=Matt|last=Beer|work=[[Autosport]]|publisher=[[Haymarket Media Group|Haymarket Publications]]|date=14 March 2011|access-date=7 January 2013}}</ref><br />3. {{flagicon|AUS}} [[Daniel Ricciardo]]<ref name="Ricciardo">{{cite news|title=Red Bull confirms Daniel Ricciardo for F1 2014|url=http://www.autosport.com/news/report.php/id/109619|first=Jonathan|last=Noble|work=Autosport.com|publisher=[[Haymarket Media Group|Haymarket Publications]]|date=2 September 2013|access-date=28 October 2013}}</ref>
+| technical_ref = <ref>{{cite web|url=http://www.f1technical.net/f1db/cars/1010/red-bull-rb10|title=Red Bull RB10|publisher=F1technical.net |access-date=19 March 2016}}</ref>
+| chassis = Composite monocoque structure, designed and built in-house, carrying the Renault V6 as fully stressed member.
+| front_suspension = Aluminium alloy uprights, [[Carbon fiber reinforced polymer|carbon-composite]] [[double wishbone]] with springs and anti-roll bar, Multimatic dampers.
+| rear_suspension = Same as front
+| length = {{convert|5070|mm|in ft|0|abbr=on}}
+| width = {{convert|1800|mm|in ft|0|abbr=on}}
+| height = {{convert|950|mm|in ft|0|abbr=on}}
+| wheelbase = {{convert|3150|mm|in ft|0|abbr=on}}
+| track = Front: {{convert|1470|mm|in|0|abbr=on}}<br>Rear: {{convert|1405|mm|in|0|abbr=on}}
+| brakes = Brembo calipers. Friction material; carbon/carbon composites discs and pads
+| engine_name = Renault Energy F1-2014
+| capacity = {{convert|1.6|L|cuin|0|abbr=on}}
+| configuration = [[V6 engine|V6]] (90°).
+| aspiration = [[Turbocharger|Turbo]], 15,000 [[Revolutions per minute|rpm]]
+| engine_position = <br />[[Rear mid-engine, rear-wheel-drive layout|mid-mounted]].
+| power = 760 hp<ref>{{cite web | url=https://www.redbullracing.com/int-en/cars/rb10/ | title=The Cars }}</ref>
+| gearbox_name = [[Red Bull Racing#Red Bull Technology|Red Bull Technology]]
+| gears = <br />8-speed, longitudinally mounted with hydraulic system for power shift and clutch operation.
+| transmission_type = [[semi-automatic transmission|semi-automatic]]
+| differential = 
+| weight = {{convert|691|kg|abbr=on}}
+| fuel = [[TotalEnergies|Total]] Excellium 94.25% 102 [[Octane number|RON]] [[unleaded gasoline]] + 5.75% [[biofuel]]
+| lubricants = [[TotalEnergies|Total]] Quartz 9000 5W10
+| tyres = [[Pirelli]] P Zero (dry), Cinturato (wet)<br />[[OZ Group|O.Z. Racing]] wheels, Front: 12.0in x 13in diam., Rear: 13.7in x 13in diam.
+| debut = [[2014 Australian Grand Prix]]
+| first_win = [[2014 Canadian Grand Prix]]
+| last_win = [[2014 Belgian Grand Prix]]
+| last_event = [[2014 Abu Dhabi Grand Prix]]
+| races = 19
+| wins = 3
+| poles = 0
+| fastest_laps = 3
+| podiums = 12
+}}
+
+The '''Red Bull RB10''' is a [[Formula One]] [[auto racing|racing car]] designed by [[Adrian Newey]] for defending world champions [[Red Bull Racing|Infiniti Red Bull Racing]] to compete in the [[2014 Formula One season]].<ref name=GP247>{{cite web|title=Newey reveals that 2014 Red Bull RB10 is ugly|url=http://grandprix247.com/2013/10/11/newey-reveals-that-2014-red-bull-rb10-is-ugly/|publisher=GrandPrix 247|date=11 October 2013}}</ref><ref>{{cite news|title=Newey to miss Japan to focus his attention on 2014 Red Bull RB10|url=http://grandprix247.com/2013/10/10/newey-to-miss-japan-to-focus-his-attention-on-2014-red-bull-rb10/|access-date=28 October 2013|date=10 October 2013}}</ref> It was driven by reigning [[List of Formula One World Drivers' Champions|World Drivers' Champion]] [[Sebastian Vettel]] and [[Daniel Ricciardo]], who was promoted from junior team [[Scuderia Toro Rosso]] after [[Mark Webber (racing driver)|Mark Webber]] announced his retirement from the sport at the end of the [[2013 Formula One season|2013 season]].<ref name="Vettel"/><ref name="Ricciardo"/> The RB10 was designed to use [[Renault in Formula One|Renault Sport]]'s new 1.6-litre V6 turbocharged engine, the Renault Energy F1-2014.<ref name=RB>{{cite web|title=F1 WITH ADDED ENERGY|url=http://www.infiniti-redbullracing.com/cs/Satellite/en_INT/Article/F1-With-Added-Energy-021243352608194|publisher=RedBull.com|date=21 June 2013|url-status=usurped|archive-url=https://web.archive.org/web/20131022184608/http://www.infiniti-redbullracing.com/cs/Satellite/en_INT/Article/F1-With-Added-Energy-021243352608194|archive-date=22 October 2013}}</ref>
+
+The car was launched on 28 January 2014 at the [[Circuito de Jerez]].<ref>{{cite news |url=https://www.skysports.com/f1/news/9118473/red-bull-to-launch-2014-car-the-rb10-in-pitlane-on-first-morning-of-jerez-test |title=Red Bull to launch 2014 car, the RB10, in pitlane on first morning of Jerez test |publisher=Sky Sports F1 |date=16 January 2014 |access-date=29 January 2014}}</ref> Keeping with the tradition of naming his race cars, world champion, Sebastian Vettel named the RB10 as "Suzie".<ref>{{cite news|title=Vettel opts for Suzie as name for his 2014 car|url=http://uk.reuters.com/article/uk-motor-racing-vettel-idUKBREA2A22E20140311|archive-url=https://web.archive.org/web/20160306154506/http://uk.reuters.com/article/uk-motor-racing-vettel-idUKBREA2A22E20140311|url-status=dead|archive-date=March 6, 2016|first=Alan|last=Baldwin|work=[[Reuters]]|publisher=[[Thomson Reuters]]|date=11 March 2014|access-date=12 March 2014}}</ref>
+
+==Design and development==
+The early stages of the RB10's development were seriously limited by several recurring issues, with the team managing less than {{convert|100|km|0|abbr=off}} of running during the first test in [[Circuito de Jerez|Jerez de la Frontera]], less than any other team which attended the test.<ref>{{cite news|title=Jerez F1 2014 test: Magnussen fastest as Mercedes racks up miles|url=http://www.autosport.com/news/report.php/id/112386?source=mostpopular|first=Sam|last=Tremayne|work=Autosport.com|publisher=[[Haymarket Media Group|Haymarket Publications]]|date=1 February 2014|access-date=2 February 2014}}</ref> The team—like fellow [[Renault in Formula One|Renault]]-powered outfits [[Scuderia Toro Rosso]] and [[Caterham F1|Caterham]]—were affected first by problems with the physical Renault Energy F1-2014 unit that prevented the individual components of the power unit from working together. Once these issues were resolved, the team experienced problems with the software governing the turbo unit. Red Bull also suffered from unique problems arising from the tight packaging of the RB10 chassis, which caused temperatures within the car to climb so high that parts started to burn.<ref>{{cite news|title=No full fix for Renault's problems before Bahrain Formula 1 test|url=http://www.autosport.com/news/report.php/id/112368|first=Jonathan|last=Noble|work=Autosport.com|publisher=[[Haymarket Media Group|Haymarket Publications]]|date=30 January 2014|access-date=31 January 2014}}</ref>
+
+The team's problems continued during the second test at the [[Bahrain International Circuit]], where they were forced to run with the [[Kinetic energy recovery system|Energy Recovery System]] (ERS) disabled on Renault's advice, robbing the RB10 of up to {{convert|150|hp|0}}. Although [[Sebastian Vettel]] was able to complete over seventy laps of the circuit on the first of four days of testing, the team completed less than forty more over the remaining three days as the chassis was further plagued by mechanical issues. As the test ended, Red Bull had completed fewer laps than any other team save for [[Lotus F1|Lotus]] and [[Marussia F1|Marussia]], and the fastest times recorded by Vettel and [[Daniel Ricciardo]] were outside [[107% rule|107%]] of the fastest time recorded during the test; had the test been treated as a qualifying session, neither Vettel nor Ricciardo would have qualified for a race.
+
+The final test of the season—also held in Bahrain—was little better; although Ricciardo recorded the car's fastest lap time, it was still two and a half seconds slower than the fastest lap time recorded by [[Felipe Massa]]. When Vettel returned to the car, he failed to complete a lap before the car broke down, and team principal [[Christian Horner]] admitted the team had no idea when the problems with the car would be fixed.
+
+==Season summary==
+The start of the season was unfortunate for Red Bull, with [[MGU-K]] problems causing Vettel to retire in the opening laps of the {{F1 GP|2014|Australian}}. A first ever podium for Ricciardo was stripped due to illegal fuel flow throughout the race.<ref name="Dan DQ">{{cite news|title=Red Bull's Daniel Ricciardo disqualified from the results of the Australian GP|url=https://www.skysports.com/f1/news/9216794/red-bulls-daniel-ricciardo-disqualified-from-the-results-of-the-australian-gp|access-date=16 March 2014|newspaper=Skysports F1}}</ref><ref>{{cite news|url=https://www.bbc.com/sport/0/formula1/26599556|title=Rosberg wins after Lewis Hamilton and Vettel retire|date=16 March 2014|work=[[BBC Sport]]|publisher=[[BBC]]|first=Andrew|last=Benson|access-date=20 March 2014}}</ref> Despite warnings from officials throughout the race, Red Bull used their own fuel flow system rather than the mandated [[Fédération Internationale de l'Automobile|FIA]] item, claiming the FIA unit was faulty.
+
+Vettel was able to achieve third place in [[2014 Malaysian Grand Prix|Malaysia]], though a botched pit stop and front wing damage forced Ricciardo to retire from the race. Ricciardo and Vettel would both go on to finish in the points at the {{F1 GP|2014|Bahrain}}, finishing fourth and sixth, respectively. They would repeat this feat once more at the {{F1 GP|2014|Chinese}}, with Ricciardo finishing fourth again, and Vettel behind him in fifth. The form of the RB10 improved at the {{F1 GP|2014|Spanish}}, where Ricciardo achieved a third-place finish, and Vettel finished fourth, also ending Mercedes's streak of setting the fastest laps of every race. Ricciardo repeated a third place podium finish in [[2014 Monaco Grand Prix|Monaco]], managing to hound [[Lewis Hamilton]] in a battle for second after the latter had problems with his vision. Conversely, Vettel retired early on due to power unit issues.
+
+The RB10 took its first win of the 2014 season when Ricciardo won the seventh race of the season, in [[2014 Canadian Grand Prix|Canada]]. The win was also Ricciardo's first in Formula One, while Vettel was also able to record his second podium finish of the season, finishing in third place. Red Bull were not able to repeat a great result at its home race in [[2014 Austrian Grand Prix|Austria]], with Ricciardo finishing in eighth, and Vettel retiring for the third time, falling behind due to a power unit glitch, and later retiring due to front wing damage. Ricciardo and Vettel bounced back to place third and fifth, respectively in [[2014 British Grand Prix|Britain]].
+
+[[File:Daniel Ricciardo 2014 Singapore FP2.jpg|left|thumb|Daniel Ricciardo during the FP2 of the {{F1 GP|2014|Singapore}}]]
+
+Ricciardo gave the RB10 its second and third wins at the [[2014 Hungarian Grand Prix|Hungarian]] and the [[2014 Belgian Grand Prix|Belgian]] Grands Prix respectively. The team finished second in the Constructors' Championship, with Ricciardo finishing third in the Drivers' Championship, beating Vettel, who finished fifth, the defending champion unable to notch a single race victory or pole position.
+
+At the final race of the season in [[2014 Abu Dhabi Grand Prix|Abu Dhabi]], the Red Bulls were excluded from qualifying for having a front wing which was over the wing flex limits. As a result, the Red Bull cars were sent to the back of the grid. The team was, however, able to claw back a decent result with Daniel Ricciardo finishing fourth and the departing Sebastian Vettel finishing in eighth place.
+
+==Display==
+As of September 2021, the RB10 driven by [[Daniel Ricciardo]] throughout the season was on display at [https://www.motormuseumwa.com.au/ The Motor Museum of Western Australia]. 
+{{Clear}}
+
+==Complete Formula One results==
+([[:Template:F1 driver results legend 2|key]]) (results in ''italics'' indicate fastest lap)
+{| class="wikitable" style="text-align:center; font-size:90%"
+|-
+! rowspan="2" | Year
+! rowspan="2" | Entrant
+! rowspan="2" | Engine
+! rowspan="2" | Tyres
+! rowspan="2" | Drivers
+! colspan="19" | Grands Prix
+! rowspan="2" | Points
+! rowspan="2" | {{Tooltip|WCC|World Constructors' Championship position}}
+|-
+! [[2014 Australian Grand Prix|AUS]]
+! [[2014 Malaysian Grand Prix|MAL]]
+! [[2014 Bahrain Grand Prix|BHR]]
+! [[2014 Chinese Grand Prix|CHN]]
+! [[2014 Spanish Grand Prix|ESP]]
+! [[2014 Monaco Grand Prix|MON]]
+! [[2014 Canadian Grand Prix|CAN]]
+! [[2014 Austrian Grand Prix|AUT]]
+! [[2014 British Grand Prix|GBR]]
+! [[2014 German Grand Prix|GER]]
+! [[2014 Hungarian Grand Prix|HUN]]
+! [[2014 Belgian Grand Prix|BEL]]
+! [[2014 Italian Grand Prix|ITA]]
+! [[2014 Singapore Grand Prix|SIN]]
+! [[2014 Japanese Grand Prix|JPN]]
+! [[2014 Russian Grand Prix|RUS]]
+! [[2014 United States Grand Prix|USA]]
+! [[2014 Brazilian Grand Prix|BRA]]
+! [[2014 Abu Dhabi Grand Prix|ABU]]‡
+|-
+! rowspan=2 | {{F1|2014}}
+| rowspan=2 | [[Red Bull Racing|Red&nbsp;Bull Racing]]
+| rowspan=2 | {{nowrap|[[Renault in Formula One|Renault]] Energy}}<br />{{nowrap|F1-2014 [[V6 engine|V6]]}}
+| rowspan=2 | {{tire|Pirelli}}
+| {{flagicon|GER}} [[Sebastian Vettel]]
+|style="background-color:#efcfff"| Ret
+|style="background-color:#ffdf9f"| 3
+|style="background-color:#dfffdf"| 6
+|style="background-color:#dfffdf"| 5
+|style="background-color:#dfffdf"| ''4''
+|style="background-color:#efcfff"| Ret
+|style="background-color:#ffdf9f"| 3
+|style="background-color:#efcfff"| Ret
+|style="background-color:#dfffdf"| 5
+|style="background-color:#dfffdf"| 4
+|style="background-color:#dfffdf"| 7
+|style="background-color:#dfffdf"| 5
+|style="background-color:#dfffdf"| 6
+|style="background-color:#dfdfdf"| 2
+|style="background-color:#ffdf9f"| 3
+|style="background-color:#dfffdf"| 8
+|style="background-color:#dfffdf"| ''7''
+|style="background-color:#dfffdf"| 5
+|style="background-color:#dfffdf"| 8
+|style="background-color:#DFDFDF" rowspan="2" | '''405'''
+|style="background-color:#DFDFDF" rowspan="2" | '''2nd'''
+|-
+| {{flagicon|AUS}} [[Daniel Ricciardo]]
+|style="background-color:#000000; color:white" | DSQ
+|style="background-color:#efcfff"| Ret
+|style="background-color:#dfffdf"| 4
+|style="background-color:#dfffdf"| 4
+|style="background-color:#ffdf9f"| 3
+|style="background-color:#ffdf9f"| 3
+|style="background-color:#ffffbf"| 1
+|style="background-color:#dfffdf"| 8
+|style="background-color:#ffdf9f"| 3
+|style="background-color:#dfffdf"| 6
+|style="background-color:#ffffbf"| 1
+|style="background-color:#ffffbf"| 1
+|style="background-color:#dfffdf"| 5
+|style="background-color:#ffdf9f"| 3
+|style="background-color:#dfffdf"| 4
+|style="background-color:#dfffdf"| 7
+|style="background-color:#ffdf9f"| 3
+|style="background-color:#efcfff"| Ret
+|style="background-color:#dfffdf"| ''4''
+|}
+‡&nbsp;— Teams and drivers scored double points at the [[2014 Abu Dhabi Grand Prix|Abu Dhabi Grand Prix]].
+
+==References==
+{{reflist}}
+{{commons category-inline|Red Bull RB10}}
+{{F1 cars 2014}}
+{{RBR}}
+{{Red Bull}}
+
+{{DEFAULTSORT:Red Bull RB10}}
+[[Category:Red Bull Formula One cars]]
+[[Category:2014 Formula One season cars]]

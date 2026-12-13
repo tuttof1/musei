@@ -1,0 +1,577 @@
+{{Short description|Formula One motor racing car}}
+{{Racing car |
+  image = [[File:Williams FW07C, Peter Sowerby, GB (17.06.2007).jpg|250px]]|
+  category = [[Formula One]] |  
+  name = Williams FW07<br />Williams FW07B<br /> Williams FW07C<br />Williams FW07D |
+caption=The FW07C at the [[Oldtimer Festival]]|
+  constructor = [[WilliamsF1|Williams]] | 
+  entrants = [[Saudia|Albilad-Saudia]] [[Williams Racing|Racing Team]]<br>[[Techniques d'Avant Garde|TAG]] [[Williams Racing|Williams Racing Team]] (1981-1982)|
+  designer = [[Patrick Head]] (Technical Director)<br />[[Neil Oatley]] (Chief Designer)<br /> [[Frank Dernie]] (Head of Aerodynamics and R&D) |
+  predecessor = [[Williams FW06|FW06]] |
+  successor = [[Williams FW08|FW08]] |
+  drivers = {{flagicon|AUS}} [[Alan Jones (Formula 1)|Alan Jones]],<br>{{flagicon|SUI}} [[Clay Regazzoni]],<br>{{flagicon|ARG}} [[Carlos Reutemann]],<br>{{flagicon|South Africa|1928}} [[Desiré Wilson]],<br>{{flagicon|USA}} [[Kevin Cogan]],<br>{{flagicon|GBR}} [[Rupert Keegan]],<br>{{flagicon|ESP}} [[Emilio de Villota]]<br/>{{flagicon|FIN}} [[Keke Rosberg]],<br>{{flagicon|USA}} [[Mario Andretti]] |
+  chassis = [[Aluminium]] [[monocoque]] |
+  front_suspension = Lower wishbones and inboard springs |
+  rear_suspension = Lower wishbones and inboard springs |
+  engine_position = mid-mounted |
+  engine_name = [[Ford Motor Company|Ford]]-[[Cosworth DFV]] |
+  capacity = {{convert|2993|cc|cuin|1|abbr=on}} |
+  aspiration = [[naturally aspirated]] |
+  configuration = [[V8 engine|V8]] |
+  gearbox_name = {{F1|1979}}: [[Hewland]] FGB 5-speed [[Manual transmission|manual]] <br> {{F1|1980}}-{{F1|1982}}: [[Hewland]] FGA 400 5-speed [[Manual transmission|manual]] |
+  gears = |
+  transmission_type = |
+  differential = |
+  tyres = [[Goodyear Tire and Rubber Company|Goodyear]] (1979–1982) <br> [[Michelin]] (1981) |
+  weight = {{F1|1979}}: 579 kg <br> {{F1|1980}}: 585 kg <br> {{F1|1981}}–{{F1|1982}}: 540 kg |
+  fuel = [[Mobil]] |
+  debut = [[1979 Spanish Grand Prix]]  
+|first_win=[[1979 British Grand Prix]]
+|last_win=[[1981 Caesars Palace Grand Prix]]
+|last_event=[[1982 United States Grand Prix West]]
+ |races         = 43 |
+  constructors_championships = 2 ([[1980 Formula One season|1980]] & [[1981 Formula One season|1981]]) |
+  drivers_championships = 1 ([[Alan Jones (Formula 1)|Alan Jones]], [[1980 Formula One season|1980]]) |
+  wins          = 15 |
+  poles         = 8 |
+  fastest_laps  = 15 |
+  }}
+The '''Williams FW07''' was a [[ground effect in cars|ground effect]] [[Formula One]] [[racing car]] designed by [[Patrick Head]], [[Frank Dernie]], and [[Neil Oatley]] for the [[1979 Formula One season]]. Developed versions of the car were further used in the {{F1|1980}}, {{F1|1981}} and {{F1|1982}} seasons. It was the first car that won a championship for [[Williams Racing]] when it won both the Drivers' and Constructors' in 1980.
+
+== Design ==
+
+=== 1979 ===
+It was closely based on the [[Lotus 79]], even being developed in the same wind tunnel at [[Imperial College London]]. Some observers, among them Lotus aerodynamicist [[Peter Wright (racing car designer)|Peter Wright]] felt the FW07 was little more than a re-engineered Lotus 79, just having a stiffer chassis.<ref name="Autosport Williams fast and slow" /> The car was small and simple and extremely light, powered by the ubiquitous [[Ford Cosworth DFV]]. It had very clean lines and seemed to be a strong challenger for the new season, but early reliability problems halted any serious threat for the title. While not the first to use [[ground effect (cars)|ground effect]]s in Formula One, an honour belonging to [[Colin Chapman]] and the [[Lotus 78]] (the Lotus 79's predecessor), Dernie may have had a better grasp of the principles than even Chapman.<ref name="fiasco">{{cite web |url=http://8w.forix.com/fiasco-onset.html |title=Poachers turned gamekeepers: how the FOCA became the new FIA. Part 2: Onset – authority and rebellion |first=Mattijs |last=Diepraam |publisher=8w.forix |date=2007-11-30 |access-date=2014-07-06}}</ref> While Head had been developing the Lotus 78's/79's basic principles in the FW07, Chapman's design team was attempting to take the ground effect idea further ahead of rivals on the [[Lotus 80]] engaging the entire bottom of the chassis as an aerodynamic device for generating downforce without the necessity of external wings. Since the Lotus 80 solution had many drawbacks, Chapman devised the twin-chassis concept of [[Lotus 88|Lotus 86 and 88]] that should have solved the issues, but it was never allowed to race due to failure to comply with existing technical rules.
+
+When the [[1979 British Grand Prix|British Grand Prix]] at [[Silverstone Circuit|Silverstone]] came around, chief designer Frank Dernie had designed and implemented a system that ensured that the car's all-important skirts touched the ground at all times and had also corrected some aerodynamic leakage at the back of the chassis between the French and British Grand Prix- Dernie has claimed that the car had a 30 percent aerodynamic improvement. The car's performance was dramatically improved- so much so that Jones set a pole position time 2 seconds faster than the initial next fastest time. Regazzoni won the race, and Jones then easily won the next 3 rounds in [[1979 German Grand Prix|Germany]], [[1979 Austrian Grand Prix|Austria]] and [[1979 Dutch Grand Prix|Holland]], and he also won in [[1979 Canadian Grand Prix|Canada]]. The car in the second half of the season was almost unbeatable, and the only other cars that got even close to it were the Ferraris of Jody Scheckter and Gilles Villeneuve, and the Ligier of Jacques Laffite.
+
+=== 1980 ===
+The FW07 became '''FW07B''' in 1980, and [[Alan Jones (racing driver)|Alan Jones]], now with [[Carlos Reutemann]], developed the FW07 further, working especially on setup and suspension strengthening. The car was now so efficient in creating downforce from its ground effect design that the front wings were unnecessary.
+
+At the [[1980 French Grand Prix]], Alan Jones used for the first time (in a race) a specially prepared [[John Judd]] developed Cosworth DFV. Previously Williams had used "development" DFVs allocated by Cosworth to constructors who were judged to provide the best potential to win races against Renault and Ferrari. Modified in John Judd's workshops in Rugby, the Judd-DFV featured an advanced camshaft/cylinder head design which allowed for greater revs than even a development DFV, producing 500-510 BHP at 11,400 RPM compared to 10,800 RPM of a standard DFV. Since both the Renault turbo V6 produced 520 BHP and the Alfa V12 around 525 BHP, it meant that from the French GP onwards both Alan Jones and Carlos Reutemann had a power deficit of just 10-15 BHP compared to the factory based Alfas and Renaults, which gave both Jones and Reutemann a fighting chance on power sensitive circuits such as Hockenheim, the Osterreichring, Zandvoort and Imola. The Williams had the advantage of only requiring a fuel tank size of 173 litres, where the Renault needed a 215 litre fuel tank and the Alfa around 205 litres, effectively giving the 1980 Williams FW07 a superior power to weight ratio.
+
+=== 1981 ===
+The FW07B evolved into the '''FW07C''' for 1981, and further work was done to the suspension, especially after the FIA banned the moveable skirts needed for effective ground effect. The hydraulic suspension systems were developed by Jones, who hated the rock hard suspension. During a winter test session at the [[Paul Ricard Circuit]] in the south of [[France]], he suggested to Frank Williams that to compensate for the harsh ride and the pounding the driver gets while driving the car that he "put suspension on the seat", which Frank thought was a good idea. However, he then replied that Jones should sit on his wallet. 'Yeah,' drawled the tough [[Aussie]], 'then give me something to put in it!'<ref>As seen in BBC's 1981 documentary "Gentlemen, lift your skirts..."</ref> Jones temporarily left Formula One because of the extremely unpleasant ride the FW07C gave, he later described driving the car as "wrecking the internals".<ref>{{Cite web |title=Williams F1 - The All Time Greatest Williams Drivers 2 |url=https://m.f1network.net/boards/read/s107.htm?110,14616201,15096917 |access-date=7 December 2019 |website=m.f1network.net}}</ref> 
+
+[[BBC]]'s ''[[Horizon (British TV series)|Horizon]]'' series followed the team during winter testing, and later produced the film ''Gentlemen, Lift Your Skirts'' which was broadcast during 1981. The film featured extensive behind the scenes footage of the team at work and interviews with the drivers, Frank Williams and Patrick Head.<ref>{{Cite web |date=17 October 2013 |title=Gentlemen, Lift Your Skirts |url=https://www.f1-grandprix.com/?p=39936 |access-date=24 January 2020 |website=www.f1-grandprix.com}}</ref>
+
+==== FW07D ====
+The '''FW07D''' was an experimental six-wheeled test car (four driven rear wheels, and two undriven front wheels) tested by Alan Jones on a single occasion at the [[Donington Park]] circuit. With the FW07D proving the concept, its unique design was incorporated into the six-wheeled [[Williams FW08|FW08B]].<ref>{{cite web |date=2011-03-18 |title=Flashback: The Williams F1 six-wheeler |url=http://www.yallaf1.com/2011/03/18/remembering-the-williams-f1-6-wheeler/ |url-status=dead |archive-url=https://web.archive.org/web/20110323013141/http://www.yallaf1.com/2011/03/18/remembering-the-williams-f1-6-wheeler/ |archive-date=2011-03-23 |access-date=2011-09-29 |publisher=YallaF1.com}}</ref><ref>{{cite web |title=The 'BETA vs VHS' Award |url=http://f1rejects.com/hall/beta/index.html |url-status=dead |archive-url=https://web.archive.org/web/20110926221502/http://f1rejects.com/hall/beta/index.html |archive-date=September 26, 2011 |access-date=2011-09-29 |publisher=F1 Rejects}}</ref>
+
+==Racing history==
+
+===1979===
+[[File:Alan Jones - Williams FW07 at Rascasse during practice for the 1979 Monaco GP (49984746103).jpg|thumb|left|The Williams FW07 ({{F1|1979}}).]]
+The car made its debut at the Spanish Grand Prix at Jarama in 1979, the fifth round of the season and the first European round after the non-ground effect FW06 was used for the first four rounds in the Americas and South Africa. The car proved to be reasonably competitive; Australian [[Alan Jones (Formula 1)|Alan Jones]] put the car 13th at Jarama and then 4th for the next round in Belgium; he even led 16 laps of the race before retiring with electrical failure. At the [[1979 British Grand Prix|British Grand Prix]], Jones stuck the revised Williams on pole and was immediately 2 seconds faster than the next fastest car. The car served to make Team Williams a contender for the first time; Jones retired with fuel pump failure and his Swiss teammate [[Clay Regazzoni]] won his last Grand Prix and first since 1976.<ref name="fiasco" /> Jones then won 4 of the next 5 Grand Prix in Germany, Austria, Holland and Canada in a car that was so much quicker than any of the others, particularly around high-speed circuits. But because the car's competitiveness came only at mid-season, Jones and Williams lost the driver's and constructor's championships to South African Jody Scheckter and [[Scuderia Ferrari|Ferrari]], respectively. But the FW07's competitiveness meant that Williams was a top contender for the 1980 season and beyond.<ref>{{Cite web|url=http://www.grandprixhistory.org/williams07b.htm|title=Grand Prix Cars - Williams-Ford FW07B|website=www.grandprixhistory.org|date=31 August 2014 |access-date=7 December 2019}}</ref>[[File:Williams FW07 Mont-Tremblant.jpg|thumb|left|The Williams FW07B ({{F1|1980}}).]]
+
+===1980===
+Regazzoni was replaced by [[Carlos Reutemann]]. While the latter and Williams's other driver, Alan Jones, formed a successful partnership, they were not comfortable with each other. Jones won five races in Argentina, France, Britain, Canada and Watkins Glen in the USA to win his only world championship, while Reutemann won at a wet race in Monaco. Williams won also their first Constructors' Championship. The main challenge to the FW07 came from [[Nelson Piquet]] in [[Brabham]]'s neat [[Brabham BT49|BT49]].<ref>{{Cite web|url=https://www.motorsportmagazine.com/archive/article/november-2004/76/x-ray-spec-williams-fw07|title=X-ray spec: Williams FW07|date=7 July 2014|website=Motor Sport Magazine|access-date=7 December 2019}}</ref>
+
+===1981===
+This time it was Reutemann who challenged Piquet for the championship, narrowly missing out in the final race, but Williams took home the constructors' championship after four more wins. The FW07C was the second fastest car of 1981, behind the [[Renault RE30]], but the Williams was more reliable.<ref name="Autosport Williams fast and slow">{{Cite news|url=https://www.autosport.com/f1/feature/10985/f1-fastest-and-slowest-williams-rollercoaster-ride|title=F1's fastest and slowest: Williams's rollercoaster ride|date=30 January 2021|access-date=31 January 2021|work=[[Autosport]]|last=Turner|first=Kevin}}</ref>
+
+Alan Jones lost two potential victories at Monaco and Hockenheim when fuel pressure "hunting" caused the Cosworth DFV to misfire badly, costing the Australian not just wins but also possibly the 1981 World Drivers Championship. The misfiring which afflicted Jones was caused by the high G forces and acceleration generated by the venturi derived ground effects which caused the fuel in the tank to slosh about so violently that the fuel pump was unable to provide the fuel lines with adequate supply. Carlos Reuetemann also had a similar problem in the French Grand Prix in 1981 when he was in a strong position to finish in the points, and this misfire might also have cost Williams the 1981 Drivers Championship as well.
+
+===1982===
+After Jones retired, Williams took on [[Keke Rosberg]] in 1982. His mercurial driving seemed to suit the FW07, which although it was now three years old, was still competitive. After 15 wins, 300 points, one drivers' and two constructors' titles the FW07 was replaced by the similarly engineered [[Williams FW08|FW08]] from early 1982.
+
+== Historic racing ==
+The Williams FW07 and its variants have been regular fixtures in historic racing. The FW07C won the [[FIA Masters Historic Formula One Championship]] in 2016, 2018 and 2021, while the FW07B won the championship in 2017.
+
+== Longhorn LR02 ==
+Rights to the FW07's design were acquired by Bobby Hillin, owner of the [[American open-wheel car racing|IndyCar]] team Longhorn Racing.<ref>{{Cite web |date=2014-07-07 |title=Longhorn Williams to return |url=https://www.motorsportmagazine.com/archive/article/april-2012/21/longhorn-williams-to-return/ |access-date=2023-09-14 |website=Motor Sport Magazine |language=en-GB}}</ref> Longhorn Racing built a Williams FW07 copy named '''Longhorn LR02''', with minor adjustments to comply with [[Championship Auto Racing Teams|CART]] and [[Indianapolis 500]] rules. The car ran in 1981 with [[Al Unser]] at the wheel. It achieved a best result of 2nd at the [[1981 CART PPG Indy Car World Series|1981 CART]] Mexico round. It started the [[1981 Indianapolis 500]] on the third row in 9th, but finished only 17th.<ref>{{Cite web |last=Osten |first=Phillip van |date=2023-05-15 |title=When a Williams found its way on to the grid of the Indy 500 |url=https://f1i.com/images/303931-williams-finds-way-grid-indy-500.html |access-date=2023-09-14 |website=F1i.com |language=en}}</ref><ref name=":0">{{Cite web |last=Fagnan |first=René |title=Inusité : La Longhorn LR02 - Une Williams F1 modifiée pour rouler en IndyCar ! |url=https://www.poleposition.ca/actualite/2020/06/15/inusite-la-longhorn-lr02-une-williams-f1-modifiee-pour-rouler-en-indycar/ |access-date=2023-09-14 |website=www.poleposition.ca |language=fr}}</ref>
+
+The car was later sold and turned into a [[Can-Am]] car in 1985,<ref>{{Cite web |title=Longhorn LR02 - Racing Sports Cars |url=https://www.racingsportscars.com/type/Longhorn/LR02.html |access-date=2023-09-14 |website=www.racingsportscars.com}}</ref> with the addition of a 5.0L [[Chevrolet]] engine and extensive bodywork, then sold again and raced in [[Sports Car Club of America|SCCA]].<ref name=":0" />
+
+==Chassis log==
+<!--===Individual chassis histories===-->
+{| class="wikitable" style="font-size:85%"
+|- style="vertical-align: top" 
+! '''FW07'''
+! Four built (FW07/1–FW07/4) – all still in existence<ref name="orc fw07">{{cite web |last1=Brown |first1=Allen |title=Williams FW07 car-by-car histories |url=https://www.oldracingcars.com/williams/fw07/ |website=OldRacingCars.com |access-date=13 November 2024 |language=en |date=19 April 2022}}</ref>
+|- style="text-align:center; vertical-align: top;"
+| '''FW07/1'''
+| style="text-align:left;"|Displayed at [[Grand Prix of Long Beach|Long Beach]] in April 1979.<ref name="gp247 2018-03-17">{{cite web |last1=Francks |first1=Troy |title=Alan Jones Williams FW07/01 to be auctioned |url=https://www.grandprix247.com/2018/03/17/alan-jones-williams-fw07-01-to-be-auctioned/ |website=GRANDPRIX247 |access-date=13 November 2024 |date=17 March 2018}}</ref> Used by Jones to win the non-championship [[Gunnar Nilsson Memorial Trophy]] at [[Donington Park]], and later driven by him to victory at [[Circuit Zandvoort|Zandvoort]], both in 1979. Also raced by Jones at [[Circuito del Jarama|Jarama]], [[Circuit Zolder|Zolder]] and [[Silverstone Circuit|Silverstone]] (also pole position), and used by him only in practice at [[Circuit de Monaco|Monaco]] (crashed) and [[Dijon-Prenois]], all in 1979. Raced by Regazzoni at the [[Österreichring]], [[Monza Circuit|Monza]] (fastest lap), [[Circuit Gilles Villeneuve|Montréal]] and [[Watkins Glen International|Watkins Glen]], again all in 1979.<ref name="gp247 2018-03-17"/><ref name="orc fw07/1">{{cite web |last1=Brown |first1=Allen |title=Williams FW07/1 |url=https://www.oldracingcars.com/williams/fw07/1 |website=OldRacingCars.com |language=en}}</ref><ref name="fl fw07/1">{{cite web |author1=<!--not stated--> |title=Williams FW07:001 |url=https://www.flyinglap.com.br/williams-fw07/#FW071 |website=flyinglap |access-date=14 November 2024}}</ref> Acquired by RAM Racing, which raced it in 1980 and 1982.<ref name="orc fw07"/><ref name="orc fw07/1"/><ref name="fl fw07/1"/> Later returned to Williams,<ref name="orc fw07"/> and exhibited as part of the Williams Grand Prix Collection.<ref name="gp247 2018-03-17"/> Subjected to a ground-up restoration by John Cadd of JC Historics in 2013/2014.<ref name="gp247 2018-03-17"/> Displayed at Silverstone for 40th anniversary of Williams in June 2017, and auctioned in 2018.<ref name="gp247 2018-03-17"/> Demonstrated by [[Dario Franchitti]] at the Red Bull Showrun in Jeddah ahead of the [[2021 Saudi Arabian Grand Prix|inaugural Saudi Arabian Grand Prix]] in 2021.<ref name="an 2021-11-12">{{cite news |last1=Fareed |first1=Saleh |title=Formula One racing cars roar round the streets of Jeddah |url=https://arab.news/9vwc5 |access-date=13 November 2024 |work=[[Arab News]] |date=12 November 2021 |language=en}}</ref><ref name="sg 2021-11-13">{{cite news |author1=SG |title=Red Bull showrun dazzles Jeddah along the Red Sea coast |url=https://saudigazette.com.sa/article/613516 |access-date=13 November 2024 |work=[[Saudi Gazette]] |date=13 November 2021 |language=English}}</ref> Demonstrated by [[Martin Brundle]] on [[Jeddah Corniche Circuit|the Jeddah circuit]] during the ensuing race weekend.<ref name="g 2021-12-15">{{cite web |last1=Jupp |first1=Ethan |title=Williams F1’s first championship winner is back in action |url=https://www.goodwood.com/grr/race/historic/williams-f1s-first-championship-winner-is-back-in-action/ |website=www.goodwood.com |access-date=13 November 2024 |date=15 December 2021}}</ref> Owned by [[Dallah Al-Baraka]] {{as of|2021|lc=y}}.<ref name="an 2021-11-12"/><ref name="sg 2021-11-13"/>
+|- style="text-align:center; vertical-align: top;"
+| '''FW07/2'''
+| style="text-align:left;"|Driven for the Williams team only by Regazzoni, including to the team's first (and his final) F1 win, at Silverstone (also fastest lap) in 1979. Also raced by him at Jarama, Zolder, Monaco, Dijon-Prenois, and Zandvoort, all in 1979.<ref name="orc fw07/2">{{cite web |last1=Brown |first1=Allen |title=Williams FW07/2 |url=https://www.oldracingcars.com/williams/fw07/2 |website=OldRacingCars.com |access-date=13 November 2024 |language=en}}</ref><ref name="fl fw07/2">{{cite web |author1=<!--not stated--> |title=Williams FW07:002 |url=https://www.flyinglap.com.br/williams-fw07/#FW072 |website=flyinglap |access-date=14 November 2024}}</ref> Purchased by RAM Racing, which took it to race meetings in 1980, 1981 and 1982.<ref name="orc fw07"/><ref name="orc fw07/2"/><ref name="fl fw07/2"/> but later returned it to Williams,<ref name="orc fw07"/> where it has since been exhibited as part of the Williams Grand Prix Collection.<ref name="gp247 2018-03-17"/> Still part of that collection {{as of|2018|lc=y}}.<ref name="orc fw07"/><ref name="gp247 2018-03-17"/>
+|- style="text-align:center; vertical-align: top;"
+| '''FW07/3'''
+| style="text-align:left;"|Only FW07 chassis not to win a GP.<ref name="orc fw07"/> Raced by Jones at Monaco and Dijon-Prenois in 1979. Used for the rest of that year only in practice by Jones at Silverstone, [[Hockenheimring|Hockenheim]], and Montréal, and by both drivers at the Österreichring (Jones crashed), Monza and Watkins Glen.<ref name="orc fw07/3">{{cite web |last1=Brown |first1=Allen |title=Williams FW07/3 |url=https://www.oldracingcars.com/williams/fw07/3 |website=OldRacingCars.com |access-date=13 November 2024 |language=en}}</ref><ref name="fl fw07/3">{{cite web |author1=<!--not stated--> |title=Williams FW07:003 |url=https://www.flyinglap.com.br/williams-fw07/#FW073 |website=flyinglap |access-date=14 November 2024}}</ref> Acquired by RAM Racing, which raced it in 1980.<ref name="orc fw07"/><ref name="orc fw07/3"/><ref name="fl fw07/3"/> and later returned it to Williams.<ref name="orc fw07"/> Owner "'[n]ot disclosed" {{as of|2024|lc=y}}.<ref name="orc fw07"/>
+|- style="text-align:center; vertical-align: top;"
+| '''FW07/4'''
+| style="text-align:left;"|Driven by Jones to four wins, at Hockenheim, the Österreichring, and Montréal (also pole position, fastest lap) in 1979, and at [[Autódromo Oscar y Juan Gálvez|Buenos Aires]] (also pole position and fastest lap) in 1980. Also raced by Jones at Monza and Watkins Glen (also pole position) in 1979. Used by him only in practice at Zandvoort in 1979, and served as the unused spare car at [[Interlagos Circuit|São Paulo]] in 1980.<ref name="orc fw07/4">{{cite web |last1=Brown |first1=Allen |title=Williams FW07/4 |url=https://www.oldracingcars.com/williams/fw07/4 |website=OldRacingCars.com |access-date=13 November 2024 |language=en}}</ref><ref name="fl fw07/4">{{cite web |author1=<!--not stated--> |title=Williams FW07:004 |url=https://www.flyinglap.com.br/williams-fw07/#FW074 |website=flyinglap |access-date=14 November 2024}}</ref><ref name="scd 2010-03-26">{{cite web |author1=<!--not stated--> |title=F1 Williams FW07/04 Featured at Sotheby's Auction |url=https://sportscardigest.com/f1-williams-fw0704-featured-at-sothebys-auction/ |website=Sports Car Digest |access-date=13 November 2024 |date=26 March 2010}}</ref><ref name="aa 2021-12-26">{{cite web |last1=McAlpine |first1=Heath |title=The uncovering of a legend |url=https://autoaction.com.au/2021/12/26/the-uncovering-of-a-legend-williams-fw07 |website=[[Auto Action]] |access-date=13 November 2024 |date=26 December 2021}}</ref> Was then the team's number one test car until crashed by Jones (tyre failure) during testing at Donington Park in June 1980. Subsequently exhibited in Saudi Arabia by team sponsors. Sold to Western Australian businessman [[York Motor Museum|Peter Briggs]] in 1981. Displayed at [[York Motor Museum]] for two decades; also at [[Adelaide Street Circuit|Adelaide]] in 1985, and briefly in [[Fremantle]].<ref name="scd 2010-03-26"/><ref name="aa 2021-12-26"/> Sold to Melbourne aviation engineer Paul Faulkner in 2010; he later fully restored it with considerable assistance from Jones' former Williams mechanic Wayne Eckersley.<ref name="aa 2021-12-26"/> Supposedly "acquired by a Saudi Arabian enthusiast" (sources vary).<ref name="aa 2021-12-26"/><ref name="ucp FW07/04">{{cite web |last1=Melissen |first1=Wouter |title=1979 Williams FW07 Cosworth - Chassis FW07/04 |url=https://www.ultimatecarpage.com/chassis/4160/Williams-FW07-Cosworth-FW07-04.html |website=Ultimatecarpage.com |access-date=15 November 2024}}</ref> Stripped and rebuilt with a new engine by restorer Fifteen Eleven in England in 2021, and then demonstrated by drivers including [[David Coulthard]], [[Emerson Fittipaldi]] and [[Damon Hill]] as the first F1 car to drive on the Jeddah circuit, at that year's inaugural Saudi Arabian GP weekend.<ref name="g 2021-12-15"/><ref name="gp247 2021-12-06">{{cite web |author1=<!--not stated--> |title=Sir Frank Williams honoured by Formula 1 in Jeddah |url=https://www.grandprix247.com/2021/12/06/formula-1-unites-in-tribute-to-sir-frank-williams/ |website=GRANDPRIX247 |access-date=14 November 2024 |date=6 December 2021}}</ref><ref name="tsj 2021-12-15">{{cite web |author1=<!--not stated--> |title=Fifteen Eleven Restores Iconic Williams FW07/04 Formula 1® Racing Car |url=https://www.thespeedjournal.com/fifteen-eleven-restores-iconic-williams-fw07-04-formula-1-racing-car/ |website=The Speed Journal |access-date=14 November 2024 |date=15 December 2021}}</ref> Demonstrated by [[Johnny Herbert]] at Albert Park in 2022, as a car "owned by Paul Faulkner".<ref name="hmrn 2022-05">{{cite web |author1=<!-- not stated --> |title=Johnny Herbert returns to the Australian Grand Prix |url=https://historicmotorracingnews.com/johnny-herbert-returns-to-the-australian-grand-prix/ |website=Historic Motor Racing News |access-date=8 November 2026 |date=5 May 2022}}</ref> Displayed in Melbourne as part of the Formula 1 Exhibition in 2025–26.<ref name="aa 2025-11-20">{{cite web |author1="Auto Action" |title=Aussie F1 champions coming to Melbourne |url=https://autoaction.com.au/2025/11/20/aussie-f1-champions-coming-to-melbourne |website=[[Auto Action]] |access-date=8 November 2026 |language=en-AU |date=20 November 2025}}</ref><ref name="sc 2025-11-22">{{cite web |last1=Waterworth |first1=Ben |title=Historic Australian F1 cars set for Melbourne exhibition |url=https://speedcafe.com/f1-news-2025-australian-cars-formula-one-exhibition-brabham-jones-webber-display-historic/ |website=Speedcafe.com |access-date=8 November 2026 |language=en |date=22 November 2025}}</ref><ref name="f1 2025-11-27">{{cite web |author1=<!-- not stated --> |title=F1 Exhibition celebrates ahead of Melbourne opening |url=https://www.formula1.com/en/latest/article/formula-1-exhibition-celebrates-asia-pacific-debut-ahead-of-melbourne.2OjhRtjWs4vSqNMGYG3rV0 |website=www.formula1.com |access-date=8 November 2026 |language=en |date=27 November 2025}}</ref><ref name="sc 2025-11-29">{{cite web |last1=Waterworth |first1=Ben |title=Melbourne’s F1 Exhibition balances history and racing’s ‘horrific’ reality |url=https://speedcafe.com/f1-news-2025-formula-1-official-exhibition-melbourne-behind-the-scenes-interview-details-history-display-about-where-when/ |website=Speedcafe.com |access-date=8 November 2026 |language=en |date=29 November 2025}}</ref>
+|-
+! '''FW07B'''
+! Seven built (FW07B/5–FW07B/10 and FW07B/6-R) – FW07B/6 written off (but later rebuilt<ref name="ucp FW07B/06">{{cite web |last1=Melissen |first1=Wouter |title=Williams FW07B Cosworth - Chassis FW07B/06 |url=https://www.ultimatecarpage.com/chassis/2527/Williams-FW07B-Cosworth-FW07B-06.html |website=Ultimatecarpage.com |access-date=15 November 2024}}</ref>), others all still in existence<ref name="orc fw07b">{{cite web |last1=Brown |first1=Allen |title=Williams FW07B car-by-car histories |url=https://www.oldracingcars.com/williams/fw07b/ |website=OldRacingCars.com |access-date=13 November 2024 |language=en |date=28 July 2023}}</ref>
+|- style="text-align:center; vertical-align: top;"
+| '''FW07B/5'''
+| style="text-align:left;"|Driven by Reutemann to victory at Monaco (also fastest lap), and also raced by him at Buenos Aires, São Paulo, [[Kyalami]], Long Beach, Zolder, Jarama, [[Circuit Paul Ricard|Paul Ricard]], [[Brands Hatch]] and Hockenheim, all in 1980. Used by Jones only in practice at the Österreichring (crashed), Montréal and Watkins Glen, and served as his unused spare car at Zandvoort, also all in 1980.<ref name="orc fw07B/5">{{cite web |last1=Brown |first1=Allen |title=Williams FW07B/5 |url=https://www.oldracingcars.com/williams/fw07B/5 |website=OldRacingCars.com |access-date=14 November 2024 |language=en}}</ref><ref name="fl fw07B/5">{{cite web |author1=<!--not stated--> |title=Williams FW07B:5 |url=https://www.flyinglap.com.br/williams-fw07b/#FW07B5 |website=flyinglap |access-date=14 November 2024}}</ref> Converted into the Longhorn LR02 and raced by [[Al Unser]] in IndyCar races in 1981 ([[#Longhorn LR02|see above]]).<ref name="orc fw07B/5"/>
+|- style="text-align:center; vertical-align: top;"
+| '''FW07B/6'''
+| style="text-align:left;"|Raced by Jones at São Paulo and Long Beach, and used by him only in practice at Buenos Aires, Kyalami, Monaco, Jarama, and Paul Ricard, all in 1980. Used by both Jones and Reutemann only in practice at Zolder, also in 1980.<ref name="orc fw07B/6">{{cite web |last1=Brown |first1=Allen |title=Williams FW07B/6 |url=https://www.oldracingcars.com/williams/fw07B/6 |website=OldRacingCars.com |access-date=14 November 2024 |language=en}}</ref><ref name="fl fw07B/6">{{cite web |author1=<!--not stated--> |title=Williams FW07B:6 |url=https://www.flyinglap.com.br/williams-fw07b/#FW07B6 |website=flyinglap |access-date=14 November 2024}}</ref> Sold to [[Eliseo Salazar]] in mid-1980 and raced by him later that year.<ref name="ucp FW07B/06"/><ref name="orc fw07B/6"/><ref name="fl fw07B/6"/> Campaigned by Gary Gove in [[Can-Am]] in 1981, at [[Mid-Ohio Sports Car Course|Mid-Ohio]] and Watkins Glen (crashed in practice and written off).<ref name="ucp FW07B/06"/><ref name="orc fw07B/6"/> Later completely rebuilt and raced in historic events.<ref name="ucp FW07B/06"/>
+|- style="text-align:center; vertical-align: top;"
+| '''FW07B/7'''
+| style="text-align:left;"|Driven by Jones to three wins, at Jarama (retrospectively [[1980 Spanish Grand Prix|non-championship]]) (also fastest lap), Paul Ricard (also fastest lap), and Brands Hatch, and also raced by him at Kyalami, Zolder (also pole position), and Zandvoort, all in 1980. Used only in practice by Jones at Long Beach and [[Imola Circuit|Imola]], and by Reutemann at Montréal and Watkins Glen, also all in 1980. At the end of that year, driven by Jones to victory (also pole position and fastest lap) in the ([[Australian Formula 1|non-championship]]) [[1980 Australian Grand Prix|Australian Grand Prix]], at [[Calder Park Raceway|Calder]] in Melbourne.<ref name="orc fw07B/7">{{cite web |last1=Brown |first1=Allen |title=Williams FW07B/7 |url=https://www.oldracingcars.com/williams/fw07B/7 |website=OldRacingCars.com |access-date=14 November 2024 |language=en}}</ref><ref name="fl fw07B/7">{{cite web |author1=<!--not stated--> |title=Williams FW07B:7 |url=https://www.flyinglap.com.br/williams-fw07b/#FW07B7 |website=flyinglap |access-date=14 November 2024}}</ref> Demonstrated at the [[Goodwood Festival of Speed]] in 2008 and 2009, and at the [[Monterey Motorsports Reunion]] in 2015 and 2016.<ref name="ucp 2015-11-02">{{cite web |last1=Melissen |first1=Wouter |title=1980 Williams FW07B Cosworth - Chassis FW07B/07 |url=https://www.ultimatecarpage.com/chassis/150/Williams-FW07B-Cosworth-FW07B-07.html |website=Ultimatecarpage.com |access-date=14 November 2024 |date=2 November 2015}}</ref> Acquired by 2016 by [[Zak Brown]], and "given a workout" by [[Daniel Ricciardo]] at Paul Ricard that year.<ref name="fs(a) 2016-06-03">{{cite web |last1=Dale |first1=Will |title=F1: Daniel Ricciardo gets his smile back by driving Alan Jones’ title-winning car |url=https://www.foxsports.com.au/motorsport/formula-one/f1-daniel-ricciardo-gets-his-smile-back-by-driving-alan-jones-titlewinning-car/news-story/643e3ce9af07b667b4da6a90fdb3039c |website=[[Fox Sports (Australia)]] |access-date=14 November 2024 |language=en |date=3 June 2016}}</ref> Kept by Brown at [[United Autosports]] in England.<ref name="pf1 2024-08-17">{{cite web |last1=Maher |first1=Thomas |title=Zak Brown's car collection: The amazing machines owned by the McLaren boss |url=https://www.planetf1.com/news/zak-brown-car-collection-mclaren |website=PlanetF1 |access-date=14 November 2024 |language=en |date=17 August 2024}}</ref>
+|- style="text-align:center; vertical-align: top;"
+|'''FW07B/8'''
+| style="text-align:left;"|Used by Jones only in practice at Brands Hatch and Hockenheim, both in 1980. Raced by Reutemann to four podium positions and a fourth at the last five championship races of that year, at the Österreichring, Zandvoort, Imola, Montréal and Watkins Glen. Then used by Jones only in practice at Kyalami ([[1981 South African Grand Prix|non-championship]]) in 1981.<ref name="orc fw07B/8">{{cite web |last1=Brown |first1=Allen |title=Williams FW07B/8 |url=https://www.oldracingcars.com/williams/fw07B/8 |website=OldRacingCars.com |access-date=15 November 2024 |language=en}}</ref><ref name="fl fw07B/8">{{cite web |author1=<!--not stated--> |title=Williams FW07B:8 |url=https://www.flyinglap.com.br/williams-fw07b/#FW07B8 |website=flyinglap |access-date=15 November 2024}}</ref><ref name="c 2023-11-23">{{cite web |last1=Dominico |first1=Jorge |title=El Williams de Reutemann en el Museo Fangio de Balcarce |trans-title=Reutemann's Williams at the Fangio Museum in Balcarce |url=https://campeones.com.ar/el-williams-de-reutemann-en-el-museo-fangio-de-balcarce/ |website=Campeones |access-date=15 November 2024 |language=es |date=22 November 2023}}</ref> Sold by Williams in 2010 to collector Jorge Ferioli,<ref name="ma reutemann">{{cite web |author1=<!--not stated--> |title=Reutemann parece que se decide: volverá a subirse a un Fórmula 1 |trans-title=Reutemann seems to have made up his mind: he will get back into a Formula 1 car |url=https://mundoaftermarket.com/reutemann-parece-que-se-decide-volvera-a-subirse-a-un-formula-1/ |website=Mundo Aftermarket |access-date=15 November 2024 |language=es}}</ref><ref name="el 2020-10-30">{{cite news |author1=Editorial staff |title=¿Reutemann sobre el Williams? |trans-title=Reutemann in a Williams? |url=https://www.ellitoral.com/deportes/reutemann-williams_0_SHrdvJEzie.html |access-date=15 November 2024 |work=[[El Litoral]] |date=30 October 2010 |language=es}}</ref> who normally keeps it in England.<ref name="m1.com 2010-11-16">{{cite web |last1=Cristofalo |first1=Carlos |title=El Williams de Reutemann revivió en La Plata |trans-title=Reutemann's Williams revived in La Plata |url=https://ar.motor1.com/news/467809/el-williams-de-reutemann-revivio-en-la-plata/ |website=Motor1.com |access-date=15 November 2024 |language=es-ar |date=16 November 2010}}</ref> Demonstrated by [[Gastón Mazzacane]] (in place of the originally billed possible demonstrator Reutemann<ref name="ma reutemann"/><ref name="el 2020-10-30"/><ref name="va 2010-11-11">{{cite web |last1=Vignone |first1=Pablo |title=Vamos Lole!, Dale, Subite |trans-title=Come on Lole!, Come on, go up |url=https://visionauto.com.ar/el-historico-williams-lo-espera-a-reutemann/ |website=Vision Auto |access-date=15 November 2024 |language=es |date=11 November 2010}}</ref>) during a [[Turismo Carretera]] weekend at [[Autódromo Roberto Mouras|La Plata]], Argentina, in 2010.<ref name="m1.com 2010-11-16"/><ref name="dj 2010-11-13">{{cite news |author1=<!--not stated--> |title=El Williams de F-1 que corría el Lole Reutemann hizo vibrar a La Plata |trans-title=The Williams F-1 that Lole Reutemann was racing made La Plata vibrate |url=https://www.diariojornada.com.ar/2442/Deportes/El_Williams_de_F1_que_corria_el_Lole_Reutemann_hizo_vibrar_a_La_Plata |access-date=15 November 2024 |work={{ill|Diario Jornada|es}} |agency=[[Asociación Corredores de Turismo Carretera|ACTC]] |date=13 November 2010 |language=es}}</ref> On display in the newly-inaugurated Reutemann Space at the [[Museo Juan Manuel Fangio]] in Balcarce, Argentina, {{as of|November 2023|lc=y}}.<ref name="c 2023-11-23"/>
+|- style="text-align:center; vertical-align: top;"
+|'''FW07B/9'''
+| style="text-align:left;"|Raced by Jones to two victories, at Montréal and Watkins Glen (also fastest lap), and earlier at Hockenheim (also pole position and fastest lap), the Österreichring and Imola (also fastest lap), all in 1980. Used only in practice by Reutemann at Hockenheim and by Jones at Zandvoort (crashed), also in 1980. Then raced by Jones at Kyalami (non-championship) in 1981.<ref name="orc fw07B/9">{{cite web |last1=Brown |first1=Allen |title=Williams FW07B/9 |url=https://www.oldracingcars.com/williams/fw07B/9 |website=OldRacingCars.com |access-date=15 November 2024 |language=en}}</ref><ref name="fl fw07B/9">{{cite web |author1=<!--not stated--> |title=Williams FW07B:0 |url=https://www.flyinglap.com.br/williams-fw07b/#FW07B9 |website=flyinglap |access-date=15 November 2024}}</ref> Still part of the Williams Grand Prix Collection {{as of|2017|lc=y}}.<ref name="orc fw07b"/>
+|- style="text-align:center; vertical-align: top;"
+|'''FW07B/10'''
+| style="text-align:left;"|Driven by Reutemann to a win at Kyalami (non-championship) in 1981. Used by Jones only in practice at Long Beach and [[Autódromo Internacional Nelson Piquet|Jacarepaguá]], also in 1981.<ref name="orc fw07B/10">{{cite web |last1=Brown |first1=Allen |title=Williams FW07B/10 |url=https://www.oldracingcars.com/williams/fw07B/10 |website=OldRacingCars.com |access-date=15 November 2024 |language=en}}</ref><ref name="fl fw07B/10">{{cite web |author1=<!--not stated--> |title=Williams FW07B – 81:10 |url=https://www.flyinglap.com.br/williams-fw07b-81/#FW07B10 |website=flyinglap |access-date=15 November 2024}}</ref><ref name="la fw07b/10">{{cite web |title=1981 Williams FW07 B Formula 1 |url=http://www.legendsautomotive.co.uk/showroom/sold/WilliamsFW07 |website=Legends Automotive |access-date=15 November 2024}}</ref> At the disposal of a Williams sponsor for private testing in 1982 and 1983. Stored at Williams 1984–1988. Exhibited as part of the Williams Grand Prix Collection 1989–1995. Demonstrated at Goodwood in 1996 ([[Jonathan Palmer]]), 1997 ([[Jason Plato]]) and 2000 (Jones). On loan to the [[Donington Grand Prix Collection]] 2000–2004. Sold in 2005 to new owner who campaigned it very successfully in North America, and sold again in 2024.<ref name="la fw07b/10"/> Kept in the United Kingdom {{as of|2023|lc=y}}.<ref name="orc fw07b"/>
+|- style="text-align:center; vertical-align: top;"
+|{{nowrap|'''FW07B/6-R'''}}
+| style="text-align:left;"|Did not participate in any F1 race. Sources unclear as to whether this chassis is just the rebuilt version of FW07B/6. Kept in the United States {{as of|2019|lc=y}}.<ref name="ucp FW07B/06"/><ref name="orc fw07b"/>
+|-
+! '''FW07C'''
+! Six built (FW07C/11, FW07C/12, and FW07C/14 – FW07C/17) – all still in existence
+|- style="text-align:center; vertical-align: top;"
+|'''FW07C/11'''
+| style="text-align:left;"|Raced by Jones to victory on its debut at Long Beach (also fastest lap) in 1981. Also raced by him at Jacarepaguá, Buenos Aires, Imola, Zolder, Dijon-Prenois, and Silverstone, all in 1981.<ref name="orc fw07C/11">{{cite web |last1=Brown |first1=Allen |title=Williams FW07C/11 |url=https://www.oldracingcars.com/williams/fw07C/11 |website=OldRacingCars.com |access-date=16 November 2024 |language=en}}</ref><ref name="fl fw07C/11">{{cite web |author1=<!--not stated--> |title=Williams FW07C:11 |url=https://www.flyinglap.com.br/williams-fw07c/#FW07C11 |website=flyinglap |access-date=16 November 2024}}</ref> Later acquired by a Belgian collector and campaigned successfully in historic racing.<ref name="ucp FW07C/11">{{cite web |last1=Melissen |first1=Wouter |title=1981 Williams FW07C Cosworth - Chassis FW07C/11 |url=https://www.ultimatecarpage.com/chassis/3593/Williams-FW07C-Cosworth-FW07C-11.html |website=Ultimatecarpage.com |access-date=16 November 2024}}</ref> Kept in Belgium {{as of|2023|lc=y}}.<ref name="orc fw07c">{{cite web |last1=Brown |first1=Allen |title=Williams FW07C car-by-car histories |url=https://www.oldracingcars.com/williams/fw07c/ |website=OldRacingCars.com |access-date=13 November 2024 |language=en |date=28 July 2023}}</ref>
+|- style="text-align:center; vertical-align: top;"
+|'''FW07C/12'''
+| style="text-align:left;"|Driven by Reutemann to two wins, controversially at São Paulo, and also at Zolder (also pole position and fastest lap), both in 1981. Also raced by him, mostly to podium finishes, at Long Beach, Buenos Aires, Imola, Monaco, Jarama, Dijon-Prenois, and Silverstone, all in 1981. Served as the unused spare car at Montréal and [[1981 Caesars Palace Grand Prix|Caesars Palace]], also in 1981.<ref name="orc fw07C/12">{{cite web |last1=Brown |first1=Allen |title=Williams FW07C/12 |url=https://www.oldracingcars.com/williams/fw07C/12 |website=OldRacingCars.com |access-date=16 November 2024 |language=en}}</ref><ref name="fl fw07C/12">{{cite web |author1=<!--not stated--> |title=Williams FW07C:12 |url=https://www.flyinglap.com.br/williams-fw07c/#FW07C12 |website=flyinglap |access-date=16 November 2024}}</ref> A quarter of a century later, Reutemann described it as "[a] very nice car", and indicated that he would rather have raced it in the last few events of 1981 in preference to chassis FW07C/17.<ref name="ln 2007-02-07">{{cite news |author1=<!--not stated--> |title=El día en que Reutemann le preguntó a Williams sobre el título perdido en 1981... |trans-title=The day Reutemann asked Williams about the title lost in 1981... |url=https://www.lanacion.com.ar/deportes/automovilismo/el-dia-en-que-reutemann-le-pregunto-a-williams-sobre-el-titulo-perdido-en-1981-nid880931/ |access-date=16 November 2024 |work=[[La Nación]] |date=7 February 2007 |language=es}}</ref><ref name="ln 2007-09-20">{{cite news |last1=Cerviño |first1=Claudio |title=Dennis es más inteligente que el viejo Frank |trans-title=Dennis is smarter than old Frank |url=https://www.lanacion.com.ar/deportes/automovilismo/dennis-es-mas-inteligente-que-el-viejo-frank-nid945622/ |access-date=16 November 2024 |work=La Nación |date=20 September 2007 |language=es}}</ref> Still part of the Williams Grand Prix Collection {{as of|2017|lc=y}}.<ref name="orc fw07c"/>
+|- style="text-align:center; vertical-align: top;"
+|'''FW07C/14'''
+| style="text-align:left;"|Used only in practice by Jones at Buenos Aires and Zolder; also served as his unused spare car at Imola and Monaco, all in 1981. Then served as Reutemann's unused spare car at Jarama and Silverstone, was used by him only in practice at Hockenheim, and finally was raced by him at the Österreichring, also in 1981. Later served as an unused spare car at Kyalami and Long Beach, both in 1982.<ref name="orc fw07C/14">{{cite web |last1=Brown |first1=Allen |title=Williams FW07C/14 |url=https://www.oldracingcars.com/williams/fw07C/14 |website=OldRacingCars.com |access-date=16 November 2024 |language=en}}</ref><ref name="fl fw07C/14">{{cite web |author1=<!--not stated--> |title=Williams FW07C:14 |url=https://www.flyinglap.com.br/williams-fw07c/#FW07C14 |website=flyinglap |access-date=16 November 2024}}</ref> Under subsequent ownerships, has been successful with several different drivers in historic racing.<ref name="as 2018-02-01">{{cite magazine |last1=Newbold |first1=James |title=Bringing an ’80s classic into the 21st century |magazine=[[Autosport]] |date=1 February 2018 |url=https://www.pressreader.com/uk/autosport-uk/20180201/282793536846195?srsltid=AfmBOopqUW2LvGSbfms3LoxKR8GO8Axmu_Q5m0SZBA-PB_R7_Egdw7YQ |access-date=16 November 2024}}</ref><ref name="tmtsf 2019-06">{{cite magazine |author1=<!-- not stated --> |title="In Masters, there is a sense of help all round" |magazine=The Masters Tour Special Features |date=June 2019 |issue=04 |url=https://mastershistoricracing.com/wp-content/uploads/2023/11/Masters-Tour-Special-Features_Issue-04_Alistair-Bennett.pdf |access-date=16 November 2024}}</ref> Kept in the United States {{as of|2021|lc=y}}.<ref name="orc fw07c"/>
+|- style="text-align:center; vertical-align: top;"
+|'''FW07C/15'''
+| style="text-align:left;"|Raced by Jones at Monaco (also fastest time) and Jarama (also fastest time), then used by him only in practice at Dijon-Prenois, and served as his unused spare car at Silverstone, all in 1981. Raced by Reutemann at Hockenheim, served as Jones' unused spare car at the Österreichring and Zandvoort, and as an unused team spare car at Monza, Montréal, and Caesars Palace, also all in 1981. Then raced by Rosberg at Kyalami and Long Beach, and served as an unused spare car at Jacarepaguá, all in 1982. Campaigned by [[Mike Wilds]] in England in 1983, and by [[Walter Lechner]] in Can-Am in 1984.<ref name="orc fw07C/15">{{cite web |last1=Brown |first1=Allen |title=Williams FW07C/15 |url=https://www.oldracingcars.com/williams/fw07C/15 |website=OldRacingCars.com |access-date=16 November 2024 |language=en}}</ref><ref name="fl fw07C/15">{{cite web |author1=<!--not stated--> |title=Williams FW07C:15 |url=https://www.flyinglap.com.br/williams-fw07c/#FW07C15 |website=flyinglap |access-date=16 November 2024}}</ref> In Italy {{as of|2017|lc=y}}.<ref name="orc fw07c"/>
+|- style="text-align:center; vertical-align: top;"
+|'''FW07C/16'''
+| style="text-align:left;"|Raced by Jones to (his final) win, at Caesars Palace, and also previously by him at Hockenheim (also fastest lap), the Österreichring, Zandvoort (also fastest lap), Monza, and Montréal, all in 1981.<ref name="orc fw07D/16">{{cite web |last1=Brown |first1=Allen |title=Williams FW07D/16 |url=https://www.oldracingcars.com/williams/fw07D/16 |website=OldRacingCars.com |access-date=16 November 2024 |language=en}}</ref><ref name="fl fw07C/16">{{cite web |author1=<!--not stated--> |title=Williams FW07C:16 |url=https://www.flyinglap.com.br/williams-fw07c/#FW07C16 |website=flyinglap |access-date=16 November 2024}}</ref><ref name="ucp FW07D/16">{{cite web |last1=Melissen |first1=Wouter |title=Williams FW07 Cosworth - Chassis FW07D/16 |url=https://www.ultimatecarpage.com/chassis/1899/Williams-FW07D-Cosworth-FW07D-16.html |website=Ultimatecarpage.com |access-date=16 November 2024}}</ref><ref name="v8 s 2019-04-01">{{cite web |last1=Dale |first1=Will |title=AJ'S last winning F1 car on the market |url=https://www.v8sleuth.com.au/ajs-last-winning-f1-car-on-the-market/ |website=V8 Sleuth |access-date=16 November 2024 |date=1 April 2019}}</ref> Ahead of the 1982 season, fitted with some of the upgrades developed for the FW08 and applied to the experimental FW07D (see below);<ref name="ucp FW07D/16"/><ref name="f fw07c/d">{{cite web |author1=<!--not stated--> |title=1981 Williams F1 FW07C/D |url=https://www.fiskens.com/cars-previously-sold/1981-williams-f1-fw07cd/9441 |website=Fiskens |access-date=16 November 2024}}</ref> thereafter referred to in some sources as "'''FW07D/16'''".<ref name="orc fw07D/16"/><ref name="ucp FW07D/16"/> Raced by Reutemann at Kyalami and Jacarepaguá, and by Andretti at Long Beach, all in 1982.<ref name="orc fw07D/16"/><ref name="fl fw07C/16"/><ref name="ucp FW07D/16"/><ref name="v8 s 2019-04-01"/><ref name="f fw07c/d"/> Sold in 1984 to French collector Jacques Setton together with two other FW07s, and in 2000 to Roy Walzer. Subsequently a front-running competitor in historic racing, under several owners.<ref name="ucp FW07D/16"/><ref name="v8 s 2019-04-01"/><ref name="f fw07c/d"/> Kept in the United Kingdom {{as of|2018|lc=y}}.<ref name="orc fw07d">{{cite web |last1=Brown |first1=Allen |title=Williams FW07D history |url=https://www.oldracingcars.com/williams/fw07d/ |website=OldRacingCars.com |access-date=13 November 2024 |language=en |date=28 July 2023}}</ref> 
+|- style="text-align:center; vertical-align: top;"
+|'''FW07C/17'''
+| style="text-align:left;"|The final FW07 chassis ever built to race.<ref name="ucp FW07C/17">{{cite web |last1=Melissen |first1=Wouter |title=Williams FW07 Cosworth - Chassis FW07C/17 |url=https://www.ultimatecarpage.com/chassis/3596/Williams-FW07C-Cosworth-FW07C-17.html |website=Ultimatecarpage.com |access-date=16 November 2024}}</ref> Raced by Reutemann at Zandvoort, Monza (also fastest lap), Montréal, and Caesars Palace (also pole position), all in 1981.<ref name="ucp FW07C/17"/><ref name="orc fw07C/17">{{cite web |last1=Brown |first1=Allen |title=Williams FW07C/17 |url=https://www.oldracingcars.com/williams/fw07C/17 |website=OldRacingCars.com |access-date=16 November 2024 |language=en}}</ref><ref name="fl fw07C/17">{{cite web |author1=<!--not stated--> |title=Williams FW07C:17 |url=https://www.flyinglap.com.br/williams-fw07c/#FW07C17 |website=flyinglap |access-date=16 November 2024}}</ref> Reutemann indicated a quarter of a century later that he would rather have raced chassis FW07C/12 in the last few events of 1981.<ref name="ln 2007-02-07"/><ref name="ln 2007-09-20"/> Raced by Rosberg at Jacarepaguá (disqualified) in 1982.<ref name="ucp FW07C/17"/><ref name="orc fw07C/17"/><ref name="fl fw07C/17"/> Restored by Williams Heritage in the mid-2010s and then sold to a private owner, who raced it very successfully.<ref name="ucp FW07C/17"/> Owned by Mike Cantillon and kept in the United Kingdom {{as of|2023|lc=y}}.<ref name="orc fw07c"/>  
+|-
+! '''FW07D'''
+! One built<ref name="fl fw07D">{{cite web |author1=<!--not stated--> |title=Williams FW07D |url=https://www.flyinglap.com.br/williams-fw07d/ |website=flyinglap |access-date=16 November 2024}}</ref>
+|- style="text-align:center; vertical-align: top;"
+|
+| style="text-align:left;"|Experimental six wheel chassis (two front wheels, four small driven rear wheels), constructed as Williams unable to obtain turbocharged engine. Tested by Jones at Donington Park immediately after Caesars Palace race in 1981, and soon afterwards by Rosberg at Paul Ricard and Palmer at [[Circuit de Croix-en-Ternois|Croix-en-Ternois]], northern France. Unraced. Later superseded by experimental six wheel FW08. Sources do not indicate that it was ever given a chassis number, or its ultimate fate.<ref name="v8 s 2019-04-01"/><ref name="f fw07c/d"/><ref name="fl fw07D"/><ref name="8w forix six-wheeled">{{cite web |last1=Diepraam |first1=Mattijs |title=Overtaken by history: The quick rise and fall of six-wheeled cars in Grand Prix racing |url=https://8w.forix.com/sixwheelers.html |website=8w.forix.com |access-date=16 November 2024 |date=16 August 2011}}</ref><ref name="m.com 2018-10-18">{{cite web |last1=Fagnan |first1=René |title=Retro: The 6-wheeled Williams F1 car that never raced |url=https://au.motorsport.com/f1/news/six-wheeled-formula-one-williams/3196741/ |website=Motorsport.com |access-date=16 November 2024 |date=18 October 2018}}</ref>
+|}
+
+==Complete Formula One World Championship results==
+
+([[:Template:F1 driver results legend 2|key]]) (results in '''bold''' indicate pole position) (results in ''italics'' indicate fastest lap)
+{| class="wikitable" style="text-align:center; font-size:85%"
+|-
+! Year
+! Entrant
+! Chassis
+! Engine
+! Tyres
+! Drivers
+! 1
+! 2
+! 3
+! 4
+! 5
+! 6
+! 7
+! 8
+! 9
+! 10
+! 11
+! 12
+! 13
+! 14
+! 15
+! 16
+! [[List of Formula One World Championship points scoring systems|Points]]
+! WCC
+|-
+| rowspan="3"| {{F1|1979}}
+| rowspan="3"| [[Saudi Arabian Airlines|Albilad-Saudia]] [[WilliamsF1|Racing Team]]
+| rowspan="3"| FW07
+| rowspan="3"| [[Ford Motor Company|Ford]] [[Cosworth DFV]]
+| rowspan="3"| {{tire|Goodyear}}
+|
+| [[1979 Argentine Grand Prix|ARG]]
+| [[1979 Brazilian Grand Prix|BRA]]
+| [[1979 South African Grand Prix|RSA]]
+| [[1979 United States Grand Prix West|USW]]
+| [[1979 Spanish Grand Prix|ESP]]
+| [[1979 Belgian Grand Prix|BEL]]
+| [[1979 Monaco Grand Prix|MON]]
+| [[1979 French Grand Prix|FRA]]
+| [[1979 British Grand Prix|GBR]]
+| [[1979 German Grand Prix|GER]]
+| [[1979 Austrian Grand Prix|AUT]]
+| [[1979 Dutch Grand Prix|NED]]
+| [[1979 Italian Grand Prix|ITA]]
+| [[1979 Canadian Grand Prix|CAN]]
+| [[1979 United States Grand Prix|USA]]
+|
+| rowspan="3" style="background:#dfdfdf;"|'''75*'''
+| rowspan="3" style="background:#dfdfdf;"|'''2nd'''
+|-
+|align="left"| [[Alan Jones (Formula 1)|Alan Jones]]
+|
+|
+|
+|
+| style="background:#efcfff;"| Ret
+| style="background:#efcfff;"| Ret
+| style="background:#efcfff;"| Ret
+| style="background:#dfffdf;"| 4
+| style="background:#efcfff;"| '''Ret'''
+| style="background:#ffffbf;"| 1
+| style="background:#ffffbf;"| 1
+| style="background:#ffffbf;"| 1
+| style="background:#cfcfff;"| 9
+| style="background:#ffffbf;"| '''''1'''''
+| style="background:#efcfff;"| Ret
+|
+|-
+|align="left"| [[Clay Regazzoni]]
+|
+|
+|
+|
+| style="background:#efcfff;"| Ret
+| style="background:#efcfff;"| Ret
+| style="background:#dfdfdf;"| 2
+| style="background:#dfffdf;"| 6
+| style="background:#ffffbf;"| ''1''
+| style="background:#dfdfdf;"| 2
+| style="background:#dfffdf;"| 5
+| style="background:#efcfff;"| Ret
+| style="background:#ffdf9f;"| ''3''
+| style="background:#ffdf9f;"| 3
+| style="background:#efcfff;"| Ret
+|
+|-
+| rowspan="7"| {{F1|1980}}
+| rowspan="3"| [[Saudi Arabian Airlines|Albilad-Saudia]] [[WilliamsF1|Racing Team]]
+| rowspan="3"| FW07<br>FW07B
+| rowspan="7"| [[Ford Motor Company|Ford]] [[Cosworth DFV]]
+| rowspan="7"| {{tire|Goodyear}}
+|
+| [[1980 Argentine Grand Prix|ARG]]
+| [[1980 Brazilian Grand Prix|BRA]]
+| [[1980 South African Grand Prix|RSA]]
+| [[1980 United States Grand Prix West|USW]]
+| [[1980 Belgian Grand Prix|BEL]]
+| [[1980 Monaco Grand Prix|MON]]
+| [[1980 French Grand Prix|FRA]]
+| [[1980 British Grand Prix|GBR]]
+| [[1980 German Grand Prix|GER]]
+| [[1980 Austrian Grand Prix|AUT]]
+| [[1980 Dutch Grand Prix|NED]]
+| [[1980 Italian Grand Prix|ITA]]
+| [[1980 Canadian Grand Prix|CAN]]
+| [[1980 United States Grand Prix|USA]]
+|
+|
+| rowspan="7" style="background:#ffffbf;"|'''120'''
+| rowspan="7" style="background:#ffffbf;"|'''1st'''
+|-
+|align="left"| [[Alan Jones (Formula 1)|Alan Jones]]
+| style="background:#ffffbf;"| '''''1'''''
+| style="background:#ffdf9f;"| 3
+| style="background:#efcfff;"| Ret
+| style="background:#efcfff;"| Ret
+| style="background:#dfdfdf;"| '''2'''
+| style="background:#efcfff;"| Ret
+| style="background:#ffffbf;"| ''1''
+| style="background:#ffffbf;"| 1
+| style="background:#ffdf9f;"| '''''3'''''
+| style="background:#dfdfdf;"| 2
+| style="background:#cfcfff;"| 11
+| style="background:#dfdfdf;"| ''2''
+| style="background:#ffffbf;"| 1
+| style="background:#ffffbf;"| ''1''
+|
+|
+|-
+|align="left"| [[Carlos Reutemann]]
+| style="background:#efcfff;"| Ret
+| style="background:#efcfff;"| Ret
+| style="background:#dfffdf;"| 5
+| style="background:#efcfff;"| Ret
+| style="background:#ffdf9f;"| 3
+| style="background:#ffffbf;"| ''1''
+| style="background:#dfffdf;"| 6
+| style="background:#ffdf9f;"| 3
+| style="background:#dfdfdf;"| 2
+| style="background:#ffdf9f;"| 3
+| style="background:#dfffdf;"| 4
+| style="background:#ffdf9f;"| 3
+| style="background:#dfdfdf;"| 2
+| style="background:#dfdfdf;"| 2
+|
+|
+|-
+| [[RAM Racing|RAM]] [[Penthouse (magazine)|Penthouse]] [[Rizla]] Racing
+| FW07
+|style="text-align:left"| [[Rupert Keegan]]
+|
+|
+|
+|
+|
+|
+|
+| style="background:#cfcfff;"| 11
+| style="background:#ffcfcf;"| DNQ
+| style="background:#cfcfff;"| 15
+| style="background:#ffcfcf;"| DNQ
+| style="background:#cfcfff;"| 11
+| style="background:#ffcfcf;"| DNQ
+| style="background:#cfcfff;"| 9
+|
+|-
+| [[RAM Racing|RAM]] Rainbow Jeans Racing
+| FW07
+|style="text-align:left"| [[Kevin Cogan]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#ffcfcf;"| DNQ
+|
+|
+|-
+| [[RAM Racing|RAM]] [[Theodore Racing|Theodore]]
+| FW07
+|style="text-align:left"| [[Geoff Lees (racing driver)|Geoff Lees]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#ffcfcf;"| DNQ
+|
+|-
+| [[Brands Hatch]] Racing
+| FW07
+|style="text-align:left"| [[Desiré Wilson]]
+|
+|
+|
+|
+|
+|
+|
+| style="background:#ffcfcf;"| DNQ
+|
+|
+|
+|
+|
+|
+|
+|-
+| rowspan="4"| {{F1|1981}}
+| rowspan="2"| [[Techniques d'Avant Garde|TAG]] [[WilliamsF1|Williams Racing Team]]
+| rowspan="3"| FW07C
+| rowspan="4"| [[Ford Motor Company|Ford]] [[Cosworth DFV]]
+| rowspan="3"| {{tire|Michelin}}<br>{{tire|Goodyear}}
+|
+| [[1981 United States Grand Prix West|USW]]
+| [[1981 Brazilian Grand Prix|BRA]]
+| [[1981 Argentine Grand Prix|ARG]]
+| [[1981 San Marino Grand Prix|SMR]]
+| [[1981 Belgian Grand Prix|BEL]]
+| [[1981 Monaco Grand Prix|MON]]
+| [[1981 Spanish Grand Prix|ESP]]
+| [[1981 French Grand Prix|FRA]]
+| [[1981 British Grand Prix|GBR]]
+| [[1981 German Grand Prix|GER]]
+| [[1981 Austrian Grand Prix|AUT]]
+| [[1981 Dutch Grand Prix|NED]]
+| [[1981 Italian Grand Prix|ITA]]
+| [[1981 Canadian Grand Prix|CAN]]
+| [[1981 Caesars Palace Grand Prix|CPL]]
+|
+| rowspan="4" style="background:#ffffbf;"|'''95'''
+| rowspan="4" style="background:#ffffbf;"|'''1st'''
+|-
+|align="left"| [[Alan Jones (Formula 1)|Alan Jones]]
+| style="background:#ffffbf;"| ''1''
+| style="background:#dfdfdf;"| 2
+| style="background:#dfffdf;"| 4
+| style="background:#cfcfff;"| 12
+| style="background:#efcfff;"| Ret
+| style="background:#dfdfdf;"| ''2''
+| style="background:#cfcfff;"| ''7''
+| style="background:#cfcfff;"| 17
+| style="background:#efcfff;"| Ret
+| style="background:#cfcfff;"| ''11''
+| style="background:#dfffdf;"| 4
+| style="background:#ffdf9f;"| ''3''
+| style="background:#dfdfdf;"| 2
+| style="background:#efcfff;"| Ret
+| style="background:#ffffbf;"| 1
+|
+|-
+| [[WilliamsF1|Albilad Williams Racing Team]]
+|align="left"| [[Carlos Reutemann]]
+| style="background:#dfdfdf;"| 2
+| style="background:#ffffbf;"| 1
+| style="background:#dfdfdf;"| 2
+| style="background:#ffdf9f;"| 3
+| style="background:#ffffbf;"| '''''1'''''
+| style="background:#efcfff;"| Ret
+| style="background:#dfffdf;"| 4
+| style="background:#cfcfff;"| 10
+| style="background:#dfdfdf;"| 2
+| style="background:#efcfff;"| Ret
+| style="background:#dfffdf;"| 5
+| style="background:#efcfff;"| Ret
+| style="background:#ffdf9f;"| ''3''
+| style="background:#cfcfff;"| 10
+| style="background:#cfcfff;"| '''8'''
+|
+|-
+| Equipe Banco Occidental
+| FW07
+| {{tire|Michelin}}
+|style="text-align:left"| [[Emilio de Villota]]
+|
+|
+|
+|
+|
+|
+| EX
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+| rowspan="4"| {{F1|1982}}
+| rowspan="4"| [[Techniques d'Avant Garde|TAG]] [[WilliamsF1|Williams Racing Team]]
+| rowspan="4"| FW07C
+| rowspan="4"| [[Ford Motor Company|Ford]] [[Cosworth DFV]]
+| rowspan="4"| {{tire|Goodyear}}
+|
+| [[1982 South African Grand Prix|RSA]]
+| [[1982 Brazilian Grand Prix|BRA]]
+| [[1982 United States Grand Prix West|USW]]
+| [[1982 San Marino Grand Prix|SMR]]
+| [[1982 Belgian Grand Prix|BEL]]
+| [[1982 Monaco Grand Prix|MON]]
+| [[1982 Detroit Grand Prix|DET]]
+| [[1982 Canadian Grand Prix|CAN]]
+| [[1982 Dutch Grand Prix|NED]]
+| [[1982 British Grand Prix|GBR]]
+| [[1982 French Grand Prix|FRA]]
+| [[1982 German Grand Prix|GER]]
+| [[1982 Austrian Grand Prix|AUT]]
+| [[1982 Swiss Grand Prix|SUI]]
+| [[1982 Italian Grand Prix|ITA]]
+| [[1982 Caesars Palace Grand Prix|CPL]]
+|rowspan="4"|'''58*'''
+|rowspan="4"|'''4th'''
+|-
+|align="left"| [[Carlos Reutemann]]
+| style="background:#dfdfdf;"| 2
+| style="background:#efcfff;"| Ret
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+|align="left"| [[Keke Rosberg]]
+| style="background:#dfffdf;"| 5
+|  style="background:#000; color:white;"| DSQ
+| style="background:#dfdfdf;"| 2
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+|align="left"| [[Mario Andretti]]
+|
+|
+| style="background:#efcfff;"| Ret
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|}
+<small>* 4 points in {{f1|1979}} scored using the [[Williams FW06|FW06]]</small><br><small>* 44 points in {{f1|1982}} scored using the [[Williams FW08|FW08]]</small>
+
+==See also==
+* [[Lotus 79]]
+* [[Brabham BT49]]
+
+==References==
+{{reflist}}
+
+==Further reading==
+<!-- Last updated November 2026 -->
+{{refbegin}}
+* {{cite magazine |last1=Cruickshank |first1=Gordon |title=Ross Brawn: 'I wish I'd designed the...' Williams FW07 |magazine=[[Motor Sport (magazine)|Motor Sport]] |date=September 2000 |issn=0027-2019 |url=https://www.motorsportmagazine.com/archive/article/september-2000/106/williams-fw07/|access-date=8 November 2026 |url-access=subscription }}
+* {{cite book |last1=Henry |first1=Alan |author1-link=Alan Henry |title=Williams Formula 1 Racing Team |series=Formula 1 Teams Series |date=1998 |publisher=Haynes Publishing |location=Sparkford, Yeovil, Somerset |isbn=1859604161 |url={{GBurl|OGSWNwAACAAJ}}}}
+* {{cite book |last1=Henry |first1=Alan |author1-link=Alan Henry |title=Twenty Five Years of WilliamsF1: The Authorised Photographic Biography |date=2003 |publisher=Orion Publishing Group |location=London |isbn=0752856065 |url={{GBurl|UkIxJwAACAAJ}} |author1-mask=5}}
+* {{cite book |last1=Hughes |first1=Mark |title=F1 Retro: 1980 |date=2017 |publisher=[[Motor Sport (magazine)|Motor Sport]] |location=London |isbn=9781999748104}}
+* {{cite magazine |last1=Nye |first1=Doug |author1-link=Doug Nye |title=Williams FW07 Tech |magazine=Motor Sport |date=October 2019 |issn=0027-2019 |url=https://www.motorsportmagazine.com/archive/article/october-2019/116/williams-fw07-tech/ |access-date=13 November 2024 |url-access=subscription }}
+{{refend}}
+
+==External links==
+{{Commons category multi|Williams FW07|Williams FW07B|Williams FW07C}}
+
+{{F1 cars 1979}}
+{{F1 cars 1980}}
+{{F1 cars 1981}}
+{{F1 cars 1982}}
+{{Williams}}
+
+[[Category:Williams Formula One cars]]
+[[Category:1979 Formula One season cars]]
+[[Category:1981 Formula One season cars]]
+[[Category:Formula One championship–winning cars]]

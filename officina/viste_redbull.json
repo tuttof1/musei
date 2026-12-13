@@ -1,0 +1,7 @@
+[{"nome":"R1_pianta","js":"window.museo.alto(0,72,42,0,-1.0)","attesa":"()=>window.vettureCaricateS3","passi":3},
+ {"nome":"R2_ingresso","js":"window.museo.metti(0,15.1,0,-0.02)"},
+ {"nome":"R3_zona_blu","js":"window.museo.guarda(-12,0,-40,2.4,-6)"},
+ {"nome":"R4_zona_rossa","js":"window.museo.guarda(0,-14,0,2.4,-36)"},
+ {"nome":"R5_zona_gialla","js":"window.museo.guarda(12,0,40,2.4,-8)"},
+ {"nome":"R6_centrale","js":"window.museo.metti(-2,12,0.05,0.16)"},
+ {"nome":"R7_osserva_rb19","js":"window.museo.entraOsserva('rb19')","passi":90}]

@@ -1,0 +1,8 @@
+[{"nome":"W1_pianta","js":"window.museo.alto(0,62,52,0,-0.78)","attesa":"()=>window.saleTuttePronte"},
+ {"nome":"W2_ingresso","js":"window.museo.metti(-11,14.2,-0.25,-0.04)"},
+ {"nome":"W3_parete_sinistra","js":"window.museo.guarda(-3,12,-19,3.2,-20)"},
+ {"nome":"W4_parete_destra","js":"window.museo.guarda(3,12,19,3.2,-20)"},
+ {"nome":"W5_centrale_s1","js":"window.museo.metti(0,13,0,-0.03)"},
+ {"nome":"W6_sala2","js":"window.museo.metti(0,-29,0,-0.03)","attesa":"()=>window.vettureCaricateS2","passi":3},
+ {"nome":"W7_sala3_onore","js":"window.museo.metti(0,-76,0,-0.01)","attesa":"()=>window.vettureCaricateS3","passi":3},
+ {"nome":"W8_osserva_fw19","js":"window.museo.entraOsserva('fw19')","passi":90}]

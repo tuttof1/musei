@@ -1,0 +1,1058 @@
+{
+ "1979": {
+  "anno": 1979,
+  "gare": 15,
+  "vittorie": [
+   [
+    "British Grand Prix",
+    "Clay Regazzoni"
+   ],
+   [
+    "German Grand Prix",
+    "Alan Jones"
+   ],
+   [
+    "Austrian Grand Prix",
+    "Alan Jones"
+   ],
+   [
+    "Dutch Grand Prix",
+    "Alan Jones"
+   ],
+   [
+    "Canadian Grand Prix",
+    "Alan Jones"
+   ]
+  ],
+  "pole": [
+   [
+    "British Grand Prix",
+    "Alan Jones"
+   ],
+   [
+    "Canadian Grand Prix",
+    "Alan Jones"
+   ],
+   [
+    "United States Grand Prix",
+    "Alan Jones"
+   ]
+  ],
+  "podi": 10,
+  "piloti": {
+   "Alan Jones": 15,
+   "Clay Regazzoni": 15
+  },
+  "posizione": "2",
+  "punti": "75"
+ },
+ "1980": {
+  "anno": 1980,
+  "gare": 14,
+  "vittorie": [
+   [
+    "Argentine Grand Prix",
+    "Alan Jones"
+   ],
+   [
+    "Monaco Grand Prix",
+    "Carlos Reutemann"
+   ],
+   [
+    "French Grand Prix",
+    "Alan Jones"
+   ],
+   [
+    "British Grand Prix",
+    "Alan Jones"
+   ],
+   [
+    "Canadian Grand Prix",
+    "Alan Jones"
+   ],
+   [
+    "United States Grand Prix",
+    "Alan Jones"
+   ]
+  ],
+  "pole": [
+   [
+    "Argentine Grand Prix",
+    "Alan Jones"
+   ],
+   [
+    "Belgian Grand Prix",
+    "Alan Jones"
+   ],
+   [
+    "German Grand Prix",
+    "Alan Jones"
+   ]
+  ],
+  "podi": 18,
+  "piloti": {
+   "Alan Jones": 14,
+   "Carlos Reutemann": 14,
+   "Rupert Keegan": 4
+  },
+  "posizione": "1",
+  "punti": "120"
+ },
+ "1981": {
+  "anno": 1981,
+  "gare": 15,
+  "vittorie": [
+   [
+    "United States Grand Prix West",
+    "Alan Jones"
+   ],
+   [
+    "Brazilian Grand Prix",
+    "Carlos Reutemann"
+   ],
+   [
+    "Belgian Grand Prix",
+    "Carlos Reutemann"
+   ],
+   [
+    "Caesars Palace Grand Prix",
+    "Alan Jones"
+   ]
+  ],
+  "pole": [
+   [
+    "Belgian Grand Prix",
+    "Carlos Reutemann"
+   ],
+   [
+    "Caesars Palace Grand Prix",
+    "Carlos Reutemann"
+   ]
+  ],
+  "podi": 13,
+  "piloti": {
+   "Alan Jones": 15,
+   "Carlos Reutemann": 15
+  },
+  "posizione": "1",
+  "punti": "95"
+ },
+ "1983": {
+  "anno": 1983,
+  "gare": 15,
+  "vittorie": [
+   [
+    "Monaco Grand Prix",
+    "Keke Rosberg"
+   ]
+  ],
+  "pole": [
+   [
+    "Brazilian Grand Prix",
+    "Keke Rosberg"
+   ]
+  ],
+  "podi": 3,
+  "piloti": {
+   "Jacques Laffite": 13,
+   "Keke Rosberg": 15,
+   "Jonathan Palmer": 1
+  },
+  "posizione": "4",
+  "punti": "38"
+ },
+ "1986": {
+  "anno": 1986,
+  "gare": 16,
+  "vittorie": [
+   [
+    "Brazilian Grand Prix",
+    "Nelson Piquet"
+   ],
+   [
+    "Belgian Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "Canadian Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "French Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "British Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "German Grand Prix",
+    "Nelson Piquet"
+   ],
+   [
+    "Hungarian Grand Prix",
+    "Nelson Piquet"
+   ],
+   [
+    "Italian Grand Prix",
+    "Nelson Piquet"
+   ],
+   [
+    "Portuguese Grand Prix",
+    "Nigel Mansell"
+   ]
+  ],
+  "pole": [
+   [
+    "Belgian Grand Prix",
+    "Nelson Piquet"
+   ],
+   [
+    "Canadian Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "British Grand Prix",
+    "Nelson Piquet"
+   ],
+   [
+    "Australian Grand Prix",
+    "Nigel Mansell"
+   ]
+  ],
+  "podi": 19,
+  "piloti": {
+   "Nelson Piquet": 16,
+   "Nigel Mansell": 16
+  },
+  "posizione": "1",
+  "punti": "141"
+ },
+ "1987": {
+  "anno": 1987,
+  "gare": 16,
+  "vittorie": [
+   [
+    "San Marino Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "French Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "British Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "German Grand Prix",
+    "Nelson Piquet"
+   ],
+   [
+    "Hungarian Grand Prix",
+    "Nelson Piquet"
+   ],
+   [
+    "Austrian Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "Italian Grand Prix",
+    "Nelson Piquet"
+   ],
+   [
+    "Spanish Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "Mexican Grand Prix",
+    "Nigel Mansell"
+   ]
+  ],
+  "pole": [
+   [
+    "Brazilian Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "Belgian Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "Monaco Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "Detroit Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "French Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "British Grand Prix",
+    "Nelson Piquet"
+   ],
+   [
+    "German Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "Hungarian Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "Austrian Grand Prix",
+    "Nelson Piquet"
+   ],
+   [
+    "Italian Grand Prix",
+    "Nelson Piquet"
+   ],
+   [
+    "Spanish Grand Prix",
+    "Nelson Piquet"
+   ],
+   [
+    "Mexican Grand Prix",
+    "Nigel Mansell"
+   ]
+  ],
+  "podi": 18,
+  "piloti": {
+   "Nelson Piquet": 16,
+   "Nigel Mansell": 15,
+   "Riccardo Patrese": 1
+  },
+  "posizione": "1",
+  "punti": "137"
+ },
+ "1991": {
+  "anno": 1991,
+  "gare": 16,
+  "vittorie": [
+   [
+    "Mexican Grand Prix",
+    "Riccardo Patrese"
+   ],
+   [
+    "French Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "British Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "German Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "Italian Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "Portuguese Grand Prix",
+    "Riccardo Patrese"
+   ],
+   [
+    "Spanish Grand Prix",
+    "Nigel Mansell"
+   ]
+  ],
+  "pole": [
+   [
+    "Canadian Grand Prix",
+    "Riccardo Patrese"
+   ],
+   [
+    "Mexican Grand Prix",
+    "Riccardo Patrese"
+   ],
+   [
+    "French Grand Prix",
+    "Riccardo Patrese"
+   ],
+   [
+    "British Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "German Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "Portuguese Grand Prix",
+    "Riccardo Patrese"
+   ]
+  ],
+  "podi": 17,
+  "piloti": {
+   "Riccardo Patrese": 16,
+   "Nigel Mansell": 16
+  },
+  "posizione": "2",
+  "punti": "125"
+ },
+ "1992": {
+  "anno": 1992,
+  "gare": 16,
+  "vittorie": [
+   [
+    "South African Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "Mexican Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "Brazilian Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "Spanish Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "San Marino Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "French Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "British Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "German Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "Portuguese Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "Japanese Grand Prix",
+    "Riccardo Patrese"
+   ]
+  ],
+  "pole": [
+   [
+    "South African Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "Mexican Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "Brazilian Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "Spanish Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "San Marino Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "Monaco Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "French Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "British Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "German Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "Hungarian Grand Prix",
+    "Riccardo Patrese"
+   ],
+   [
+    "Belgian Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "Italian Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "Portuguese Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "Japanese Grand Prix",
+    "Nigel Mansell"
+   ],
+   [
+    "Australian Grand Prix",
+    "Nigel Mansell"
+   ]
+  ],
+  "podi": 21,
+  "piloti": {
+   "Nigel Mansell": 16,
+   "Riccardo Patrese": 16
+  },
+  "posizione": "1",
+  "punti": "164"
+ },
+ "1993": {
+  "anno": 1993,
+  "gare": 16,
+  "vittorie": [
+   [
+    "South African Grand Prix",
+    "Alain Prost"
+   ],
+   [
+    "San Marino Grand Prix",
+    "Alain Prost"
+   ],
+   [
+    "Spanish Grand Prix",
+    "Alain Prost"
+   ],
+   [
+    "Canadian Grand Prix",
+    "Alain Prost"
+   ],
+   [
+    "French Grand Prix",
+    "Alain Prost"
+   ],
+   [
+    "British Grand Prix",
+    "Alain Prost"
+   ],
+   [
+    "German Grand Prix",
+    "Alain Prost"
+   ],
+   [
+    "Hungarian Grand Prix",
+    "Damon Hill"
+   ],
+   [
+    "Belgian Grand Prix",
+    "Damon Hill"
+   ],
+   [
+    "Italian Grand Prix",
+    "Damon Hill"
+   ]
+  ],
+  "pole": [
+   [
+    "South African Grand Prix",
+    "Alain Prost"
+   ],
+   [
+    "Brazilian Grand Prix",
+    "Alain Prost"
+   ],
+   [
+    "European Grand Prix",
+    "Alain Prost"
+   ],
+   [
+    "San Marino Grand Prix",
+    "Alain Prost"
+   ],
+   [
+    "Spanish Grand Prix",
+    "Alain Prost"
+   ],
+   [
+    "Monaco Grand Prix",
+    "Alain Prost"
+   ],
+   [
+    "Canadian Grand Prix",
+    "Alain Prost"
+   ],
+   [
+    "French Grand Prix",
+    "Damon Hill"
+   ],
+   [
+    "British Grand Prix",
+    "Alain Prost"
+   ],
+   [
+    "German Grand Prix",
+    "Alain Prost"
+   ],
+   [
+    "Hungarian Grand Prix",
+    "Alain Prost"
+   ],
+   [
+    "Belgian Grand Prix",
+    "Alain Prost"
+   ],
+   [
+    "Italian Grand Prix",
+    "Alain Prost"
+   ],
+   [
+    "Portuguese Grand Prix",
+    "Damon Hill"
+   ],
+   [
+    "Japanese Grand Prix",
+    "Alain Prost"
+   ]
+  ],
+  "podi": 22,
+  "piloti": {
+   "Alain Prost": 16,
+   "Damon Hill": 16
+  },
+  "posizione": "1",
+  "punti": "168"
+ },
+ "1994": {
+  "anno": 1994,
+  "gare": 16,
+  "vittorie": [
+   [
+    "Spanish Grand Prix",
+    "Damon Hill"
+   ],
+   [
+    "British Grand Prix",
+    "Damon Hill"
+   ],
+   [
+    "Belgian Grand Prix",
+    "Damon Hill"
+   ],
+   [
+    "Italian Grand Prix",
+    "Damon Hill"
+   ],
+   [
+    "Portuguese Grand Prix",
+    "Damon Hill"
+   ],
+   [
+    "Japanese Grand Prix",
+    "Damon Hill"
+   ],
+   [
+    "Australian Grand Prix",
+    "Nigel Mansell"
+   ]
+  ],
+  "pole": [
+   [
+    "Brazilian Grand Prix",
+    "Ayrton Senna"
+   ],
+   [
+    "Pacific Grand Prix",
+    "Ayrton Senna"
+   ],
+   [
+    "San Marino Grand Prix",
+    "Ayrton Senna"
+   ],
+   [
+    "French Grand Prix",
+    "Damon Hill"
+   ],
+   [
+    "British Grand Prix",
+    "Damon Hill"
+   ],
+   [
+    "Australian Grand Prix",
+    "Nigel Mansell"
+   ]
+  ],
+  "podi": 13,
+  "piloti": {
+   "Damon Hill": 16,
+   "Ayrton Senna": 3,
+   "David Coulthard": 8,
+   "Nigel Mansell": 4
+  },
+  "posizione": "1",
+  "punti": "118"
+ },
+ "1996": {
+  "anno": 1996,
+  "gare": 16,
+  "vittorie": [
+   [
+    "Australian Grand Prix",
+    "Damon Hill"
+   ],
+   [
+    "Brazilian Grand Prix",
+    "Damon Hill"
+   ],
+   [
+    "Argentine Grand Prix",
+    "Damon Hill"
+   ],
+   [
+    "European Grand Prix",
+    "Jacques Villeneuve"
+   ],
+   [
+    "San Marino Grand Prix",
+    "Damon Hill"
+   ],
+   [
+    "Canadian Grand Prix",
+    "Damon Hill"
+   ],
+   [
+    "French Grand Prix",
+    "Damon Hill"
+   ],
+   [
+    "British Grand Prix",
+    "Jacques Villeneuve"
+   ],
+   [
+    "German Grand Prix",
+    "Damon Hill"
+   ],
+   [
+    "Hungarian Grand Prix",
+    "Jacques Villeneuve"
+   ],
+   [
+    "Portuguese Grand Prix",
+    "Jacques Villeneuve"
+   ],
+   [
+    "Japanese Grand Prix",
+    "Damon Hill"
+   ]
+  ],
+  "pole": [
+   [
+    "Australian Grand Prix",
+    "Jacques Villeneuve"
+   ],
+   [
+    "Brazilian Grand Prix",
+    "Damon Hill"
+   ],
+   [
+    "Argentine Grand Prix",
+    "Damon Hill"
+   ],
+   [
+    "European Grand Prix",
+    "Damon Hill"
+   ],
+   [
+    "Spanish Grand Prix",
+    "Damon Hill"
+   ],
+   [
+    "Canadian Grand Prix",
+    "Damon Hill"
+   ],
+   [
+    "British Grand Prix",
+    "Damon Hill"
+   ],
+   [
+    "German Grand Prix",
+    "Damon Hill"
+   ],
+   [
+    "Belgian Grand Prix",
+    "Jacques Villeneuve"
+   ],
+   [
+    "Italian Grand Prix",
+    "Damon Hill"
+   ],
+   [
+    "Portuguese Grand Prix",
+    "Damon Hill"
+   ],
+   [
+    "Japanese Grand Prix",
+    "Jacques Villeneuve"
+   ]
+  ],
+  "podi": 21,
+  "piloti": {
+   "Damon Hill": 16,
+   "Jacques Villeneuve": 16
+  },
+  "posizione": "1",
+  "punti": "175"
+ },
+ "1997": {
+  "anno": 1997,
+  "gare": 17,
+  "vittorie": [
+   [
+    "Brazilian Grand Prix",
+    "Jacques Villeneuve"
+   ],
+   [
+    "Argentine Grand Prix",
+    "Jacques Villeneuve"
+   ],
+   [
+    "San Marino Grand Prix",
+    "Heinz-Harald Frentzen"
+   ],
+   [
+    "Spanish Grand Prix",
+    "Jacques Villeneuve"
+   ],
+   [
+    "British Grand Prix",
+    "Jacques Villeneuve"
+   ],
+   [
+    "Hungarian Grand Prix",
+    "Jacques Villeneuve"
+   ],
+   [
+    "Austrian Grand Prix",
+    "Jacques Villeneuve"
+   ],
+   [
+    "Luxembourg Grand Prix",
+    "Jacques Villeneuve"
+   ]
+  ],
+  "pole": [
+   [
+    "Australian Grand Prix",
+    "Jacques Villeneuve"
+   ],
+   [
+    "Brazilian Grand Prix",
+    "Jacques Villeneuve"
+   ],
+   [
+    "Argentine Grand Prix",
+    "Jacques Villeneuve"
+   ],
+   [
+    "San Marino Grand Prix",
+    "Jacques Villeneuve"
+   ],
+   [
+    "Monaco Grand Prix",
+    "Heinz-Harald Frentzen"
+   ],
+   [
+    "Spanish Grand Prix",
+    "Jacques Villeneuve"
+   ],
+   [
+    "British Grand Prix",
+    "Jacques Villeneuve"
+   ],
+   [
+    "Belgian Grand Prix",
+    "Jacques Villeneuve"
+   ],
+   [
+    "Austrian Grand Prix",
+    "Jacques Villeneuve"
+   ],
+   [
+    "Japanese Grand Prix",
+    "Jacques Villeneuve"
+   ],
+   [
+    "European Grand Prix",
+    "Jacques Villeneuve"
+   ]
+  ],
+  "podi": 15,
+  "piloti": {
+   "Heinz-Harald Frentzen": 17,
+   "Jacques Villeneuve": 17
+  },
+  "posizione": "1",
+  "punti": "123"
+ },
+ "2002": {
+  "anno": 2002,
+  "gare": 17,
+  "vittorie": [
+   [
+    "Malaysian Grand Prix",
+    "Ralf Schumacher"
+   ]
+  ],
+  "pole": [
+   [
+    "Brazilian Grand Prix",
+    "Juan Pablo Montoya"
+   ],
+   [
+    "Monaco Grand Prix",
+    "Juan Pablo Montoya"
+   ],
+   [
+    "Canadian Grand Prix",
+    "Juan Pablo Montoya"
+   ],
+   [
+    "European Grand Prix",
+    "Juan Pablo Montoya"
+   ],
+   [
+    "British Grand Prix",
+    "Juan Pablo Montoya"
+   ],
+   [
+    "French Grand Prix",
+    "Juan Pablo Montoya"
+   ],
+   [
+    "Italian Grand Prix",
+    "Juan Pablo Montoya"
+   ]
+  ],
+  "podi": 13,
+  "piloti": {
+   "Juan Pablo Montoya": 17,
+   "Ralf Schumacher": 17
+  },
+  "posizione": "2",
+  "punti": "92"
+ },
+ "2005": {
+  "anno": 2005,
+  "gare": 19,
+  "vittorie": [],
+  "pole": [
+   [
+    "European Grand Prix",
+    "Nick Heidfeld"
+   ]
+  ],
+  "podi": 4,
+  "piloti": {
+   "Mark Webber": 19,
+   "Nick Heidfeld": 14,
+   "Antônio Pizzonia": 5
+  },
+  "posizione": "5",
+  "punti": "66"
+ },
+ "2006": {
+  "anno": 2006,
+  "gare": 18,
+  "vittorie": [],
+  "pole": [],
+  "podi": 0,
+  "piloti": {
+   "Mark Webber": 18,
+   "Nico Rosberg": 18
+  },
+  "posizione": "8",
+  "punti": "11"
+ },
+ "2008": {
+  "anno": 2008,
+  "gare": 18,
+  "vittorie": [],
+  "pole": [],
+  "podi": 2,
+  "piloti": {
+   "Nico Rosberg": 18,
+   "Kazuki Nakajima": 18
+  },
+  "posizione": "8",
+  "punti": "26"
+ },
+ "2010": {
+  "anno": 2010,
+  "gare": 19,
+  "vittorie": [],
+  "pole": [
+   [
+    "Brazilian Grand Prix",
+    "Nico Hülkenberg"
+   ]
+  ],
+  "podi": 0,
+  "piloti": {
+   "Rubens Barrichello": 19,
+   "Nico Hülkenberg": 19
+  },
+  "posizione": "6",
+  "punti": "69"
+ },
+ "2012": {
+  "anno": 2012,
+  "gare": 20,
+  "vittorie": [
+   [
+    "Spanish Grand Prix",
+    "Pastor Maldonado"
+   ]
+  ],
+  "pole": [
+   [
+    "Spanish Grand Prix",
+    "Pastor Maldonado"
+   ]
+  ],
+  "podi": 1,
+  "piloti": {
+   "Pastor Maldonado": 20,
+   "Bruno Senna": 20
+  },
+  "posizione": "8",
+  "punti": "76"
+ },
+ "2013": {
+  "anno": 2013,
+  "gare": 19,
+  "vittorie": [],
+  "pole": [],
+  "podi": 0,
+  "piloti": {
+   "Valtteri Bottas": 19,
+   "Pastor Maldonado": 19
+  },
+  "posizione": "9",
+  "punti": "5"
+ },
+ "2026": {
+  "anno": 2026,
+  "gare": 23,
+  "vittorie": [],
+  "pole": [],
+  "podi": 0,
+  "piloti": {
+   "Alexander Albon": 23,
+   "Carlos Sainz": 23
+  },
+  "posizione": "9",
+  "punti": "16"
+ }
+}

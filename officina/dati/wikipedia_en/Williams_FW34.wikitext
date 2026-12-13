@@ -1,0 +1,176 @@
+{{Short description|Formula One Car for 2012 season}}
+{{Racing car
+| name = Williams FW34
+| image = Pastor Maldonado 2012 Malaysia FP2.jpg
+| caption = [[Pastor Maldonado]] driving the FW34 at the {{F1 GP|2012|Malaysian}}
+| category = [[Formula One]]
+| constructor = [[WilliamsF1|Williams]]|
+| designer = [[Mike Coughlan]] {{smaller|(Technical Director)}}<ref name="new staff">{{cite news|title=Williams appoints new technical staff for 2012 car|url=https://www.f1fanatic.co.uk/2011/06/28/williams-appoints-technical-staff-2012-car/|first=Keith|last=Collantine|work=F1 Fanatic|publisher=Keith Collantine|date=28 June 2011|access-date=3 February 2012}}</ref><br/>[[Ed Wood (engineer)|Ed Wood]] {{smaller|(Chief Designer)}}<br />Clive Cooper {{small|(Head of Design - Composites and Structures)}}<br /> Christopher Brawn {{small|(Head of Design - Suspension, Steering, Breaks)}}<br /> Mark Loasby {{small|(Head of Design - Systems)}}<br>[[Jason Somerville (engineer)|Jason Somerville]] {{smaller|(Head of Aerodynamics)}}
+| predecessor = [[Williams FW33]]
+| successor = [[Williams FW35]]
+| entrants = [[Williams F1|Williams F1 Team]]
+| drivers = 18. {{flagicon|VEN}} [[Pastor Maldonado]]<ref name="MAL & BOT">{{cite news|url=http://www.attwilliams.com/news/view/2028|title=Pastor Maldonado Confirmed for 2012 with Valtteri Bottas as Reserve Driver|work=Williams F1|date=1 December 2011|access-date=1 December 2011|url-status=dead|archive-url=https://web.archive.org/web/20111203214900/http://www.attwilliams.com/news/view/2028|archive-date=3 December 2011}}</ref><br/>19. {{flagicon|BRA}} [[Bruno Senna]]<ref name="Bruno Williams">{{cite news|url=http://www.autosport.com/news/report.php/id/97056|title=Williams confirms Bruno Senna will race for the team in F1 in 2012|work=[[Autosport]]|publisher=[[Haymarket Group|Haymarket Publications]]|last=Elizalde|first=Pablo|date=17 January 2012|access-date=17 January 2012}}</ref>
+| technical_ref = <ref>{{cite web|url=https://www.f1technical.net/f1db/cars/992/williams-fw34|title=Williams FW34 - F1technical.net}}</ref>
+| chassis = Carbon-fibre and honeycomb composite [[monocoque]]
+| front_suspension = Double wishbone, push-rod activated springs and anti-roll bar
+| rear_suspension = Double wishbone, pull-rod activated springs and anti-roll bar
+| length = {{convert|NNNN|mm|in|1|abbr=on}}
+| width = {{convert|NNNN|mm|in|1|abbr=on}}
+| height = {{convert|NNNN|mm|in|1|abbr=on}}
+| track = {{convert|NNNN|mm|in|1|abbr=on}}
+| wheelbase = {{convert|NNNN|mm|in|1|abbr=on}}
+| engine_name = [[Renault RS engine|Renault RS27-2012]]<ref name="Williams Renault">{{cite news|title=Williams to run Renault engines again from 2012|url=http://www.autosport.com/news/report.php/id/92843|first=Matt|last=Beer|work=[[Autosport]]|publisher=[[Haymarket Group|Haymarket Publications]]|date=4 July 2011|access-date=4 July 2011}}</ref>
+| capacity = {{convert|2.4|L|cuin|0|abbr=on}}
+| configuration = V8
+| aspiration = [[naturally aspirated]]
+| engine_position = [[MR layout|mid-mounted]]
+| gearbox_name = [[Williams F1]]
+| gears = seven speed
+| transmission_type = seamless sequential semi-automatic shift plus reverse gear, gear selection electro-hydraulically actuated
+| differential = 
+| power = {{convert|NNN|hp|kW PS|0|abbr=on}}
+| weight = {{convert|640|kg|lb|1|abbr=on}} (with driver)
+| fuel = [[TotalEnergies|Total]]
+| tyres = [[Pirelli]] P Zero (dry), Cinturato (wet)<ref>{{cite news|title=Pirelli tweaks tyre markings for 2012 F1 season|url=http://www.autosport.com/news/report.php/id/97170|first=Jonathan|last=Noble|work=Autosport.com|publisher=[[Haymarket Group|Haymarket Publications]]|date=25 January 2012|access-date=3 February 2012}}</ref><br />[[Rays Engineering|RAYS]] forged magnesium wheels (front and rear): 13"
+| debut = [[2012 Australian Grand Prix]]
+| first_win = [[2012 Spanish Grand Prix]]
+| last_win = 2012 Spanish Grand Prix
+| last_event = [[2012 Brazilian Grand Prix]]
+| races = 20
+| wins = 1
+| poles = 1
+| fastest_laps = 1
+| podiums = 1
+}}
+The '''Williams FW34'''<ref>{{cite news |url=https://www.formula1.com/teams_and_drivers/teams/4/ |title=Williams |publisher=Formula1.com |date=14 December 2011 |access-date=14 December 2011}}</ref> was a [[Formula One]] [[racing car]] designed by [[Williams F1]] for the [[2012 Formula One season]].<ref>{{Cite web |last=Sam |date=2012-05-13 |title=Williams FW34 |url=https://www.racecar-engineering.com/cars/williams-fw34/ |access-date=2025-05-30 |website=Racecar Engineering |language=en-US}}</ref> As of 2026, it is the most recent Williams car to win a race.
+
+== Design ==
+Following their [[2011 Formula One season#Constructors standings|worst season]] in their thirty-year history<ref>{{cite news|title=Williams fall into F1's vicious cycle|url=https://www.f1fanatic.co.uk/2011/12/09/2011-f1-season-review-williams/|first=Keith|last=Collantine|work=F1 Fanatic|publisher=Keith Collantine|date=9 December 2011|access-date=3 February 2012}}</ref>—in which they finished ninth in the World Constructors' Championship with just five points—the team underwent a technical review, employing former [[McLaren]] designer [[Mike Coughlan]] (having served his suspension for his role in the [[2007 Formula One espionage controversy]]) as Chief Designer, and promoting [[Jason Somerville (engineer)|Jason Somerville]] to Head of Aerodynamics.<ref name="new staff" /> 
+
+The FW34 used the [[Renault Sport F1|Renault RS27-2012]] engine;<ref name="Williams Renault" /> the team had previously used Renault engines between [[1989 Formula One season|1989]] and [[1997 Formula One season|1997]]. The car, which was launched on the 7 February 2012, was driven by [[Pastor Maldonado]] and [[Bruno Senna]].
+
+== Racing history ==
+The car proved to be far more competitive than its predecessor from the British team so much so that it allowed Maldonado to contend for the top positions as early as the Australian Grand Prix, where the Venezuelan driver retired on the final lap while running in sixth place. At the [[2012 Spanish Grand Prix|Spanish Grand Prix]], Maldonado drove the FW34 to pole position and converted it to victory the next day. It was Maldonado's first and only Formula One race win, Williams' first race win since [[Juan Pablo Montoya]] won the [[2004 Brazilian Grand Prix]] driving an [[Williams FW26|FW26]], and Williams' most recent race win as of October 2026.
+
+[[File:2012 Canadian Grand Prix Bruno Senna Williams FW34-02.jpg|thumb|left|Senna during the [[2012 Canadian Grand Prix|Canadian Grand Prix]]]]
+
+Despite several strong qualifying performances from Maldonado, his best result for the remainder of the season was just a fifth-place finish at the [[2012 Abu Dhabi Grand Prix|Abu Dhabi Grand Prix]]. Otherwise, Maldonado’s season was hampered by a long series of penalties and accidents, while Senna more consistent than his teammate managed a few further points finishes, albeit at the lower end of the points scoring positions, with a sixth place finish at [[2012 Malaysian Grand Prix|Malaysia]], as his best result.
+
+==Sponsorship and livery==
+Drawing the inspiration from the [[Williams FW19|Rothmans-sponsored FW19]] of 1997, the blue colour on the engine cover was flipped along with other minor changes. [[PDVSA]] was retained for the second year with new sponsorships from Procter & Gamble products ([[Gillette]] and [[Head & Shoulders]]).
+
+==Complete Formula One results==
+([[:Template:F1 driver results legend 2|key]]) (results in '''bold''' indicate pole position; results in ''italics'' indicate fastest lap)
+{| class="wikitable" style="text-align:center; font-size:95%"
+|-
+! Year
+! Entrant
+! Engine
+! Tyres
+! Drivers
+! 1
+! 2
+! 3
+! 4
+! 5
+! 6
+! 7
+! 8
+! 9
+! 10
+! 11
+! 12
+! 13
+! 14
+! 15
+! 16
+! 17
+! 18
+! 19
+! 20
+! Points
+! {{Tooltip|WCC|World Constructors' Championship position}}
+|-
+!rowspan=3| {{F1|2012}}
+|rowspan=3| [[Williams F1]]
+|rowspan=3| [[Renault Sport F1|Renault]] RS27-2012
+|rowspan=3| {{tire|Pirelli}}
+|
+| [[2012 Australian Grand Prix|AUS]]
+| [[2012 Malaysian Grand Prix|MAL]]
+| [[2012 Chinese Grand Prix|CHN]]
+| [[2012 Bahrain Grand Prix|BHR]]
+| [[2012 Spanish Grand Prix|ESP]]
+| [[2012 Monaco Grand Prix|MON]]
+| [[2012 Canadian Grand Prix|CAN]]
+| [[2012 European Grand Prix|EUR]]
+| [[2012 British Grand Prix|GBR]]
+| [[2012 German Grand Prix|GER]]
+| [[2012 Hungarian Grand Prix|HUN]]
+| [[2012 Belgian Grand Prix|BEL]]
+| [[2012 Italian Grand Prix|ITA]]
+| [[2012 Singapore Grand Prix|SIN]]
+| [[2012 Japanese Grand Prix|JPN]]
+| [[2012 Korean Grand Prix|KOR]]
+| [[2012 Indian Grand Prix|IND]]
+| [[2012 Abu Dhabi Grand Prix|ABU]]
+| [[2012 United States Grand Prix|USA]]
+| [[2012 Brazilian Grand Prix|BRA]]
+!rowspan="3"| 76
+!rowspan="3"| 8th
+|-
+| [[Pastor Maldonado]]
+|style="background:#CFCFFF;"| 13{{sup|†}}
+|style="background:#cfcfff;"| 19{{sup|†}}
+|style="background:#DFFFDF;"| 8
+|style="background:#efcfff;"| Ret
+|style="background:#ffffbf;"| '''1'''
+|style="background:#efcfff;"| Ret
+|style="background:#CFCFFF;"| 13
+|style="background:#CFCFFF;"| 12
+|style="background:#CFCFFF;"| 16
+|style="background:#CFCFFF;"| 15
+|style="background:#cfcfff;"| 13
+|style="background:#efcfff;"| Ret
+|style="background:#CFCFFF;"| 11
+|style="background:#efcfff;"| Ret
+|style="background:#DFFFDF;"| 8
+|style="background:#CFCFFF;"| 14
+|style="background:#CFCFFF;"| 16
+|style="background:#DFFFDF;"| 5
+|style="background:#DFFFDF;"| 9
+|style="background:#efcfff;"| Ret
+|-
+| [[Bruno Senna]]
+|style="background:#CFCFFF;"| 16{{sup|†}}
+|style="background:#DFFFDF;"| 6
+|style="background:#DFFFDF;"| 7
+|style="background:#CFCFFF;"| 22{{sup|†}}
+|style="background:#efcfff;"| Ret
+|style="background:#DFFFDF;"| 10
+|style="background:#CFCFFF;"| 17
+|style="background:#DFFFDF;"| 10
+|style="background:#DFFFDF;"| 9
+|style="background:#CFCFFF;"| 17
+|style="background:#DFFFDF;"| 7
+|style="background:#CFCFFF;"| ''12''
+|style="background:#DFFFDF;"| 10
+|style="background:#CFCFFF;"| 18{{sup|†}}
+|style="background:#CFCFFF;"| 14
+|style="background:#CFCFFF;"| 15
+|style="background:#DFFFDF;"| 10
+|style="background:#DFFFDF;"| 8
+|style="background:#DFFFDF;"| 10
+|style="background:#efcfff;"| Ret
+|}
+{{sup|†}} Driver failed to finish the race, but was classified as they had completed greater than 90% of the race distance.
+
+==References==
+{{reflist}}
+
+==External links==
+{{Williams}}
+{{F1 cars 2012}}
+
+{{DEFAULTSORT:Williams Fw34}}
+[[Category:Williams Formula One cars]]

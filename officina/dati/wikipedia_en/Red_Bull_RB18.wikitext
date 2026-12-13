@@ -1,0 +1,221 @@
+{{Short description|2022 Formula One racing car by Red Bull Racing}}
+{{more references|date=July 2022}}
+
+{{Use British English|date=January 2022}}
+{{Use dmy dates|date=July 2022}}{{pp-move-indef|small=yes}}
+{{Racing car
+| name = Red Bull Racing RB18
+| image = FIA F1 Austria 2022 Nr. 1 Verstappen (side 2).jpg
+| image_size = 270px
+| caption = An RB18 driven by [[Max Verstappen]] at the {{F1 GP|2022|Austrian}}
+| category = [[Formula One]]
+| constructor = [[Red Bull Racing]] (chassis)<br>[[Honda Racing Corporation]] (power unit)
+| designer = {{Ubl
+  | [[Adrian Newey]] {{smaller|(Chief Technical Officer)}}
+  | [[Pierre Waché]] {{smaller|(Technical Director)}}
+  | [[Rob Marshall (Formula One)|Rob Marshall]] {{smaller|(Chief Engineering Officer)}}
+  | [[Paul Monaghan (engineer)|Paul Monaghan]] {{smaller|(Chief Engineer, Car Engineering)}}
+  | [[Dan Fallows]] {{smaller|(Chief Engineer, Aerodynamics)}}
+  | [[Guillaume Cattelani]] {{smaller|(Chief Engineer, Technology and Analysis Tools)}}
+  | [[Craig Skinner (engineer)|Craig Skinner]] {{smaller|(Chief Designer)}}
+  | Steve Winstanley {{smaller|(Chief Designer, Composites and Structures)}}
+  | Edward Aveling {{smaller|(Chief Designer, Mechanical and Systems)}}
+  | [[Ben Waterhouse]] {{smaller|(Head of Performance Engineering)}}
+  | [[Enrico Balbo]] {{smaller|(Head of Aerodynamics)}}
+  | Toyoharu Tanabe {{smaller|(Power Unit Technical Director - Honda)}}
+ }}
+| predecessor = [[Red Bull Racing RB16|Red Bull RB16B]]
+| successor = [[Red Bull Racing RB19|Red Bull RB19]]
+| entrants = [[Red Bull Racing|Oracle Red Bull Racing]]
+| technical_ref = 
+| chassis = 
+| front_suspension = Multi-link pull-rod actuated dampers and anti-roll bar
+| rear_suspension = Double wishbone push-rod springs, dampers, and anti-roll bar
+| engine_name = [[Honda V6 hybrid Formula One power unit (2015–2025)|Red Bull RBPTH001]]<hr>{{convert|1.6|L|cuin|0|abbr=on|lk=on}}
+[[Gasoline direct injection|direct injection]] [[V6 engine|V6]] [[Turbocharger|turbocharged]] engine limited to 15,000 [[Revolutions per minute|rpm]] in a [[Rear mid-engine, rear-wheel-drive layout|mid-mounted, rear-wheel drive layout]]
+| capacity = 
+| configuration = 
+| engine_position = 
+| electric_motor = Red Bull Powertrains <hr>[[Kinetic energy recovery system|Kinetic]] and [[Waste heat recovery unit|thermal energy recovery systems]]
+| gearbox_name = 
+| gears = 
+| transmission_type = 
+| differential = 
+| power = 
+| battery = Lithium-ion battery
+| length = 
+| width = 
+| height = 
+| weight = 798&nbsp;kg (1,759 lbs)
+| tyres = {{Ubl
+  | [[Pirelli]] P Zero (Dry)
+  | Pirelli Cinturato (Wet)
+  }}
+| brakes = 
+| drivers = {{ubl|{{0}}1. {{flagicon|NED}} [[Max Verstappen]]|11. {{flagicon|MEX}} [[Sergio Pérez]]}}
+| debut = [[2022 Bahrain Grand Prix]]
+| first_win = [[2022 Saudi Arabian Grand Prix]]
+| last_win = [[2022 Abu Dhabi Grand Prix]]
+| last_event = [[2022 Abu Dhabi Grand Prix]]
+| races = 22
+| wins = 17
+| podiums = 28
+| poles = 8
+| fastest_laps = 8
+| constructors_championships = 1 ({{F1|2022}})
+| drivers_championships = 1 ({{F1|2022}}, [[Max Verstappen]])
+}}
+The '''Red Bull Racing RB18''' is a [[Formula One car]] designed and constructed by [[Red Bull Racing]] which competed in the [[2022 Formula One World Championship]].<ref>{{Citation|title=Introducing the RB18 {{!}} Oracle Red Bull Racing Car Launch 2022|url=https://www.youtube.com/watch?v=UgxplLuex0w|access-date=13 February 2022}}</ref> The RB18 was driven by defending world champion [[Max Verstappen]] and [[Sergio Pérez]]. Verstappen secured his second consecutive Drivers' Championship driving the RB18 and Red Bull secured their fifth Constructors' Championship, their first since [[2013 Formula One World Championship|2013]].<ref>{{Cite web |date=2022-10-09 |title=F1 – Verstappen wins in Japan to seal second world title as Leclerc receives time penalty |url=https://www.fia.com/news/f1-verstappen-wins-japan-seal-second-world-title-leclerc-receives-time-penalty |access-date=2022-10-10 |website=Federation Internationale de l'Automobile |language=en}}</ref> The RB18 is one of [[Adrian Newey]]'s most successful Formula One designs to date, behind its successor, the [[Red Bull Racing RB19|RB19]], and also one of the most dominant Formula One cars ever built.
+
+== Competition and development history ==
+{{Update section|date=October 2024}}
+
+=== Opening rounds ===
+The RB18 made its debut at the [[2022 Bahrain Grand Prix]], with drivers [[Max Verstappen]] (the defending World Champion) and [[Sergio Pérez]] qualifying 2nd and 4th respectively. In the early stages of the race, Verstappen suffered from overheating brakes, and after his second pitstop on lap 46, his steering column broke. On lap 54, Verstappen was forced to retire due to a fuel lock issue, and Pérez spun at turn 1 on the final lap due to the same issue.<ref>{{Cite web|url=https://the-race.com/formula-1/verstappen-had-brake-steering-and-fuel-problems-in-bahrain-gp/|date=20 March 2022|access-date=3 May 2022|title=Verstappen Had Brake, Steering And Fuel Problems in Bahrain GP|website=The Race}}</ref> This marked Red Bull's first double retirement since the [[2020 Austrian Grand Prix]].
+
+At the next race in [[2022 Saudi Arabian Grand Prix|Saudi Arabia]], Pérez took his maiden pole position, with Verstappen qualifying 4th, confused about a "lack of grip".<ref>{{Cite web|url=https://www.motorsport.com/f1/news/verstappen-confused-by-lack-of-grip-in-f1-saudi-arabian-gp-q3-runs/9349436/|date=26 March 2022|access-date=4 May 2022|title=Verstappen confused by lack of grip in F1 Saudi Arabian GP Q3 run|website=motorsport.com}}</ref> On lap 1, Verstappen was able to beat [[Carlos Sainz Jr.]] off the line to take 3rd place, while Pérez led the race from [[Charles Leclerc]]. During the opening stint, Pérez came under pressure from a potential undercut by Leclerc and pitted for the hard tyres. On the same lap, [[Nicholas Latifi]] crashed at the final turn, causing a safety car, allowing Leclerc, Verstappen and Sainz to get a cheap pitstop and gain track position over Pérez. After the restart, Leclerc seemed to be comfortably leading, but a virtual safety car from numerous retirements on lap 37 changed the dynamic of the race.{{Opinion|date=May 2022}} Verstappen's tyres appeared to have warmed up better than Leclerc's, allowing him to close up and attempt to take the lead numerous times. Verstappen took the lead on lap 47, which he would keep to take his and the RB18's first win of the season. Pérez finished the race in 4th, unable to overtake Sainz.
+
+The [[2022 Australian Grand Prix|Australian Grand Prix]] proved to be a tricky affair for Red Bull, with Verstappen qualifying 2nd, 0.3 seconds behind polesitter Leclerc, while Pérez qualified 3rd. At the start, Verstappen squeezed Pérez, causing Pérez to lose a position to [[Lewis Hamilton]] in the Mercedes. Pérez eventually got past Hamilton on lap 9, but both Red Bull drivers began to struggle with graining in their front-left tyres. Verstappen began to rapidly lose time to leader Charles Leclerc, while Pérez started to once again fall into the clutches of Hamilton. Verstappen and Pérez pitted on lap 17 and lap 19 for hard tyres respectively. Pérez was briefly overcut by Lewis Hamilton, but he took advantage of Hamilton's underheated tyres to overtake him into turn 9. A safety car caused by [[Sebastian Vettel]]'s crash allowed [[George Russell (racing driver)|George Russell]] to take a cheap pitstop and jump Pérez. [[Fernando Alonso]] also stayed out on hard tyres, meaning Pérez was in fifth place. Pérez got past Alonso on lap 30 and then overtook Russell on lap 36 to take third. Verstappen suffered a fuel leak on lap 39 while running a comfortable second. This meant Pérez inherited second after Verstappen's retirement, albeit finishing over 20 seconds behind Leclerc.<ref>{{Cite report|url=https://www.formula1.com/en/latest/article.leclerc-dominates-in-australia-as-verstappen-suffers-dnf.7Exhm5kuubqsywFoAe0QAK.html|date=10 April 2022|access-date=14 May 2022|title=Dominant Leclerc beats Perez to Australian GP win as Verstappen retires|website=www.formula1.com}}</ref>
+
+Red Bull brought weight-saving upgrades for the RB18 for the [[2022 Emilia Romagna Grand Prix|Emilia Romagna Grand Prix]].<ref>{{Cite news|website=the-race.com|date=22 April 2022|access-date=15 May 2022|url=https://the-race.com/formula-1/what-upgrades-have-f1-teams-brought-to-imola/|title=What Upgrades Have F1 Teams Brought to Imola?}}</ref> In a rain-affected qualifying session, Verstappen took his first pole position of the season, while Pérez qualified only 7th due to a couple of ill-timed red flags. Verstappen was beaten off the line by Leclerc at the start of the sprint, but through superior tyre management, he got past Leclerc on lap 20 of the sprint to win. Pérez made several crucial overtakes throughout the sprint to recover to 3rd place. At the start of the main race, Pérez overtook Leclerc for 2nd. Pérez held onto his position for the remainder of the race, while Verstappen secured a dominant victory, achieving the second grand slam of his career. This meant Red Bull achieved a 1-2 finish, their first since the 2016 [[2016 Malaysian Grand Prix]].<ref>{{Cite web|title=Facts and Stats: A grand slam first, and Red Bull's maiden double score at Imola|date=24 April 2022|url=https://www.formula1.com/en/latest/article.facts-and-stats-a-grand-slam-first-and-red-bulls-maiden-double-score-at.7nAGUuihqzKZA9PoyCUCf6.html|access-date=16 May 2022|website=www.formula1.com}}</ref>
+[[File:2022 Miami GP - Red Bull RB18 of Sergio Pérez.jpg|left|thumb|Pérez at the Miami Grand Prix]]
+At [[2022 Miami Grand Prix|Miami]], Verstappen's car suffered from overheating and hydraulic issues in free practice, meaning Verstappen was left with little running before qualifying.<ref>{{Cite report|url=https://www.crash.net/f1/news/1002197/1/mate-i-couldn-t-steer-verstappen-radio-complaint-explained|date=7 May 2022|title=Max Verstappen had 'a horrible day' at F1 Miami GP practice – Christian Horner|access-date=18 May 2022|website=www.crash.net}}</ref> Despite this, Verstappen qualified 3rd behind the two Ferraris of Leclerc and Sainz, while Pérez qualified 4th. Verstappen immediately overtook Sainz at the first corner to take 2nd, with Pérez maintaining 4th and putting pressure on Sainz for a podium position. On lap 10, Verstappen overtook Leclerc for the race lead. Pérez experienced a sensor issue on lap 20, losing time to Sainz on the straights. The issue was resolved on the following lap, but reports suggested he lost power as a result.<ref>{{Cite web|title=Red Bull reveals Perez came close to Miami F1 GP retirement|date=10 May 2022|access-date=18 May 2022|url=https://www.autosport.com/f1/news/red-bull-reveals-perez-came-close-to-miami-dnf/10302170/|website=www.autosport.com}}</ref> On lap 41, a late safety car allowed Pérez to pit for fresh medium tyres, potentially offering better grip in the closing stages. Although Pérez constantly put pressure on Sainz on the restart, he was unable to pass him as his car's straight-line speed was compromised by his earlier sensor issue. Verstappen fended off Leclerc to take the victory, while Pérez finished the race in 4th.
+
+=== European and Canadian rounds ===
+Red Bull brought further upgrades to the RB18 in [[2022 Spanish Grand Prix|Spain]], with more weight removed from the chassis.<ref>{{Cite web|title=What upgrades are F1 teams bringing to the 2022 Spanish GP?|url=https://www.total-motorsport.com/what-upgrades-f1-teams-bringing-spanish-gp/|date=19 May 2022|access-date=26 May 2022|website=www.total-motorsport.com}}</ref> Verstappen and Pérez qualified 2nd and 5th respectively, with Verstappen suffering a [[Drag reduction system|DRS]] failure in his final Q3 run.<ref>{{Cite news|title=DRS issues denied Verstappen Spanish GP pole|url=https://www.racetrackmasters.com/2022/05/22/drs-issues-denied-verstappen-spanish-gp-pole/|date=22 May 2022|access-date=26 May 2022|website=www.racetrackmasters.com}}</ref> Pérez overtook Sainz at the start to take 4th. A gust of wind caused Verstappen's car to slide into the gravel at turn 4, costing him positions to Russell and Pérez. Verstappen was soon let past by Pérez to challenge Russell for second, but intermittent DRS issues carried over from qualifying prevented him from overtaking. Verstappen pitted for medium tyres on lap 14, while Pérez stayed out longer to pit for medium tyres on lap 18. Race leader Leclerc retired from the race on lap 27, elevating Verstappen into 2nd behind Russell. Still unable to overtake, Verstappen pitted for soft tyres on lap 29. Pérez overtook Russell for the lead on lap 31, while Verstappen on fresh tyres rapidly closed the gap to both drivers. Pérez and Verstappen pitted for medium tyres on lap 37 and 44 respectively, with Verstappen overcutting Russell to take 2nd place. Verstappen rapidly closed up to Pérez, meaning Pérez yielded the lead to Verstappen following team orders. Pérez would later pit again for soft tyres, with which he used to set the fastest lap of the race. With Verstappen 1st and Pérez 2nd, Red Bull recorded their second 1-2 finish of the season. The result enabled Verstappen and Red Bull to take the lead in both the driver's and the Constructor's championships.<ref>{{Cite news|access-date=26 May 2022|date=24 May 2022|title=Verstappen pulls ahead in the driver's championship following Red Bull 1-2 in Spain|url=https://theboar.org/2022/05/verstappen-pulls-ahead-in-the-drivers-championship-following-red-bull-1-2-in-spain/|website=theboar.org}}</ref>
+
+For much of the weekend in [[2022 Monaco Grand Prix|Monaco]], the Red Bull RB18 was seemingly unable to match the cornering and traction of the [[Ferrari F1-75]].<ref>{{Cite web|title=Red Bull admits gap to Ferrari bigger than expected in Monaco|date=27 May 2022|access-date=1 June 2022|url=https://www.motorsport.com/f1/news/red-bull-admits-gap-to-ferrari-bigger-than-expected-in-monaco/10311872/|website=www.motorsport.com}}</ref> As such, Pérez and Verstappen were only able to qualify on the second row, while Ferrari dominantly locked out the front row. However, rain on race day allowed Red Bull to strike back at Ferrari. As the track surface dried up, Red Bull brought Pérez in for intermediate tyres on lap 17, enabling him to undercut race leader Charles Leclerc. Verstappen pitted on lap 19 for intermediates as well. Pérez and Verstappen pitted on lap 22 for hard tyres, with Pérez overcutting Sainz to take the lead of the race, while Verstappen overcut Leclerc for 3rd. After a red flag caused by [[Mick Schumacher]]'s crash, Pérez and Verstappen switched to medium tyres, with which they held positions to finish 1st and 3rd respectively. It was Pérez's first win of the season, while Red Bull and Verstappen simultaneously extended their leads in both championships.
+
+At the [[2022 Azerbaijan Grand Prix|Azerbaijan Grand Prix]], the RB18 again had an advantage in top-end speed over Ferrari, but Leclerc took his fourth pole in a row ahead of Pérez and Verstappen in second and third respectively, with both drivers complaining about balance over one lap and the lack of a tow down Baku's 1.6km main straight. However, at the start of the Grand Prix, Pérez overtook Leclerc into the first corner to take the lead of the race, with Verstappen remaining third, and Sainz's Ferrari fourth. The running order for the top four remained unchanged until lap 9 when Sainz retired from the race. During the ensuing VSC, Leclerc pitted for new hard tyres, while Pérez and Verstappen stayed out, the latter inheriting second due to Leclerc's stop. When racing resumed, Verstappen began to gain on Pérez, who was struggling with grip after the VSC, and on lap 15, overtook his teammate into turn 1, with the team telling Pérez not to fight back. Verstappen pulled out a three-second lead over his teammate before both made their pitstops, with Pérez pitting for new hards on lap 17, and Verstappen coming in for the same tyre two laps later, allowing Leclerc to retake the lead. However, on lap 20, Leclerc's engine blew, and he was forced to retire for the second time in three races, leaving Red Bull with an easy 1-2 running order. Red Bull instructed both drivers to manage their pace, and both stopped again for new hards on lap 34 during the VSC period caused by Magnussen's retirement. When racing resumed, Pérez set the fastest lap of the race, after which both drivers managed their tyres to the end of the race. Verstappen and Pérez gave Red Bull their third 1-2 finish in five races, with Verstappen and Pérez taking their fifth win and podium of the season respectively. Verstappen extended his lead in the championship to 21 points over Pérez, who had moved into second in the championship, and 34 over Leclerc, while Red Bull extended its lead in the Constructors' Championship to 80 points over nearest rival Ferrari.
+
+In [[2022 Canadian Grand Prix|Canada]], the RB18 took its third pole of the season with Verstappen outqualifying second-placed [[Fernando Alonso]] by .645 seconds in a mixed wet/dry session. Pérez crashed out in Q2, forcing him to start from 13th on the grid. On lap 9, Pérez retired with a reported gearbox issue, bringing out the VSC. Verstappen went on to claim victory after defending against the [[Scuderia Ferrari|Ferrari]] of [[Carlos Sainz Jr.|Carlos Sainz]] in the final stint.<ref>{{Cite report|url=https://www.formula1.com/en/latest/article.verstappen-survives-late-safety-car-to-beat-sainz-to-canadian-gp-victory.MSg7s89K4WtO2gD3UNaNh.html|title=Verstappen survives late Safety Car to beat Sainz to Canadian GP victory|date=19 June 2022|access-date=22 June 2022|website=www.formula1.com}}</ref>
+
+[[File:2022 British Grand Prix (52210444445) (2).jpg|right|thumb|Verstappen at the British Grand Prix]]
+Heading into the [[2022 British Grand Prix|British Grand Prix]], Red Bull upgraded their car by altering the appearance of the engine cover bodywork.<ref>{{Cite news|title=The hidden upgrade Red Bull snuck under the radar at the British GP|url=https://www.autosport.com/f1/news/the-hidden-upgrade-red-bull-snuck-under-the-radar-at-the-british-gp/10332131/|date=3 July 2022|access-date=7 July 2022|website=www.autosport.com}}</ref> In free practice, the Red Bulls appeared to have the advantage over their opposition. However, qualifying took place in wet conditions, erasing the apparent advantage. Verstappen and Pérez qualified 2nd and 4th, with Verstappen being hampered on his final Q3 run by a yellow flag caused by Leclerc spinning. Verstappen took the lead from Sainz at the start, while Pérez dropped back to 6th. Following a collision involving [[Zhou Guanyu|Guanyu Zhou]], [[George Russell (racing driver)|George Russell]] and [[Pierre Gasly]], the race was red-flagged. Race control ruled that the cars would restart in their original grid positions, demoting Verstappen to 2nd and promoting Pérez to 4th at the race restart. Verstappen stayed in 2nd on the restart, while Pérez was forced to pit for damage after colliding with Charles Leclerc. On lap 10, [[Carlos Sainz Jr.|Carlos Sainz]] ran wide at Copse, enabling Verstappen to take the lead. This lead was short-lived, however, as on lap 12, Verstappen picked up floor damage as he ran over debris originating from Pierre Gasly's car, significantly reducing his pace, forcing him to pit.<ref>{{Cite report|url=https://www.formula1.com/en/latest/article.verstappen-reveals-part-of-floor-was-completely-destroyed-by-debris-after.d6CvA4vD6cW9QskPADpst.html|title=Verstappen reveals part of floor was 'completely destroyed' by debris after lowly P7 finish at Silverstone|date=3 July 2022|access-date=7 July 2022|website=www.formula1.com}}</ref> Verstappen emerged from the pitlane in 6th and due to his damage, began to rapidly lose time to the leaders. Verstappen later pitted for hard tyres and emerged 8th, behind Pérez and [[Sebastian Vettel]], and was later passed by [[Esteban Ocon]]. However, Ocon's retirement on lap 42 allowed Verstappen to salvage his race somewhat, as he pitted for fresh softs and emerged in 9th for the safety car restart. Pérez was 4th at the safety car restart, and immediately took 3rd from [[Lewis Hamilton]]. Verstappen overtook [[Kevin Magnussen]] and Sebastian Vettel to take 7th. Pérez finished 2nd after emerging on top in a three-way duel between himself, Hamilton and Leclerc. Verstappen finished the race in 7th, successfully defending against the Haas of [[Mick Schumacher]]. Despite setbacks in the race, Verstappen and Red Bull remained at the top of both championships.
+
+The Red Bull achieved its fourth pole position of the season with Verstappen in [[2022 Austrian Grand Prix|Austria]], edging out [[Charles Leclerc]] by a mere 0.029 seconds. Pérez initially qualified fourth but was later demoted to 13th after stewards determined he exceeded track limits in Q2.<ref>{{Cite news|title=Perez Loses All Q3 Times and Q2 Best After Track Limits Probe |url=https://the-race.com/formula-1/perez-loses-all-q3-times-and-q2-best-after-track-limits-probe/|date=8 Jul 2022|website=the-race.com|access-date=July 14, 2022}}</ref> Verstappen took advantage of the two Ferraris behind him squabbling to take the sprint win, while Pérez was able to recover to 5th. On race day, Verstappen kept the lead from pole, while Pérez spun into the gravel at turn 4 after making contact with [[George Russell (racing driver)|George Russell]], suffering sidepod damage, which eventually forced him to retire from the race. To make matters worse for Red Bull, Verstappen began experiencing significant tyre degradation issues, enabling Leclerc to pressure him for the lead. On lap 12, Leclerc finally found a way past Verstappen, and he began to extend his lead on the following lap. On lap 13, Verstappen attempted the undercut using the hard tyres, emerging 9th, forcing him to scythe his way through traffic. Verstappen eventually passed [[Lewis Hamilton]] for P3 on lap 18. Verstappen re-took the lead after Leclerc pitted on lap 27. However, Leclerc proved to be significantly quicker than Verstappen with fresher tyres, making short work of Verstappen to take the lead on lap 33. Soon, the Ferrari of [[Carlos Sainz Jr.|Carlos Sainz]] also began to pressure Verstappen for 2nd place, but Verstappen pitted on lap 37 to attempt another undercut. When Leclerc pitted on lap 51, Verstappen once again took the lead, but the Ferrari held superior traction, and with a strong exit from turn 4, passed Verstappen for the third time in the race. Carlos Sainz also began pressuring Verstappen before his untimely retirement on lap 58, bringing out the VSC, and enabling Verstappen to make a cheap pitstop for medium tyres. In the closing laps, Leclerc appeared to pick up a throttle issue, allowing Verstappen to reel Leclerc in. However, Verstappen ran out of laps to pass Leclerc, meaning he finished the race in P2. Verstappen and Red Bull maintained their positions at the top of both championships. Pérez was demoted to 3rd in the championship after his retirement and Leclerc's victory.<ref>{{Cite report|url=https://www.eurosport.co.uk/formula-1/austrian-grand-prix/2022/we-were-struggling-max-verstappen-explains-red-bull-difficulties-at-austrian-grand-prix-after-finish_sto9030296/story.shtml|title='We Were Struggling' – Max Verstappen Explains Red Bull Difficulties at Austrian Grand Prix After Finishing in Second|website=www.eurosport.co.uk|date=10 Jul 2022|access-date=14 Jul 2022}}</ref>
+
+Red Bull utilized a low downforce setup at the [[French Grand Prix]], in contrast to Ferrari’s high downforce configuration.<ref>{{Cite web|url=https://the-race.com/formula-1/mark-hughes-key-red-bull-ferrari-contrast-will-decide-french-gp/|website=the-race.com|title=Mark Hughes: Key Red Bull/Ferrari Contrast Will Decide French GP|access-date=2 September 2022|date=24 July 2022}}</ref> This enabled Red Bull to have a significant edge on the straights, but this also cost them time going into each corner. As such, Leclerc took pole by a comfortable 3 tenths (albeit with the help of a tow from his teammate), while Verstappen and Pérez qualified 2nd and 3rd on the grid. As the lights went out, Perez was immediately beaten off the line by [[Lewis Hamilton]], with Verstappen unable to find a way past Leclerc in the opening stint. Pérez began to drop back from Hamilton as the first stint progressed. On lap 15, Verstappen pitted for the hard tyres to attempt an undercut on Leclerc. However, on lap 17, Leclerc’s car spun and crashed into the barriers at turn 11, leading to a safety car period. This promoted Verstappen and Pérez to 1st and 3rd respectively. At the restart, Verstappen easily pulled away from the rest of the field and coasted to victory, but Pérez seemed to struggle with race pace, getting overtaken by Sainz and pressured by [[George Russell (racing driver)|George Russell]]. Pérez moved back to 3rd after Sainz pitted for fresh softs, but he lost the podium after getting outfoxed on a VSC restart by Russell. Verstappen won the race by over 10 seconds from Hamilton, with Pérez fourth, unable to re-pass Russell for 3rd.<ref>{{Cite report|title=Verstappen wins the 2022 French Grand Prix as pole-sitter Leclerc crashes out of the lead|url=https://www.formula1.com/en/latest/article.verstappen-wins-the-2022-french-grand-prix-as-pole-sitter-leclerc-crashes.11eNOAzyvZfPOnRnY3AYuz.html#:~:text=Max%20Verstappen%20won%20the%202022,the%20podium%20at%20Paul%20Ricard.|date=24 Jul 2022|access-date=1 Sep 2022|website=www.formula1.com}}</ref>
+
+At the [[2022 Belgian Grand Prix|Belgian GP]], Verstappen took engine penalties and started 14th. During the race he had a flying first lap, jumping all the way to 8th on his soft compound tyres, while Leclerc (who had also taken engine penalties and started 15th) was up to 10th by the end of lap 1. Following a safety car, the race restarted on lap 5, and Verstappen jumped to seventh at the expense of [[Alex Albon]] and took sixth from [[Daniel Ricciardo]] at the final chicane. Verstappen demonstrated strong pace, overtaking Vettel at the final chicane on lap 6, then [[Fernando Alonso|Alonso]] with DRS on lap 7. Sainz meanwhile held a two-second lead over Pérez. On lap 12, Sainz pitted for fresh rubber, and on the same lap, Verstappen passed Pérez for the lead of the race. Pérez pitted on lap 14 for medium tyres, while Verstappen pitted one lap later for the same tyres. Verstappen emerged from the pits around 4 seconds behind Sainz and quickly reeled him in to take the lead on lap 18. Pérez later passed Sainz for 2nd place on lap 21. With a margin of victory of 17.841s, Verstappen led a resounding Red Bull one-two while Sainz held on for third.<ref>{{Cite web |title=2022 Belgian Grand Prix race report and highlights: Verstappen cruises to Belgian Grand Prix victory from P14 as Pérez completes Red Bull 1-2 {{!}} Formula 1® |url=https://www.formula1.com/en/latest/article.verstappen-cruises-to-belgian-grand-prix-victory-from-p15-as-perez-completes.2J5xxc79o1DGvziQOegt7i.html |access-date=2022-08-29 |website=www.formula1.com |language=en}}</ref>
+
+== Complete Formula One results ==
+{{hidden
+| style = width: 25%;
+| headerstyle = background: #ccccff; font-size: 110%;
+| contentstyle = text-align: center; color: green;
+| header = Key
+| content = {{F1 driver results legend 8}}
+}}
+<div style="overflow-x: auto; margin: 1em 0">
+{| class="wikitable" style="text-align:center; font-size:90%"
+|-
+! rowspan="2" | Year
+! rowspan="2" | Entrant
+! rowspan="2" | Power unit
+! rowspan="2" | Tyres
+! rowspan="2" | Driver name
+! colspan="22" | Grands Prix
+! rowspan="2" | Points
+! rowspan="2" | {{abbr|WCC pos.|World Constructor' Championship position}}
+|-
+![[2022 Bahrain Grand Prix|BHR]]
+![[2022 Saudi Arabian Grand Prix|SAU]]
+![[2022 Australian Grand Prix|AUS]]
+![[2022 Emilia Romagna Grand Prix|EMI]]
+![[2022 Miami Grand Prix|MIA]]
+![[2022 Spanish Grand Prix|ESP]]
+![[2022 Monaco Grand Prix|MON]]
+![[2022 Azerbaijan Grand Prix|AZE]]
+![[2022 Canadian Grand Prix|CAN]]
+![[2022 British Grand Prix|GBR]]
+![[2022 Austrian Grand Prix|AUT]]
+![[2022 French Grand Prix|FRA]]
+![[2022 Hungarian Grand Prix|HUN]]
+![[2022 Belgian Grand Prix|BEL]]
+![[2022 Dutch Grand Prix|NED]]
+![[2022 Italian Grand Prix|ITA]]
+![[2022 Singapore Grand Prix|SIN]]
+![[2022 Japanese Grand Prix|JPN]]
+![[2022 United States Grand Prix|USA]]
+![[2022 Mexico City Grand Prix|MXC]]
+![[2022 São Paulo Grand Prix|SAP]]
+![[2022 Abu Dhabi Grand Prix|ABU]]
+|-
+! rowspan="2" | {{F1|2022}}
+| rowspan="2" | [[Oracle Red Bull Racing]]
+| rowspan="2" | [[Red Bull Powertrains|Red Bull]] RBPTH001
+| rowspan="2" | {{tire|Pirelli}}
+|align=left|{{flagicon|MEX}} [[Sergio Pérez]]
+|{{F1R2022|PER|BHR}}
+|{{F1R2022|PER|SAU}}
+|{{F1R2022|PER|AUS}}
+|{{F1R2022|PER|EMI}}
+|{{F1R2022|PER|MIA}}
+|{{F1R2022|PER|ESP}}
+|{{F1R2022|PER|MON}}
+|{{F1R2022|PER|AZE}}
+|{{F1R2022|PER|CAN}}
+|{{F1R2022|PER|GBR}}
+|{{F1R2022|PER|AUT}}
+|{{F1R2022|PER|FRA}}
+|{{F1R2022|PER|HUN}}
+|{{F1R2022|PER|BEL}}
+|{{F1R2022|PER|NED}}
+|{{F1R2022|PER|ITA}}
+|{{F1R2022|PER|SIN}}
+|{{F1R2022|PER|JPN}}
+|{{F1R2022|PER|USA}}
+|{{F1R2022|PER|MXC}}
+|{{F1R2022|PER|SAP}}
+|{{F1R2022|PER|ABU}}
+!rowspan="2" style="background:#FFFFBF"| 759
+!rowspan="2" style="background:#FFFFBF"| 1st
+|-
+|align=left|{{flagicon|NED}} [[Max Verstappen]]
+|{{F1R2022|VER|BHR}}
+|{{F1R2022|VER|SAU}}
+|{{F1R2022|VER|AUS}}
+|{{F1R2022|VER|EMI}}
+|{{F1R2022|VER|MIA}}
+|{{F1R2022|VER|ESP}}
+|{{F1R2022|VER|MON}}
+|{{F1R2022|VER|AZE}}
+|{{F1R2022|VER|CAN}}
+|{{F1R2022|VER|GBR}}
+|{{F1R2022|VER|AUT}}
+|{{F1R2022|VER|FRA}}
+|{{F1R2022|VER|HUN}}
+|{{F1R2022|VER|BEL}}
+|{{F1R2022|VER|NED}}
+|{{F1R2022|VER|ITA}}
+|{{F1R2022|VER|SIN}}
+|{{F1R2022|VER|JPN}}
+|{{F1R2022|VER|USA}}
+|{{F1R2022|VER|MXC}}
+|{{F1R2022|VER|SAP}}
+|{{F1R2022|VER|ABU}}
+|-
+! colspan="29" | Reference:<ref name="Team">{{Cite web|url=https://www.formula1.com/en/results.html/2022/team.html|title=2022 Constructor Standings|website=Formula1.com|date=20 March 2022|accessdate=21 March 2022}}</ref><ref name="Car">{{Cite web|url=https://www.statsf1.com/en/red-bull-rb18.aspx|title=Red Bull RB18|website=StatsF1|date=20 March 2022|accessdate=23 March 2022}}</ref>
+|}
+</div>
+† – Driver failed to finish the race, but was classified as they had completed over 90% of the winner's race distance.
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{official website|https://www.redbullracing.com/int-en/}}
+
+{{s-start}}
+{{s-ach|aw}}
+{{succession box | before = [[Red Bull Racing RB16B]] | title = [[Autosport]]<br />Racing Car of the Year | after = [[Red Bull Racing RB19]]}}
+{{s-end}}
+
+{{F1 cars 2022}}
+{{Red Bull Racing}}
+
+{{DEFAULTSORT:Red Bull RB18}}
+[[Category:2022 Formula One season cars]]
+[[Category:Red Bull Formula One cars]]
+[[Category:Formula One championship–winning cars]]

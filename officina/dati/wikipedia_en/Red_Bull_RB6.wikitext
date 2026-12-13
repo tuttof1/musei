@@ -1,0 +1,217 @@
+{{Use mdy dates|date=October 2023}}
+{{short description|Formula One motor racing car}}
+{{Racing car
+| name     = Red Bull RB6
+| image = Vettel Bahrain 2010 (cropped).jpg
+| image_size = 260px
+|caption     = [[Sebastian Vettel]] driving the RB6 in the practice session of [[2010 Bahrain Grand Prix|Bahrain Grand Prix]].
+| category = [[Formula One]]
+| constructor  = [[Red Bull Racing|Red Bull]]
+| designer  = [[Adrian Newey]] {{smaller|(Chief Technical Officer)}}<br>[[Rob Marshall (Formula One)|Rob Marshall]] {{smaller|(Chief Designer)}}<ref name="Red Bull RB6 Autosport">{{cite magazine|last=Hughes|first=Mark|author-link=Mark Hughes (journalist)|date=February 11, 2010|title=Red Bull RB6|magazine=[[Autosport]]|volume=199|issue=6|pages=26–29}}</ref><br /> Steve Winstanley {{smaller|(Deputy Chief Designer, Composites and Structures)}}<br /> [[David Worner]] {{smaller|(Deputy Chief Designer, Mechanics and Suspension)}}<br />[[Mark Ellis (Formula One)|Mark Ellis]] {{smaller|(Chief Engineer, Performance)}}<br /> [[Andrew Green (Formula One)|Andrew Green]] {{smaller|(Head of R&D)}}<br /> [[Giles Wood]] {{smaller|(Chief Engineer, Simulation and Analysis)}} <br>[[Peter Prodromou]] {{smaller|(Chief Engineer, Aerodynamics)}}<ref name="Red Bull RB6 Autosport"/><br /> [[Dan Fallows]] {{smaller|(Chief Aerodynamicist)}}
+| predecessor = [[Red Bull RB5]]
+| successor = [[Red Bull RB7]]
+| entrants =  [[Red Bull Racing]]
+| drivers = 5. {{flagicon|GER}} [[Sebastian Vettel]] <br/>6. {{flagicon|AUS}} [[Mark Webber (racing driver)|Mark Webber]] 
+| technical_ref  =<ref>{{cite web|title=RB6|url=http://www.redbullracing.com/Car/RB5/|work=[[Red Bull Racing]]|publisher=[[Red Bull]]|access-date=February 10, 2010|url-status=dead|archive-url=https://web.archive.org/web/20100206154457/http://www.redbullracing.com/Car/RB5/|archive-date=February 6, 2010}}</ref>
+| chassis = carbon-fibre and honeycomb composite [[monocoque]], designed and built in-house, carrying  engine as fully stressed member
+| front_suspension = Aluminium alloy uprights, carbon-composite double [[Double wishbone suspension|wishbones]] with springs and anti-roll bar, push rod-actuated [[Multimatic]] dampers
+| rear_suspension = ''as front'', except pull rod-actuated rear dampers
+| engine_name = [[Renault F1|Renault]] RS27-2010
+| capacity  = {{convert|2400|cc|cuin|1|abbr=on}}
+| configuration = 90° [[V8 engine|V8]], limited to 18,000 RPM
+| aspiration = [[naturally aspirated]]
+| engine_position = [[MR layout|mid-mounted]]
+| power = >750 hp @ 18,000 rpm<ref>{{cite web | url=https://www.redbullracing.com/int-en/cars/rb6/ | title=The Cars }}</ref>
+| gearbox_name =
+| gears = Seven-speed semi-automatic gearbox with reverse gear
+| transmission_type = Hydraulic system for power shift and clutch operation
+| differential =
+| weight = {{convert|620|kg|lb|0|abbr=on}} {{smaller|(including driver)}}
+| fuel = [[TotalEnergies|Total]]
+| tyres = [[Bridgestone]] Potenza<br />OZ Wheels (front and rear): 13"
+| debut = [[2010 Bahrain Grand Prix]]
+|first_win=[[2010 Malaysian Grand Prix]]
+|last_win=[[2010 Abu Dhabi Grand Prix]]
+|last_event=2010 Abu Dhabi Grand Prix
+| races = 19
+| wins = 9
+| poles = 15
+| fastest_laps = 6
+| podiums = 20
+| constructors_championships = 1 ({{F1|2010}})
+| drivers_championships = 1 ({{F1|2010}}, [[Sebastian Vettel]])
+
+}}
+
+The '''Red Bull RB6''' is a [[Formula One]] [[motor racing]] car designed by [[Red Bull Racing]] for the {{f1|2010}} campaign. It was driven by {{F1|2010}} World Champion [[Sebastian Vettel]] and [[Mark Webber (racing driver)|Mark Webber]] and was launched on February 10 at [[Circuito de Jerez|Jerez]].<ref>{{cite news|title=Red Bull unveils its new RB6|url=http://www.autosport.com/news/report.php/id/81366|first=Jonathan|last=Noble|work=autosport.com|publisher=[[Haymarket Group|Haymarket Publications]]|date=February 10, 2010|access-date=February 10, 2010}}</ref>
+
+Vettel, who (since joining [[Scuderia Toro Rosso]]) had made it a habit to give his racing cars names, named his RB6 "Luscious Liz".<ref>{{cite news|url=http://motorsport.com/news/article.asp?ID=359680&FS=F1|archive-url=https://archive.today/20120718021637/http://motorsport.com/news/article.asp?ID=359680&FS=F1|url-status=dead|archive-date=July 18, 2012|title=Vettel names 2010 car 'Luscious Liz'|work=motorsport.com|publisher=GMM|date=March 8, 2010|access-date=March 10, 2010}}</ref> However, after unspecified minor damage was found on this chassis after the Monaco Grand Prix, the team gave Vettel a new chassis, which he then named "Randy Mandy."<ref>{{cite news|url=https://www.motorsport.com/f1/news/vettel-names-new-chassis-randy-mandy/|work=motorsport.com|publisher=GMM|title=Vettel names new chassis 'Randy Mandy'|access-date=December 5, 2017|archive-date=December 6, 2017|archive-url=https://web.archive.org/web/20171206135913/https://www.motorsport.com/f1/news/vettel-names-new-chassis-randy-mandy/|url-status=dead}}</ref>
+
+Known as RB6-03, Webber revealed in 2019 to ''V8 Sleuth'' in Australia that he had acquired "Luscious Liz" as part of his contract. He revealed the car won the [[2010 Malaysian Grand Prix|Malaysian Grand Prix]] with Vettel, and he himself had won the [[2010 British Grand Prix|British]] and [[2010 Hungarian Grand Prix|Hungarian]] Grands Prix with the car. It was additionally responsible for the [[2010 Belgian Grand Prix|Belgian Grand Prix]] pole position.<ref>{{cite news|url=https://www.v8sleuth.com.au/podcast-why-webber-owns-one-of-vettels-f1-cars/?fbclid=IwQ0xDSwLsXYVleHRuA2FlbQIxMQABHhkdvqXo9yjy0i-hbyHHBrTslH_l_Y-lag7tWYy4SxCl0wGWYOO7mSLZyHuZ_aem_CNgC3HPG_HHHxlb-hA7HvA|work=v8sleuth.com.au|publisher=V8 Sleuth|title=Why Mark Webber owns one of Vettel's F1 cars|access-date=July 22, 2025}}</ref>
+
+The car claimed the first of four consecutive World Constructors' Championships for Red Bull Racing, and in the hands of Sebastian Vettel, took the first World Drivers' Championship of his career at the [[2010 Abu Dhabi Grand Prix|last round]] of the season. In qualifying, the RB6 was a consistent pace setter, setting the fastest time in 15 out of the 19 rounds. Red Bull's chief technical officer [[Adrian Newey]] later went on to claim that the car was "probably the car with the most downforce in the history of F1".<ref>{{cite web|last=Collantine|first=Keith|title=Weight would have disadvantaged Webber – Newey|url=http://www.f1fanatic.co.uk/2014/03/11/weight-webber-disadvantage-2014-newey/|work=F1 Fanatic.co.uk|date=March 11, 2014|access-date=March 11, 2014}}</ref>
+
+In 2014, before his [[2014 Abu Dhabi Grand Prix|final race]] with Red Bull, Vettel stated that the RB6 was his favourite Formula One car to drive in his career to date.<ref>{{cite web|url=http://www.crash.net/f1/news/210980/1/f1-vettel-set-for-red-bull-swansong.html|title=F1 Abu Dhabi Grand Prix: Vettel set for Red Bull swansong|date=November 15, 2014|access-date=November 15, 2014}}</ref>
+
+The Red Bull RB6 was the last customer-engined Formula One car to win the constructors' title,{{Cn|date=October 2023}} due to a presence of [[Renault F1|Renault]] full-factory team until the [[Mercedes-AMG High Performance Powertrains|Mercedes]]-powered [[McLaren MCL38]] in {{F1|2024}}. From 2011 to 2015, [[Red Bull Racing]] was officially promoted to [[Renault F1|Renault]] full-works partnership independent team. The Red Bull RB6 was also the first Renault-powered car outside Enstone-based full-works team to win the constructors' title since the [[Williams FW19]] in {{F1|1997}}.
+
+==Racing history==
+[[File:Sebastian Vettel won 2010 Malaysian GP.jpg|thumb|left|Vettel achieved the RB6's first win at the {{f1 gp|2010|Malaysian}}, having started on pole at the first two Grands Prix in [[2010 Bahrain Grand Prix|Bahrain]] and [[2010 Australian Grand Prix|Australia]].]]
+
+During qualifying for the Bahrain Grand Prix, Vettel set the fastest times in Q2 and Q3 clinching pole by just over a tenth of second from Ferrari's [[Felipe Massa]]. From the lights Vettel led until lap 33 when the car had what was at first thought to be a broken exhaust but was later revealed to be a spark plug problem which reduced the power and straight line speed.<ref>{{cite news|url=http://f1.gpupdate.net/en/formula-1-news/230185/vettel-problem-confirmed-as-spark-plug/|title=Vettel problem confirmed as spark plug|work=gpupdate.net|publisher=GPUpdate|date=March 15, 2010|access-date=March 26, 2010}}</ref> Over the remaining laps of the race Vettel dropped down to fourth behind both Ferraris and [[Lewis Hamilton]] where he would finish the race. Webber finished 8th.
+
+Vettel achieved his second consecutive pole position in [[2010 Australian Grand Prix|Australia]], while Webber qualified in second position. Technical problems plagued Vettel for a second consecutive race when a loose wheel nut ended his challenge while leading. Webber had to stay on track longer as Vettel pitted for dry tyres, and finished in ninth position after a late-race incident with [[Lewis Hamilton]]. In [[2010 Malaysian Grand Prix|Malaysia]] the Red Bull drivers scored a dominant 1-2 finish, with Vettel winning. In [[2010 Chinese Grand Prix|China]] both cars started from the front row of the starting grid, but rain affected the race and they finished down the order in sixth and eighth positions. In [[2010 Spanish Grand Prix|Spain]], Webber took pole position and won the race with teammate Vettel finishing third after a major brake problem in the last 8 laps. In [[2010 Monaco Grand Prix|Monte Carlo]] Webber again took pole position and dominated the race. Sebastian Vettel passed Robert Kubica's Renault on lap one and remained in second position for the remainder of the race distance, completing Red Bull's second 1-2 of the season. 
+
+In [[2010 Turkish Grand Prix|Turkey]], Webber claimed pole for the third straight time in qualifying, while Vettel managed third, behind [[Lewis Hamilton]]. In the race, Vettel managed to overtake Hamilton during the pit stops to run in second place for much of the race. Webber and Vettel were on course for Red Bull's third 1-2 of the 2010 season, until lap 40 when Vettel and Webber collided with each other as a result of an attempted overtake by Vettel. The crash forced Vettel out of the race and put an end to Webber's chance of victory. The race ended in a [[McLaren]] 1–2 instead of a Red Bull 1–2, with Hamilton winning and [[Jenson Button]] coming in second. Webber eventually finished in third place. Webber managed to hold on to first place in the Drivers' Championship, with a five-point lead over second placed Button. Vettel however slipped to fifth place. Red Bull also surrendered first place in the Constructors' Championship to McLaren, albeit being behind by only one point. 
+
+In [[2010 Canadian Grand Prix|Canada]], both Red Bulls suffered from a lack of straight line speed and finished only 4th and 5th.  With McLaren scoring a second consecutive 1-2 finish, the team dropped to 22 points behind in the constructors' table. 
+
+In [[2010 European Grand Prix|Valencia]], the team bounced back, as Vettel won his first race since Malaysia while Webber had a spectacular accident colliding with [[Heikki Kovalainen]] and flipping over at {{convert|190|mph|km/h|abbr=on}} and hitting an advertising board, miraculously escaping unhurt from the incident.
+
+At [[2010 British Grand Prix|Silverstone]], an inter-team feud broke out after Red Bull brought two updated front wings to the race. After one was broken when it became detached from Vettel's car in the third free practice session, Vettel was given the second wing for qualifying based upon championship positions and practice pace, which left team-mate Webber frustrated.<ref>{{cite news|url=http://www.autosport.com/news/report.php/id/85160|first1=Matt|last1=Beer|first2=Jonathan|last2=Noble|title=Webber unhappy with wing situation|work=autosport.com|publisher=[[Haymarket Group|Haymarket Publications]]|date=July 10, 2010|access-date=July 15, 2010}}</ref> With the new wing, Vettel qualified on pole with Webber recording the second-fastest time in the session. During the race, however, Webber made a better start than his team-mate and overhauled Vettel into the first corner, while Vettel suffered a puncture due to contact with the front wing endplate of Lewis Hamilton's McLaren, which dropped him to the tail of the field. He would recover to seventh place, while Webber went on to take his third victory of the season. On the slow-down lap, Webber, still angry at the situation, told his team over the radio that his victory was "not bad for a number two driver", and in the post-race press conference, he stated that he would not have signed a contract extension with the team - having signed a contract extension for 2011 in the preceding month - had he believed he was going to be treated unfavourably to Vettel.<ref>{{cite news|url=http://www.autosport.com/news/report.php/id/85217|first1=Pablo|last1=Elizalde|first2=Jonathan|last2=Noble|title=Webber still seething over wing decision|work=autosport.com|publisher=[[Haymarket Group|Haymarket Publications]]|date=July 11, 2010|access-date=July 15, 2010}}</ref>
+
+Vettel took poles in [[2010 German Grand Prix|Germany]] and [[2010 Hungarian Grand Prix|Hungary]] but failed to win either race, taking third places in both races. Webber suffered a problem with a lack of oil in the engine of his car, and finished sixth at [[Hockenheimring|Hockenheim]]. At the [[Hungaroring]], the Red Bull cars were the pacesetters, and Webber won the race after capitalising on a drive-through penalty for Vettel, for falling over ten lengths behind Webber during a safety car period. With victory, Webber returned to the top of the championship, whilst Red Bull retook the lead in the Constructors' Championship. 
+
+In [[2010 Belgian Grand Prix|Belgium]], Webber took pole while Vettel qualified fourth. In the race, Webber finished second behind Hamilton, while Vettel lost control of his car trying to pass [[Jenson Button]] into the Bus Stop chicane, damaging his front wing and ending Button's race by damaging his car's radiators. Vettel immediately pitted for a new front wing and appeared to be threatening to regain a points-scoring position before he sustained a puncture to his right-rear tyre after clipping Vitantonio Liuzzi's front wing during an attempted overtake; Vettel eventually finished a lap down in 15th, dropping him down the order in the drivers' standings.
+
+At [[2010 Italian Grand Prix|Monza]], Webber qualified fourth and Vettel sixth. Both got poor starts however and Webber recovered to sixth and with a clever strategy Vettel finished fourth. Webber retook the championship lead after Hamilton retired. In [[2010 Singapore Grand Prix|Singapore]], Vettel dominated practice; in qualifying he qualified second after a few minor errors cost him pole. In the race he put intense pressure on Alonso and finished just two tenths of a second behind. Webber used a different strategy and moved through the field; he got past the McLarens and despite colliding with Hamilton midway through the race, hung on to finish behind his team-mate in third.
+
+[[File:Sebastian Vettel 2010 Japan Race.jpg|thumb|right|Vettel leads Webber at the Japanese Grand Prix.]]
+
+In [[2010 Japanese Grand Prix|Japan]], Red Bull dominated the weekend, finishing 1-2 in every session of the weekend except the rain-disrupted Saturday practice session. Vettel claimed pole position in Sunday qualifying – delayed from Saturday due to rain – and Webber claimed the remaining front-row slot to make it the seventh all-Red Bull front row of the season. Vettel led away from pole in the race, whilst Webber lost out to Robert Kubica at the start and ran third during the early safety car period. He regained second place upon the retirement of Kubica early in the race, and from this point onwards there was never a threat of Red Bull not finishing 1-2. After Vettel and Webber's respective tyre stops, they were running second and third behind Jenson Button, who was on a contrary strategy and had not pitted with the rest of the field. So sure were the Red Bulls of victory that they contented themselves with running behind Button, until he pitted late in the race and they resumed their one-two lead. As in 2009, Vettel had claimed pole position and won the race, and looked set to claim the fastest lap as well - however, this was denied him by Webber, who set the fastest lap on the last lap just as in the previous year's race.
+ 
+[[File:Mark Webber - Red Bull RB6 - 2010 Korean Grand Prix.jpeg|right|thumb|Webber during the Korean Grand Prix. The race resulted in his loss of the championship lead to Alonso and Red Bull's only double DNF that year.]]
+
+In [[2010 Korean Grand Prix|Korea]], Red Bull again dominated qualifying by locking out the front row and looked set to clinch the constructors' championship with two races to spare.  However, in a dramatic rain-soaked race, neither car ended up finishing, with Webber crashing early on in the race and taking out [[Nico Rosberg]]'s [[Mercedes-Benz in Formula One|Mercedes]] and Vettel suffering an engine failure whilst leading with ten laps to go.  Webber thus lost the lead of the drivers' championship, and Vettel's chances took a major blow.  However, both drivers remained optimistic that they could get the job done heading into the final two races of the championship.
+
+In [[2010 Brazilian Grand Prix|Brazil]], Vettel took the race victory from second on the grid with Mark Webber finishing second, which secured the team the Constructors' Championship. In [[2010 Abu Dhabi Grand Prix|Abu Dhabi]], Vettel clinched his maiden drivers' world title by winning the race from pole position, as erstwhile championship rival and team-mate Webber finished eighth, himself finishing just behind another title rival, [[Scuderia Ferrari|Ferrari's]] [[Fernando Alonso]].
+
+==Sponsorship and livery==
+The RB6 was painted primarily in dark blue, yellow, and red. The sponsors Bridgestone, LG, Pepe Jeans, Rauch, Red Bull, Renault, and Total were featured on the vehicle.
+
+At the British and German Grands Prix, the Amazing Thailand logo could be seen on the sides of the cars. At the Japanese Grand Prix, the sponsor [[7-Eleven]] appeared on the endplate of the car's [[Bargeboard (aerodynamics)|bargeboards]].
+
+At the Brazilian Grand Prix, the Brazilian telecommunications company [[Sky Brazil|Sky]] logo could be seen on the [[Bargeboard (aerodynamics)|bargeboard]] of the cars.
+
+==Other==
+The car appears in the video game [[F1 2010 (video game)|''F1 2010'']] as one of the cars of the 2010 season. In June 2017, [[Codemasters]] announced that the car will reappear in [[F1 2017 (video game)|''F1 2017'']] as a classic car. In July 2018, it was announced that it would reappear as one of the classic cars in [[F1 2018 (video game)|''F1 2018'']]. It also appeared in ''[[F1 2019 (video game)|F1 2019]]'' and ''[[F1 2020 (video game)|F1 2020]]'' as a classic car.
+
+==Complete Formula One results==
+([[:Template:F1 driver results legend 2|key]]) (results in '''bold''' indicate pole position; results in ''italics'' indicate fastest lap)
+{| class="wikitable" style="text-align:center; font-size:95%"
+|-
+! Year
+! Entrant
+! Engine
+! Tyres
+! Drivers
+! 1
+! 2
+! 3
+! 4
+! 5
+! 6
+! 7
+! 8
+! 9
+! 10
+! 11
+! 12
+! 13
+! 14
+! 15
+! 16
+! 17
+! 18
+! 19
+! Points
+! WCC
+|-
+!rowspan=3| {{F1|2010}}
+|rowspan=3| [[Red Bull Racing]]
+|rowspan=3| [[Renault F1|Renault]] ''RS27'' [[V8 engine|V8]]
+|rowspan=3| {{tire|Bridgestone}}
+|
+| [[2010 Bahrain Grand Prix|BHR]]
+| [[2010 Australian Grand Prix|AUS]]
+| [[2010 Malaysian Grand Prix|MAL]]
+| [[2010 Chinese Grand Prix|CHN]]
+| [[2010 Spanish Grand Prix|ESP]]
+| [[2010 Monaco Grand Prix|MON]]
+| [[2010 Turkish Grand Prix|TUR]]
+| [[2010 Canadian Grand Prix|CAN]]
+| [[2010 European Grand Prix|EUR]]
+| [[2010 British Grand Prix|GBR]]
+| [[2010 German Grand Prix|GER]]
+| [[2010 Hungarian Grand Prix|HUN]]
+| [[2010 Belgian Grand Prix|BEL]]
+| [[2010 Italian Grand Prix|ITA]]
+| [[2010 Singapore Grand Prix|SIN]]
+| [[2010 Japanese Grand Prix|JPN]]
+| [[2010 Korean Grand Prix|KOR]]
+| [[2010 Brazilian Grand Prix|BRA]]
+| [[2010 Abu Dhabi Grand Prix|ABU]]
+|rowspan=3 style="background:#ffffbf;"| '''498'''
+|rowspan=3 style="background:#ffffbf;"| '''1st'''
+|-
+| {{flagicon|GER}} [[Sebastian Vettel]]
+|style="background:#dfffdf;"| '''4'''
+|style="background:#efcfff;"| '''Ret'''
+|style="background:#ffffbf;"| 1
+|style="background:#dfffdf;"| '''6'''
+|style="background:#ffdf9f;"| 3
+|style="background:#dfdfdf;"| ''2''
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 4
+|style="background:#ffffbf;"| '''1'''
+|style="background:#dfffdf;"| '''7'''
+|style="background:#ffdf9f;"| '''''3'''''
+|style="background:#ffdf9f;"| '''''3'''''
+|style="background:#cfcfff;"| 15
+|style="background:#dfffdf;"| 4
+|style="background:#dfdfdf;"| 2
+|style="background:#ffffbf;"| '''1''' 
+|style="background:#efcfff;"| '''Ret'''
+|style="background:#ffffbf;"| 1
+|style="background:#ffffbf;"| '''1'''
+|-
+| {{flagicon|AUS}} [[Mark Webber (racing driver)|Mark Webber]]
+|style="background:#dfffdf;"| 8
+|style="background:#dfffdf;"| ''9''
+|style="background:#dfdfdf;"| '''''2'''''
+|style="background:#dfffdf;"| 8
+|style="background:#ffffbf;"| '''1'''
+|style="background:#ffffbf;"| '''1'''
+|style="background:#ffdf9f;"| '''3'''
+|style="background:#dfffdf;"| 5
+|style="background:#efcfff;"| Ret
+|style="background:#ffffbf;"| 1
+|style="background:#dfffdf;"| 6
+|style="background:#ffffbf;"| 1
+|style="background:#dfdfdf;"| '''2'''
+|style="background:#dfffdf;"| 6
+|style="background:#ffdf9f;"| 3
+|style="background:#dfdfdf;"| ''2''
+|style="background:#efcfff;"| Ret
+|style="background:#dfdfdf;"| 2
+|style="background:#dfffdf;"| 8
+|}
+
+==References==
+{{Reflist}}
+
+==External links==
+{{commons category}}
+
+{{s-start}}
+{{s-ach|aw}}
+{{succession box | before = [[Brawn BGP 001]] | title = [[Autosport]]<br />Racing Car Of The Year | after = [[Red Bull RB7]] | years = 2010}}
+{{s-end}}
+
+{{RBR}}
+{{F1 cars 2010}}
+{{Red Bull}}
+
+{{DEFAULTSORT:Red Bull RB06}}
+[[Category:Red Bull Formula One cars]]
+[[Category:Formula One championship–winning cars]]

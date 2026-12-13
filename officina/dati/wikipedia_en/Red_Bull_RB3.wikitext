@@ -1,0 +1,169 @@
+{{Short description|Racing automobile}}
+{{redirect|RB3|the 2010 video game|Rock Band 3}}
+{{Racing car |
+  name             = Red Bull RB3 |
+  image            = [[File:Mark Webber 2007 Malaysia (cropped).jpg|260px]] |caption=Mark Webber driving the RB3 at the [[2007 Malaysian Grand Prix]]|
+  category         = [[Formula One]] |
+  constructor      = [[Red Bull Racing|Red Bull]] |
+  designer         = [[Adrian Newey]] {{smaller|(Chief Technical Officer)}} <br />[[Mark Smith (racing engineer)|Mark Smith]] {{smaller|(Technical Director)}}<br />[[Rob Marshall (Formula One)|Rob Marshall]] {{smaller|(Chief Designer)}}<br /> [[Andrew Green (Formula One)|Andrew Green]] {{smaller|(Head of R&D)}}<br />[[Peter Prodromou]] {{smaller|(Head of Aerodynamics)}}<br/>[[Dan Fallows]] {{smaller|(Chief Aerodynamicist)}}|
+  predecessor      = [[Red Bull RB2|RB2]] |
+  successor        = [[Red Bull RB4|RB4]] |
+  entrants         = [[Red Bull Racing]] |
+  drivers          = 14. {{flagicon|UK}} [[David Coulthard]] <br /> 15. {{flagicon|Australia}} [[Mark Webber (racing driver)|Mark Webber]] |
+  chassis          = [[Carbon fiber|Carbon-fibre]] and honeycomb [[composite materials|composite]] [[monocoque]] |
+  front_suspension = [[Suspension keel|Twin-keel]] [[Double wishbone suspension|double wishbone]], [[Push-rod suspension|pushrod]] activated [[torsion bar]] springing.|
+  rear_suspension  = [[Double wishbone suspension|Double wishbone]], [[Push-rod suspension|pushrod]] activated [[torsion bar]] springing.|
+  engine_name      = [[Renault F1|Renault]] ''RS27'' |
+  capacity         = 2.4 L |
+  configuration    = [[V8 engine|V8]], |
+  aspiration       = [[naturally aspirated]], |
+  engine_position  = [[mid-engine]], [[longitudinal engine|longitudinally-mounted]] |
+  power            = >750 hp @ 19,000 rpm<ref>{{cite web | url=https://www.redbullracing.com/int-en/cars/rb3/ | title=The Cars }}</ref> |
+  gearbox_name     =  [[Red Bull Technology]] |
+  gears            =  7-speed|
+  transmission_type =  hydraulic power-shift|
+  differential     =  |
+  fuel             = [[Elf Aquitaine|Elf]] |
+  tyres            = [[Bridgestone]] |
+  debut            = [[2007 Australian Grand Prix]] |last_event=[[2007 Brazilian Grand Prix]]|
+  races            = 17|
+  wins             = 0|
+  podiums          = 1|
+  constructors_championships = 0|
+  drivers_championships = 0|
+  poles            = 0|
+  fastest_laps     = 0|
+}}
+The '''Red Bull Racing RB3''' is a [[Formula One]] racing car produced by [[Red Bull Racing]] for the [[2007 Formula One season|2007 season]]. It was the team's first [[Adrian Newey]]-designed car and used customer [[Renault F1|Renault]] RS27 engines, after the team's contract with [[Ferrari]] was transferred to the Toro Rosso team.
+
+This was the first non-Enstone based [[Formula One car]] to use full works [[Renault F1|Renault]] engines since the [[Williams FW19]] in 1997.
+
+==Controversy==
+[[Image:RBR garage 2007.jpg|thumb|250px|left|The RB3 of [[David Coulthard]] in the garage at the [[2007 United States Grand Prix]]]]
+Controversy surrounded the Red Bull and Toro Rosso teams during the 2007 launch season as a row over customer cars erupted. Both [[WilliamsF1|Williams]] and [[Spyker F1|Spyker]] claimed that the cars of the two teams were identical, having been designed by [[Red Bull Technology]], a third-party subsidiary of the [[Red Bull]] parent company.  Thus, the teams themselves did not design their respective cars themselves, which Williams and Spyker believed was a breach of F1's [[Concorde Agreement]]. The [[Fédération Internationale de l'Automobile|FIA]] however declared that the cars were legal for 2007. [[Gerhard Berger]], [[Christian Horner]] and other [[Scuderia Toro Rosso|Toro Rosso]] and [[Red Bull Racing]] staff have also stated that they had their legal representatives confirm that the cars they were running were legal and that the operations they had set up (two teams running the same chassis, designed by Red Bull Technology) were legal.{{Citation needed|date=September 2007}}
+
+==Performance==
+
+The car, in the hands of both [[Mark Webber (racing driver)|Mark Webber]] and [[David Coulthard]], is seen to have point-scoring pace, highlighted by Webber's series of top-ten qualifying positions and Coulthard running fastest in the pre-race Barcelona testing.<ref>[http://www.formula1.com/news/6028.html "Coulthard ends on a high"] {{Webarchive|url=https://web.archive.org/web/20070508085005/http://www.formula1.com/news/6028.html |date=2007-05-08 }} - Official Formula One site. Retrieved May 14th 2007.</ref> The design is distinctly [[Adrian Newey]], bearing a resemblance to past cars such as the 2005 McLaren MP4-20. However, like the McLaren, poor reliability and mechanical problems have hampered the drivers on numerous occasions. Problems included things as trivial as faulty brake pedals and<ref>[http://www.formula1.com/race/news/5914/771.html "Selected Drivers Quotes - Malaysia."] {{Webarchive|url=https://web.archive.org/web/20070517195147/http://www.formula1.com/race/news/5914/771.html |date=2007-05-17 }} - Official Formula One site. Retrieved May 14th 2007.</ref> notoriously jamming fuel-flaps. However, the most pressing reliability issue was the introduction of a seamless-shift gearbox to the car, which resulted in numerous race retirements for both Mark Webber and David Coulthard, such as at the Monaco and Canadian Grands Prix respectively.<ref>[http://www.f1technical.net/news/5994 "Another Gearbox Problem for Red Bull"] - F1 Technical. Retrieved June 30th 2007.</ref>
+
+Comments made throughout the season stated clearly that the car had much potential, despite David Coulthard's distaste of the word.<ref>F1 Racing Magazine. April 2007.</ref> Towards the middle of the season, after being frustrated by continuous retirements at the expense of championship points, team principal [[Christian Horner]] put into place a strict and thorough method to deal with and eradicate any mechanical unreliability,<ref>F1 Racing Magazine. May 2007.</ref> which along with the appointment of [[Geoff Willis]] (formerly of the Williams and BAR/Honda teams), was expected to provide better results in the 2008 season.
+
+The car's best result was in the hands of Mark Webber, when he scored a podium in changeable conditions at the [[2007 European Grand Prix]]. It scored points on only two other occasions for Webber, 7th in both the [[2007 United States Grand Prix|United States]] and [[2007 Belgian Grand Prix|Belgian]] Grand Prix, despite his consistent fast qualifying, starting in the top 11 on eleven occasions. Coulthard was more successful, scoring points at four races, including a 4th place at the [[2007 Japanese Grand Prix|Japanese Grand Prix]], a race at which Mark Webber was running in second before he was hit from behind by [[Sebastian Vettel]], driving Red Bull's sister [[Scuderia Toro Rosso|Toro Rosso]] car, under the safety car, following a bunch up caused by race leader [[Lewis Hamilton]].
+
+== Sponsorship and livery ==
+At the [[2007 British Grand Prix|British Grand Prix]], the RB3s sported a [[livery]] of fan-submitted [[image]]s as part of a one-off event for the [[Charitable organization|charity]] ''[[Wings for Life World Run|Wings for Life]]''. More than 30,000 fans pledged money and uploaded images to the team's website, and each fan has selected a spot on either car to have their image placed. The goal was to raise [[euro|€]]1 million.<ref>{{cite web|url=http://www.formula1.com/news/headlines/2007/7/6395.html |archive-url=https://web.archive.org/web/20070705215227/http://www.formula1.com/news/headlines/2007/7/6395.html |archive-date=2007-07-05 |title=Red Bull to race 30,000 faces at Silverstone|website=Formula1.com|access-date=23 September 2022}}</ref>
+
+At the [[2007 Japanese Grand Prix|Japanese Grand Prix]], the sponsor [[7-Eleven]] appeared on the endplate of the car's rear wing.
+
+<gallery>
+Image:David Coulthard 2007 Canada.jpg|[[David Coulthard]] driving the RB3 at the [[2007 Canadian Grand Prix]].
+Image:David Coulthard 2007 British GP (cropped).jpg|[[David Coulthard]] driving the RB3 at the [[2007 British Grand Prix]], with the one-off ''[[Wings for Life World Run|Wings for Life]]'' livery.
+</gallery>
+{{Clear}}
+
+==Complete Formula One results==
+([[:Template:F1 driver results legend 2|key]])
+{| class="wikitable" style="text-align:center; font-size:95%"
+! Year
+! Team
+! Engine
+! Tyres
+! Drivers
+! 1
+! 2
+! 3
+! 4
+! 5
+! 6
+! 7
+! 8
+! 9
+! 10
+! 11
+! 12
+! 13
+! 14
+! 15
+! 16
+! 17
+! Points
+! WCC
+|-
+|rowspan="3"| {{F1|2007}}
+|rowspan="3"| [[Red Bull Racing]]
+|rowspan="3"| [[Renault F1|Renault]] [[V8 engine|V8]]
+|rowspan="3"| {{tire|Bridgestone}}
+|
+| [[2007 Australian Grand Prix|AUS]]
+| [[2007 Malaysian Grand Prix|MAL]]
+| [[2007 Bahrain Grand Prix|BHR]]
+| [[2007 Spanish Grand Prix|ESP]]
+| [[2007 Monaco Grand Prix|MON]]
+| [[2007 Canadian Grand Prix|CAN]]
+| [[2007 United States Grand Prix|USA]]
+| [[2007 French Grand Prix|FRA]]
+| [[2007 British Grand Prix|GBR]]
+| [[2007 European Grand Prix|EUR]]
+| [[2007 Hungarian Grand Prix|HUN]]
+| [[2007 Turkish Grand Prix|TUR]]
+| [[2007 Italian Grand Prix|ITA]]
+| [[2007 Belgian Grand Prix|BEL]]
+| [[2007 Japanese Grand Prix|JPN]]
+| [[2007 Chinese Grand Prix|CHN]]
+| [[2007 Brazilian Grand Prix|BRA]]
+|rowspan="3"|'''24'''
+|rowspan="3"|'''5th'''
+|-
+| {{flagicon|GBR}} [[David Coulthard]]
+|style="background:#EFCFFF;"| Ret
+|style="background:#EFCFFF;"| Ret
+|style="background:#EFCFFF;"| Ret
+|style="background:#DFFFDF;"| 5
+|style="background:#CFCFFF;"| 14
+|style="background:#EFCFFF;"| Ret
+|style="background:#EFCFFF;"| Ret
+|style="background:#CFCFFF;"| 13
+|style="background:#CFCFFF;"| 11
+|style="background:#DFFFDF;"| 5
+|style="background:#CFCFFF;"| 11
+|style="background:#CFCFFF;"| 10
+|style="background:#EFCFFF;"| Ret
+|style="background:#EFCFFF;"| Ret
+|style="background:#DFFFDF;"| 4
+|style="background:#DFFFDF;"| 8
+|style="background:#CFCFFF;"| 9
+|-
+| {{flagicon|AUS}} [[Mark Webber (racing driver)|Mark Webber]]
+|style="background:#CFCFFF;"| 13
+|style="background:#CFCFFF;"| 10
+|style="background:#EFCFFF;"| Ret
+|style="background:#EFCFFF;"| Ret
+|style="background:#EFCFFF;"| Ret
+|style="background:#CFCFFF;"| 9
+|style="background:#DFFFDF;"| 7
+|style="background:#CFCFFF;"| 12
+|style="background:#EFCFFF;"| Ret
+|style="background:#FFDF9F;"| 3
+|style="background:#CFCFFF;"| 9
+|style="background:#EFCFFF;"| Ret
+|style="background:#CFCFFF;"| 9
+|style="background:#DFFFDF;"| 7
+|style="background:#EFCFFF;"| Ret
+|style="background:#CFCFFF;"| 10
+|style="background:#EFCFFF;"| Ret
+|-
+|}
+
+==References==
+{{reflist}}
+
+==External links==
+* [http://www.redbullf1.com Official Website] {{Webarchive|url=https://web.archive.org/web/20100225231441/http://www.redbullf1.com/ |date=2010-02-25 }}
+* {{usurped|1=[https://web.archive.org/web/20070927201014/http://www.manipef1.com/news/2007/index.php?id=184 RB3's Technical Specifications]}}
+
+{{F1 cars 2007}}
+{{RBR}}
+{{Red Bull}}
+
+[[Category:Red Bull Formula One cars|Red Bull RB03]]
+[[Category:2007 Formula One season cars]]

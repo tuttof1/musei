@@ -1,0 +1,1326 @@
+{
+ "2005": {
+  "anno": 2005,
+  "gare": 19,
+  "vittorie": [],
+  "pole": [],
+  "podi": 0,
+  "piloti": {
+   "David Coulthard": 19,
+   "Christian Klien": 15,
+   "Vitantonio Liuzzi": 4
+  },
+  "posizione": "7",
+  "punti": "34"
+ },
+ "2006": {
+  "anno": 2006,
+  "gare": 18,
+  "vittorie": [],
+  "pole": [],
+  "podi": 1,
+  "piloti": {
+   "Christian Klien": 15,
+   "David Coulthard": 18,
+   "Robert Doornbos": 3
+  },
+  "posizione": "7",
+  "punti": "16"
+ },
+ "2007": {
+  "anno": 2007,
+  "gare": 17,
+  "vittorie": [],
+  "pole": [],
+  "podi": 1,
+  "piloti": {
+   "Mark Webber": 17,
+   "David Coulthard": 17
+  },
+  "posizione": "5",
+  "punti": "24"
+ },
+ "2008": {
+  "anno": 2008,
+  "gare": 18,
+  "vittorie": [],
+  "pole": [],
+  "podi": 1,
+  "piloti": {
+   "David Coulthard": 18,
+   "Mark Webber": 18
+  },
+  "posizione": "7",
+  "punti": "29"
+ },
+ "2009": {
+  "anno": 2009,
+  "gare": 17,
+  "vittorie": [
+   [
+    "Chinese Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "British Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "German Grand Prix",
+    "Mark Webber"
+   ],
+   [
+    "Japanese Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Brazilian Grand Prix",
+    "Mark Webber"
+   ],
+   [
+    "Abu Dhabi Grand Prix",
+    "Sebastian Vettel"
+   ]
+  ],
+  "pole": [
+   [
+    "Chinese Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Turkish Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "British Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "German Grand Prix",
+    "Mark Webber"
+   ],
+   [
+    "Japanese Grand Prix",
+    "Sebastian Vettel"
+   ]
+  ],
+  "podi": 16,
+  "piloti": {
+   "Mark Webber": 17,
+   "Sebastian Vettel": 17
+  },
+  "posizione": "2",
+  "punti": "153.5"
+ },
+ "2010": {
+  "anno": 2010,
+  "gare": 19,
+  "vittorie": [
+   [
+    "Malaysian Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Spanish Grand Prix",
+    "Mark Webber"
+   ],
+   [
+    "Monaco Grand Prix",
+    "Mark Webber"
+   ],
+   [
+    "European Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "British Grand Prix",
+    "Mark Webber"
+   ],
+   [
+    "Hungarian Grand Prix",
+    "Mark Webber"
+   ],
+   [
+    "Japanese Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Brazilian Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Abu Dhabi Grand Prix",
+    "Sebastian Vettel"
+   ]
+  ],
+  "pole": [
+   [
+    "Bahrain Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Australian Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Malaysian Grand Prix",
+    "Mark Webber"
+   ],
+   [
+    "Chinese Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Spanish Grand Prix",
+    "Mark Webber"
+   ],
+   [
+    "Monaco Grand Prix",
+    "Mark Webber"
+   ],
+   [
+    "Turkish Grand Prix",
+    "Mark Webber"
+   ],
+   [
+    "European Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "British Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "German Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Hungarian Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Belgian Grand Prix",
+    "Mark Webber"
+   ],
+   [
+    "Japanese Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Korean Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Abu Dhabi Grand Prix",
+    "Sebastian Vettel"
+   ]
+  ],
+  "podi": 20,
+  "piloti": {
+   "Sebastian Vettel": 19,
+   "Mark Webber": 19
+  },
+  "posizione": "1",
+  "punti": "498"
+ },
+ "2011": {
+  "anno": 2011,
+  "gare": 19,
+  "vittorie": [
+   [
+    "Australian Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Malaysian Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Turkish Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Spanish Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Monaco Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "European Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Belgian Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Italian Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Singapore Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Korean Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Indian Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Brazilian Grand Prix",
+    "Mark Webber"
+   ]
+  ],
+  "pole": [
+   [
+    "Australian Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Malaysian Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Chinese Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Turkish Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Spanish Grand Prix",
+    "Mark Webber"
+   ],
+   [
+    "Monaco Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Canadian Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "European Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "British Grand Prix",
+    "Mark Webber"
+   ],
+   [
+    "German Grand Prix",
+    "Mark Webber"
+   ],
+   [
+    "Hungarian Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Belgian Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Italian Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Singapore Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Japanese Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Indian Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Abu Dhabi Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Brazilian Grand Prix",
+    "Sebastian Vettel"
+   ]
+  ],
+  "podi": 27,
+  "piloti": {
+   "Sebastian Vettel": 19,
+   "Mark Webber": 19
+  },
+  "posizione": "1",
+  "punti": "650"
+ },
+ "2012": {
+  "anno": 2012,
+  "gare": 20,
+  "vittorie": [
+   [
+    "Bahrain Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Monaco Grand Prix",
+    "Mark Webber"
+   ],
+   [
+    "British Grand Prix",
+    "Mark Webber"
+   ],
+   [
+    "Singapore Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Japanese Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Korean Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Indian Grand Prix",
+    "Sebastian Vettel"
+   ]
+  ],
+  "pole": [
+   [
+    "Bahrain Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Monaco Grand Prix",
+    "Mark Webber"
+   ],
+   [
+    "Canadian Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "European Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Japanese Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Korean Grand Prix",
+    "Mark Webber"
+   ],
+   [
+    "Indian Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "United States Grand Prix",
+    "Sebastian Vettel"
+   ]
+  ],
+  "podi": 14,
+  "piloti": {
+   "Sebastian Vettel": 20,
+   "Mark Webber": 20
+  },
+  "posizione": "1",
+  "punti": "460"
+ },
+ "2013": {
+  "anno": 2013,
+  "gare": 19,
+  "vittorie": [
+   [
+    "Malaysian Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Bahrain Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Canadian Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "German Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Belgian Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Italian Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Singapore Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Korean Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Japanese Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Indian Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Abu Dhabi Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "United States Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Brazilian Grand Prix",
+    "Sebastian Vettel"
+   ]
+  ],
+  "pole": [
+   [
+    "Australian Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Malaysian Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Canadian Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Italian Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Singapore Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Korean Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Japanese Grand Prix",
+    "Mark Webber"
+   ],
+   [
+    "Indian Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Abu Dhabi Grand Prix",
+    "Mark Webber"
+   ],
+   [
+    "United States Grand Prix",
+    "Sebastian Vettel"
+   ],
+   [
+    "Brazilian Grand Prix",
+    "Sebastian Vettel"
+   ]
+  ],
+  "podi": 24,
+  "piloti": {
+   "Sebastian Vettel": 19,
+   "Mark Webber": 19
+  },
+  "posizione": "1",
+  "punti": "596"
+ },
+ "2014": {
+  "anno": 2014,
+  "gare": 19,
+  "vittorie": [
+   [
+    "Canadian Grand Prix",
+    "Daniel Ricciardo"
+   ],
+   [
+    "Hungarian Grand Prix",
+    "Daniel Ricciardo"
+   ],
+   [
+    "Belgian Grand Prix",
+    "Daniel Ricciardo"
+   ]
+  ],
+  "pole": [],
+  "podi": 12,
+  "piloti": {
+   "Sebastian Vettel": 19,
+   "Daniel Ricciardo": 19
+  },
+  "posizione": "2",
+  "punti": "405"
+ },
+ "2015": {
+  "anno": 2015,
+  "gare": 19,
+  "vittorie": [],
+  "pole": [],
+  "podi": 3,
+  "piloti": {
+   "Daniel Ricciardo": 19,
+   "Daniil Kvyat": 19
+  },
+  "posizione": "4",
+  "punti": "187"
+ },
+ "2016": {
+  "anno": 2016,
+  "gare": 21,
+  "vittorie": [
+   [
+    "Spanish Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Malaysian Grand Prix",
+    "Daniel Ricciardo"
+   ]
+  ],
+  "pole": [
+   [
+    "Monaco Grand Prix",
+    "Daniel Ricciardo"
+   ]
+  ],
+  "podi": 16,
+  "piloti": {
+   "Daniel Ricciardo": 21,
+   "Daniil Kvyat": 4,
+   "Max Verstappen": 17
+  },
+  "posizione": "2",
+  "punti": "468"
+ },
+ "2017": {
+  "anno": 2017,
+  "gare": 20,
+  "vittorie": [
+   [
+    "Azerbaijan Grand Prix",
+    "Daniel Ricciardo"
+   ],
+   [
+    "Malaysian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Mexican Grand Prix",
+    "Max Verstappen"
+   ]
+  ],
+  "pole": [],
+  "podi": 13,
+  "piloti": {
+   "Max Verstappen": 20,
+   "Daniel Ricciardo": 20
+  },
+  "posizione": "3",
+  "punti": "368"
+ },
+ "2018": {
+  "anno": 2018,
+  "gare": 21,
+  "vittorie": [
+   [
+    "Chinese Grand Prix",
+    "Daniel Ricciardo"
+   ],
+   [
+    "Monaco Grand Prix",
+    "Daniel Ricciardo"
+   ],
+   [
+    "Austrian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Mexican Grand Prix",
+    "Max Verstappen"
+   ]
+  ],
+  "pole": [
+   [
+    "Monaco Grand Prix",
+    "Daniel Ricciardo"
+   ],
+   [
+    "Mexican Grand Prix",
+    "Daniel Ricciardo"
+   ]
+  ],
+  "podi": 13,
+  "piloti": {
+   "Daniel Ricciardo": 21,
+   "Max Verstappen": 21
+  },
+  "posizione": "3",
+  "punti": "419"
+ },
+ "2019": {
+  "anno": 2019,
+  "gare": 21,
+  "vittorie": [
+   [
+    "Austrian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "German Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Brazilian Grand Prix",
+    "Max Verstappen"
+   ]
+  ],
+  "pole": [
+   [
+    "Hungarian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Brazilian Grand Prix",
+    "Max Verstappen"
+   ]
+  ],
+  "podi": 9,
+  "piloti": {
+   "Max Verstappen": 21,
+   "Pierre Gasly": 12,
+   "Alexander Albon": 9
+  },
+  "posizione": "3",
+  "punti": "417"
+ },
+ "2020": {
+  "anno": 2020,
+  "gare": 17,
+  "vittorie": [
+   [
+    "70th Anniversary Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Abu Dhabi Grand Prix",
+    "Max Verstappen"
+   ]
+  ],
+  "pole": [
+   [
+    "Abu Dhabi Grand Prix",
+    "Max Verstappen"
+   ]
+  ],
+  "podi": 13,
+  "piloti": {
+   "Alexander Albon": 17,
+   "Max Verstappen": 17
+  },
+  "posizione": "2",
+  "punti": "319"
+ },
+ "2021": {
+  "anno": 2021,
+  "gare": 22,
+  "vittorie": [
+   [
+    "Emilia Romagna Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Monaco Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Azerbaijan Grand Prix",
+    "Sergio Pérez"
+   ],
+   [
+    "French Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Styrian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Austrian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Belgian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Dutch Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "United States Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Mexico City Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Abu Dhabi Grand Prix",
+    "Max Verstappen"
+   ]
+  ],
+  "pole": [
+   [
+    "Bahrain Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "French Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Styrian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Austrian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "British Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Belgian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Dutch Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Italian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "United States Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Abu Dhabi Grand Prix",
+    "Max Verstappen"
+   ]
+  ],
+  "podi": 23,
+  "piloti": {
+   "Max Verstappen": 22,
+   "Sergio Pérez": 22
+  },
+  "posizione": "2",
+  "punti": "585.5"
+ },
+ "2022": {
+  "anno": 2022,
+  "gare": 22,
+  "vittorie": [
+   [
+    "Saudi Arabian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Emilia Romagna Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Miami Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Spanish Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Monaco Grand Prix",
+    "Sergio Pérez"
+   ],
+   [
+    "Azerbaijan Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Canadian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "French Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Hungarian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Belgian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Dutch Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Italian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Singapore Grand Prix",
+    "Sergio Pérez"
+   ],
+   [
+    "Japanese Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "United States Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Mexico City Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Abu Dhabi Grand Prix",
+    "Max Verstappen"
+   ]
+  ],
+  "pole": [
+   [
+    "Saudi Arabian Grand Prix",
+    "Sergio Pérez"
+   ],
+   [
+    "Emilia Romagna Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Canadian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Austrian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Dutch Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Japanese Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Mexico City Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Abu Dhabi Grand Prix",
+    "Max Verstappen"
+   ]
+  ],
+  "podi": 28,
+  "piloti": {
+   "Sergio Pérez": 22,
+   "Max Verstappen": 22
+  },
+  "posizione": "1",
+  "punti": "759"
+ },
+ "2023": {
+  "anno": 2023,
+  "gare": 22,
+  "vittorie": [
+   [
+    "Bahrain Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Saudi Arabian Grand Prix",
+    "Sergio Pérez"
+   ],
+   [
+    "Australian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Azerbaijan Grand Prix",
+    "Sergio Pérez"
+   ],
+   [
+    "Miami Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Monaco Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Spanish Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Canadian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Austrian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "British Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Hungarian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Belgian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Dutch Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Italian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Japanese Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Qatar Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "United States Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Mexico City Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "São Paulo Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Las Vegas Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Abu Dhabi Grand Prix",
+    "Max Verstappen"
+   ]
+  ],
+  "pole": [
+   [
+    "Bahrain Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Saudi Arabian Grand Prix",
+    "Sergio Pérez"
+   ],
+   [
+    "Australian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Miami Grand Prix",
+    "Sergio Pérez"
+   ],
+   [
+    "Monaco Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Spanish Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Canadian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Austrian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "British Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Dutch Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Japanese Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Qatar Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "São Paulo Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Abu Dhabi Grand Prix",
+    "Max Verstappen"
+   ]
+  ],
+  "podi": 30,
+  "piloti": {
+   "Max Verstappen": 22,
+   "Sergio Pérez": 22
+  },
+  "posizione": "1",
+  "punti": "860"
+ },
+ "2024": {
+  "anno": 2024,
+  "gare": 24,
+  "vittorie": [
+   [
+    "Bahrain Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Saudi Arabian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Japanese Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Chinese Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Emilia Romagna Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Canadian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Spanish Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "São Paulo Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Qatar Grand Prix",
+    "Max Verstappen"
+   ]
+  ],
+  "pole": [
+   [
+    "Bahrain Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Saudi Arabian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Australian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Japanese Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Chinese Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Miami Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Emilia Romagna Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Austrian Grand Prix",
+    "Max Verstappen"
+   ]
+  ],
+  "podi": 18,
+  "piloti": {
+   "Max Verstappen": 24,
+   "Sergio Pérez": 24
+  },
+  "posizione": "3",
+  "punti": "589"
+ },
+ "2025": {
+  "anno": 2025,
+  "gare": 24,
+  "vittorie": [
+   [
+    "Japanese Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Emilia Romagna Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Italian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Azerbaijan Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "United States Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Las Vegas Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Qatar Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Abu Dhabi Grand Prix",
+    "Max Verstappen"
+   ]
+  ],
+  "pole": [
+   [
+    "Japanese Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Saudi Arabian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Miami Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "British Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Italian Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Azerbaijan Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "United States Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Abu Dhabi Grand Prix",
+    "Max Verstappen"
+   ]
+  ],
+  "podi": 15,
+  "piloti": {
+   "Max Verstappen": 24,
+   "Liam Lawson": 2,
+   "Yuki Tsunoda": 22
+  },
+  "posizione": "3",
+  "punti": "451"
+ },
+ "2026": {
+  "anno": 2026,
+  "gare": 23,
+  "vittorie": [
+   [
+    "Bahrain Grand Prix in Malaysia",
+    "Max Verstappen"
+   ],
+   [
+    "Singapore Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Mexico City Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Las Vegas Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Abu Dhabi Grand Prix",
+    "Max Verstappen"
+   ]
+  ],
+  "pole": [
+   [
+    "Bahrain Grand Prix in Malaysia",
+    "Max Verstappen"
+   ],
+   [
+    "Singapore Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Las Vegas Grand Prix",
+    "Max Verstappen"
+   ],
+   [
+    "Abu Dhabi Grand Prix",
+    "Isack Hadjar"
+   ]
+  ],
+  "podi": 17,
+  "piloti": {
+   "Max Verstappen": 23,
+   "Isack Hadjar": 20,
+   "Liam Lawson": 3
+  },
+  "posizione": "3",
+  "punti": "485"
+ }
+}

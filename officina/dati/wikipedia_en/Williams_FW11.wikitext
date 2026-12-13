@@ -1,0 +1,295 @@
+{{short description|Formula One racing car}}
+{{More citations needed|date=June 2018}}
+{{Infobox racing car
+| image = [[File:Williams FW11 Honda Collection Hall.jpg|250px]]<br>{{smaller|Nigel Mansell's Williams FW11 ({{F1|1986}}).}}<br>[[File:Williams FW11B Honda.jpg|250px]]<br>{{smaller|Nelson Piquet's Williams FW11B ({{F1|1987}}).}}
+| category = [[Formula One]]
+| name = Williams FW11<br>Williams FW11B
+| constructor = [[Williams Grand Prix Engineering|Williams]] (chassis)<br> [[Honda in Formula One|Honda]] (engine)
+| entrants = [[Canon Inc.|Canon]] [[Williams Grand Prix Engineering|Williams]] [[Honda in Formula One|Honda Team]]
+| designer = [[Patrick Head]] (Technical Director) <br /> [[Sergio Rinland]] (Chief Engineer)<br /> [[Frank Dernie]] (Head of Aerodynamics)<br> Osamu Goto (Engine Technical Director (Honda))
+| predecessor = [[Williams FW10|FW10]]
+| successor = [[Williams FW12|FW12]]
+| drivers = 5. {{flagicon|GBR}} [[Nigel Mansell]]<br>6. {{flagicon|BRA}} [[Nelson Piquet]]<br>5. {{flagicon|ITA}} [[Riccardo Patrese]]
+| chassis = Moulded [[carbon fiber|carbon]] composite [[monocoque]]
+| technical_ref = <ref>{{cite web |url=http://www.ultimatecarpage.com/car/1425/Williams-FW11B-Honda.html |title=1987 Williams FW11B Honda - Images, Specifications and Information |publisher=Ultimatecarpage.com |date=19 February 2010 |access-date=23 August 2010}}</ref>
+| front_suspension =  {{F1|1986}}-{{F1|1987}}: [[Double wishbone suspension|double wishbones]], pushrods <br /> {{F1|1987}}: [[active suspension]]
+| rear_suspension = {{F1|1986}}-{{F1|1987}}: double wishbones, pullrods <br /> {{F1|1987}}: active suspension
+| wheelbase = {{F1|1986}}: {{convert|2794|mm|in||abbr=on}}<br />{{F1|1987}}: {{convert|2845|mm|in||abbr=on}}
+| track = Front:<br> {{F1|1986}}: {{convert|1803|mm|in||abbr=on}}<br>{{F1|1987}}: {{convert|1778|mm|in||abbr=on}}<br>Rear:<br> {{F1|1986}}: {{convert|1651|mm|in||abbr=on}}<br>{{F1|1987}}: {{convert|1625|mm|in||abbr=on}}
+| engine_position =
+| engine_name = {{F1|1986}}: [[Honda in Formula One|Honda]] [[Honda RA16 engine|''RA166E'']]<br>{{F1|1987}}: [[Honda in Formula One|Honda]] [[Honda RA16 engine|''RA167E'']], 4.0 bar limited (<small>1987 only</small>),
+| capacity = 1.5 L (1,494 cc, 91.2 cu in)
+| aspiration = [[turbocharged]]
+| configuration = [[V6 engine|V6]]
+| power = 800-1,000 hp @ 11,000 rpm (race-spec),<ref>{{Cite web|url=https://www.statsf1.com/en/moteur-honda.aspx|title=Engine Honda|website=www.statsf1.com|access-date=26 November 2020}}</ref> 1,200+ hp @ 12,000 rpm (qualifying-spec) 
+| gearbox_name = [[Williams Grand Prix Engineering|Williams]] / [[Hewland]]
+| gears = 6-speed
+| transmission_type = [[Manual gearbox|manual]]
+| differential =
+| tyres = [[Goodyear Tire and Rubber Company|Goodyear]]
+| weight = {{convert|540|kg|lb||abbr=on}}
+| fuel = [[Mobil]]
+| debut = [[1986 Brazilian Grand Prix]]
+| first_win = 1986 Brazilian Grand Prix
+| last_win = [[1987 Mexican Grand Prix]]
+| last_event = [[1987 Australian Grand Prix]]
+| races = 32
+| constructors_championships = 2 ({{F1|1986}}, {{F1|1987}})
+| drivers_championships = 1 ({{F1|1987}}, [[Nelson Piquet]])
+| wins = 18
+| poles = 16
+| fastest_laps = 17
+|}}
+
+The '''Williams FW11''' is a [[Formula One]] car designed by [[Frank Dernie]] for the [[Williams Grand Prix Engineering|Williams]] team. The original FW11 was used in the [[1986 Formula One World Championship]] while an updated version, the '''FW11B''', was used in the {{F1|1987}} Championship. In both years, the car was powered by a [[Honda in Formula One|Honda]] 1.5-litre [[Turbocharger|turbocharged]] [[V6 engine]], and driven by Briton [[Nigel Mansell]] and Brazilian [[Nelson Piquet]].
+
+The original FW11 won nine races of the 1986 Championship, with both Mansell and Piquet challenging for the Drivers' title before dramatically losing out to [[Alain Prost]] in his [[McLaren]] in the final race of the season in [[1986 Australian Grand Prix|Australia]].<ref>{{cite news |last=Hamilton |first=Maurice |date=27 October 1986 |title=Mansell: I'm lucky to be alive |newspaper=[[The Independent]] |location=London |page=32}}</ref> The FW11B won nine races of the 1987 Championship, and Piquet won the Drivers' title despite winning fewer races than Mansell. In both years, Williams comfortably won the Constructors' title.
+
+The FW11B was the last Williams car with a turbocharged engine until the [[Williams FW36|FW36]] in 2014.
+
+==History==
+===1986===
+In {{F1|1986}}, the car won first time out in [[1986 Brazilian Grand Prix|Brazil]] with Piquet, before Mansell laid down a title challenge with four wins. Williams were shaken by the near fatal road crash of [[Frank Williams (Formula One)|Frank Williams]] which demoralised the team. Williams survived the crash but became a [[Tetraplegia|quadriplegic]] as a result, with the [[1986 British Grand Prix]] the first time during the season he would appear in the Williams pits as he went through his [[Rehabilitation (neuropsychology)|rehabilitation]]. Patrick Head stepped up and managed the team until Williams returned late in the season. This may have caused the in-fighting between the two team mates, and the lost points helped [[Alain Prost]] take his second world championship. That and Mansell's spectacular blow out in the final race in [[1986 Australian Grand Prix|Australia]] where all he had to do was finish third to win the title. The points built up between Piquet and Mansell were enough for Williams to take the constructors' championship, however.<ref>{{Cite web|url=https://racer.com/2014/01/08/great-rivalries-nelson-piquet-vs-nigel-mansell/|title=Great Rivalries: Nelson Piquet vs. Nigel Mansell|date=8 January 2014|access-date=5 December 2019}}</ref>
+
+Reportedly, both Nelson Piquet and Honda, whom it was rumored were paying the bulk of the Brazilian's [[US$]]3.3 million retainer, left Australia angry with Head and Williams Management. Both believed that the {{f1|1981}} and {{f1|1983}} World Champion had been signed by Frank Williams as the undisputed number 1 driver and that the team hadn't honoured their contract, with Frank Williams' comment when he announced the signing of Piquet that he had just signed "The best driver in the world" seeming to support their view. Both Piquet and Honda believed that Williams should have reined in Mansell during races and forced him to give best to Piquet for race wins or higher points finishes, and thus an easier passage to the World Championship, something that both Piquet and Honda coveted.<ref>{{Cite web|url=https://www.formula1.com/en/drivers/hall-of-fame/Nelson_Piquet.html|title=Nelson Piquet|website=www.formula1.com|access-date=6 December 2019}}</ref>
+
+===1987===
+The FW11 was updated slightly for {{F1|1987}} to become the '''FW11B''', and the team made no mistakes in wrapping up both championships. Honda were now supplying [[Team Lotus|Lotus]] with the same engine supplied to Williams (though Lotus used the 1986 ''RA166E'' engine rather than the ''RA167E'' 1987 engine used by Williams), which helped [[Ayrton Senna]] challenge consistently, but the FW11's superiority told, and Piquet finished in the points (mostly on the podium) in every race other than [[1987 San Marino Grand Prix|San Marino]] (where he had a terrible crash at Tamburello during Friday practice, and he emerged with only a sore ankle, and he wanted to start the race but was prevented from doing so by F1 Medical boss, Prof. [[Sid Watkins]] who told him ''"You have a concussion, you can't race"''),<ref>{{Cite web|url=https://www.racefans.net/2013/01/26/nigel-mansell-nelson-piquet-f1-rivalry/|title="I should have won '86, he should have won '87" – Piquet and Mansell on their rivalry|website=www.racefans.net|date=26 January 2013 |access-date=5 December 2019}}</ref> [[1987 Belgian Grand Prix|Belgium]], and [[1987 Australian Grand Prix|Australia]], and he was champion. As for Mansell, he scored six victories including a memorable come from behind win at the [[1987 British Grand Prix|British Grand Prix]] at [[Silverstone Circuit|Silverstone]], passing Piquet for the lead with just 3 laps remaining. He scored twice as many wins as Piquet, but also had the lion's share of bad luck and unreliability. Piquet's third championship was assured after Mansell had a major crash during practice for the [[1987 Japanese Grand Prix|Japanese Grand Prix]].<ref>{{Cite web|url=https://www.autocar.co.uk/car-news/anything-goes-throwback-thursday/throwback-thursday-driving-1987-f1-title-winning-williams|title=Throwback Thursday: driving the 1987 F1 title-winning Williams FW11B|website=www.autocar.co.uk|access-date=5 December 2019}}</ref>
+
+The team tested and developed its own [[active suspension]] for the first time with the FW11B, specifically through Piquet and chief designer [[Frank Dernie]], after Mansell declared no confidence in the system having experienced a different version of it on the [[Lotus 92]] in {{F1|1983}} which led him to being disillusioned with the system. After much testing Piquet found the car to be superior to the conventionally suspended FW11B. The new suspension was an active suspension system similar to the one Lotus had been using all season on the [[Lotus 99T]], but was renamed as Williams Reactive Ride due to the Lotus team having copyright on the 'Active Suspension' name for the system. The Williams engineered suspension was also lighter, less complicated and drew much less power from the Honda engine than did the Lotus example. The first time a hydraulic variant of the system was tested Dernie fitted it to a 1984 [[Williams FW09|FW09]], and during testing Piquet noted that although the car rode very smoothly, it handled very badly. So Dernie redesigned the system and hired [[Paddy Lowe]] and Steve Wise to design an electronic computerized system. In a race simulation test at the [[Autodromo Enzo e Dino Ferrari|Imola circuit]], driving a reactive suspension FW11B, Piquet completed 59 laps some 3 minutes faster than Mansell had done to win the Grand Prix at the circuit earlier in the year, though it was noted that he was also the only car on the circuit for the simulation and thus wasn't slowed by having to lap other cars. Still, his confidence in the new suspension was absolute and he first used it in competition at the [[1987 Italian Grand Prix|Italian Grand Prix]] at [[Autodromo Nazionale Monza|Monza]] where it proved much faster than the passive suspension FW11B, allowing him to run with less wing and record the highest speed of the 1987 season when he was speed trapped at 218.807&nbsp;mph (352.135&nbsp;km/h), some 5&nbsp;mph faster than Mansell could manage in the conventional suspension car. Piquet would start from the pole and win the race from the Lotus of Ayrton Senna, with Mansell unable to keep pace finishing 3rd.<ref>{{Cite web|url=https://www.motorsportmagazine.com/archive/article/march-2012/66/mansells-perfect-ride|title=Mansell's perfect ride|date=7 July 2014|website=Motor Sport Magazine|access-date=5 December 2019}}</ref> It took until the next race in [[1987 Portuguese Grand Prix|Portugal]] before Mansell would try the reactive car during a Grand Prix weekend. There were also plans in 1987 to introduce a semi automatic transmission, but this never came to pass.<ref>{{Cite web|url=https://www.motorsportmagazine.com/archive/article/january-1987/49/williams-fw11-honda-ra163fv6|title=Williams FW11 - Honda RA163FV6|date=7 July 2014|website=Motor Sport Magazine|access-date=5 December 2019}}</ref>
+
+The FW11 was not a technical showcase by any means, but solid engineering, exceptional aerodynamics, the engine's outright power and superior fuel economy (even better than the [[Techniques d'Avant Garde|TAG]]-[[Porsche in Formula One|Porsche]] engines used by McLaren), and Piquet and Mansell helped the car take 18 wins, 16 pole positions and 278 points over two seasons of racing.<ref>{{Cite web|url=http://www.snaplap.net/williams-fw11/|title=Williams FW11 - One of the Best in the Turbo Era of Formula 1|first=Alexander|last=S|website=SnapLap|date=5 December 2016 |access-date=5 December 2019}}</ref>
+
+The FW11B was the last Williams to race with a Honda engine, the Japanese company announcing during the season that they were moving to McLaren from {{f1|1988}}, despite a year left to run in the contract with Williams. It was believed there were two main reasons for this. Honda were unhappy with Williams management for allegedly not honoring the number 1 status contract of 'their' driver Nelson Piquet. Honda (and Piquet) believed that Williams should have ordered Nigel Mansell to give way to Piquet during races, and that their failure to do so cost Piquet the 1986 Drivers' Championship, and almost cost him the 1987 championship (though had Piquet not won in 1987, Mansell still would have given the Japanese company its first Drivers' Championship). While Mansell would stay with Williams for 1988, Piquet had announced during practice for the [[1987 Hungarian Grand Prix|Hungarian Grand Prix]] that he would be moving to Lotus in 1988 as their undisputed number 1 driver, thus also staying with Honda. The second rumored reason why Honda left Williams a year before the contract ended was the team's refusal to dump Nigel Mansell from the driver line up and replace him with [[Satoru Nakajima]] in 1986 (Nakajima made his F1 debut with Lotus in 1987). Team owner Frank Williams, always more interested in the Constructors Championship which saw the team as the champions, preferred to keep the experienced Mansell, not only as he was a proven race winner having won his first two Grands Prix near the end of {{f1|1985}}, but he was more likely to score valuable points for the team. Williams was proven correct as Nakajima would race 5 full seasons in F1 with Lotus (1987-1989) and [[Tyrrell Racing|Tyrrell]] (1990-1991) and would only score a total of 16 points from 74 starts, with a best race finish of two 4th places. Another reason Mansell was retained was that he was under contract with the team until the end of 1988.<ref>{{Cite web|url=https://www.motorsportweek.com/news/id/17296|title=Formula 1: Thirty years on - the McLaren MP4/4 delivers F1's most devastating blow|first=Graham|last=Keilloh|website=Motorsport Week|access-date=5 December 2019|archive-date=4 December 2019|archive-url=https://web.archive.org/web/20191204233536/https://www.motorsportweek.com/news/id/17296|url-status=dead}}</ref>
+
+An interim car that was tested before the FW11's successor FW12 was finished, the '''FW11C''' was used for the Judd V8 engine powering the FW12 in 1988. It was only built for testing purposes and it never raced.
+
+==Other==
+Mansell's FW11 was featured in the Japanese and American versions of the 2001 game ''[[Gran Turismo 3]]'' under the alias F686/M. It was the most powerful Formula One car in the game, producing 939 PS (926&nbsp;hp) (with an oil change it has 973&nbsp;hp). It was also featured in the game ''[[Formula One 05]]'' as an unlockable car. Piquet's FW11B was featured in the game ''[[Toca Race Driver 3]]''.
+
+{{Clear}}
+
+==Complete Formula One results==
+([[:Template:F1 driver results legend 2|key]]) (results shown in '''bold''' indicate pole position; results in ''italics'' indicate fastest lap)
+{| class="wikitable" style="text-align:center; font-size:95%"
+|-
+! Year
+! Entrant
+! Chassis
+! Engine
+! Tyres
+! Driver
+! 1
+! 2
+! 3
+! 4
+! 5
+! 6
+! 7
+! 8
+! 9
+! 10
+! 11
+! 12
+! 13
+! 14
+! 15
+! 16
+! Pts.
+! WCC
+|-
+|rowspan="3"| {{F1|1986}}
+|rowspan="3"| [[Canon (company)|Canon]] [[WilliamsF1|Williams]] [[Honda Racing F1|Honda Team]]
+|rowspan="3"| FW11
+|rowspan="3"| [[Honda Racing F1|Honda]] ''[[Honda RA16 engine|RA166E]]''<br>[[V6 engine|V6]] [[Turbocharger|tc]]
+|rowspan="3"| {{tire|Goodyear}}
+|
+| [[1986 Brazilian Grand Prix|BRA]]
+| [[1986 Spanish Grand Prix|ESP]]
+| [[1986 San Marino Grand Prix|SMR]]
+| [[1986 Monaco Grand Prix|MON]]
+| [[1986 Belgian Grand Prix|BEL]]
+| [[1986 Canadian Grand Prix|CAN]]
+| [[1986 Detroit Grand Prix|DET]]
+| [[1986 French Grand Prix|FRA]]
+| [[1986 British Grand Prix|GBR]]
+| [[1986 German Grand Prix|GER]]
+| [[1986 Hungarian Grand Prix|HUN]]
+| [[1986 Austrian Grand Prix|AUT]]
+| [[1986 Italian Grand Prix|ITA]]
+| [[1986 Portuguese Grand Prix|POR]]
+| [[1986 Mexican Grand Prix|MEX]]
+| [[1986 Australian Grand Prix|AUS]]
+| rowspan="3" style="background:#ffffbf;"|'''141'''
+| rowspan="3" style="background:#ffffbf;"|'''1st'''
+|-
+|align="left"| [[Nigel Mansell]]
+| style="background:#efcfff;"| Ret
+| style="background:#dfdfdf;"| ''2''
+| style="background:#efcfff;"| Ret
+| style="background:#dfffdf;"| 4
+| style="background:#ffffbf;"| 1
+| style="background:#ffffbf;"| '''1'''
+| style="background:#dfffdf;"| 5
+| style="background:#ffffbf;"| ''1''
+| style="background:#ffffbf;"| ''1''
+| style="background:#ffdf9f;"| 3
+| style="background:#ffdf9f;"| 3
+| style="background:#efcfff;"| Ret
+| style="background:#dfdfdf;"| 2
+| style="background:#ffffbf;"| ''1''
+| style="background:#dfffdf;"| 5
+| style="background:#efcfff;"| '''Ret'''
+|-
+|align="left"| [[Nelson Piquet]]
+| style="background:#ffffbf;"| ''1''
+| style="background:#efcfff;"| Ret
+| style="background:#dfdfdf;"| ''2''
+| style="background:#cfcfff;"| 7
+| style="background:#efcfff;"| '''Ret'''
+| style="background:#ffdf9f;"| ''3''
+| style="background:#efcfff;"| ''Ret''
+| style="background:#ffdf9f;"| 3
+| style="background:#dfdfdf;"| '''2'''
+| style="background:#ffffbf;"| 1
+| style="background:#ffffbf;"| ''1''
+| style="background:#efcfff;"| Ret
+| style="background:#ffffbf;"| 1
+| style="background:#ffdf9f;"| 3
+| style="background:#dfffdf;"| ''4''
+| style="background:#dfdfdf;"| ''2''
+|-
+|rowspan="4"| {{F1|1987}}
+|rowspan="4"| [[Canon (company)|Canon]] [[WilliamsF1|Williams]] [[Honda Racing F1|Honda Team]]
+|rowspan="4"| FW11B
+|rowspan="4"| [[Honda Racing F1|Honda]] ''[[Honda RA16 engine|RA167E]]''<br>[[V6 engine|V6]] [[Turbocharger|tc]]
+|rowspan="4"| {{tire|Goodyear}}
+|
+| [[1987 Brazilian Grand Prix|BRA]]
+| [[1987 San Marino Grand Prix|SMR]]
+| [[1987 Belgian Grand Prix|BEL]]
+| [[1987 Monaco Grand Prix|MON]]
+| [[1987 Detroit Grand Prix|DET]]
+| [[1987 French Grand Prix|FRA]]
+| [[1987 British Grand Prix|GBR]]
+| [[1987 German Grand Prix|GER]]
+| [[1987 Hungarian Grand Prix|HUN]]
+| [[1987 Austrian Grand Prix|AUT]]
+| [[1987 Italian Grand Prix|ITA]]
+| [[1987 Portuguese Grand Prix|POR]]
+| [[1987 Spanish Grand Prix|ESP]]
+| [[1987 Mexican Grand Prix|MEX]]
+| [[1987 Japanese Grand Prix|JPN]]
+| [[1987 Australian Grand Prix|AUS]]
+| rowspan="4" style="background:#ffffbf;"|'''137'''
+| rowspan="4" style="background:#ffffbf;"|'''1st'''
+|-
+|align="left"| [[Nigel Mansell]]
+| style="background:#dfffdf;"| '''6'''
+| style="background:#ffffbf;"| 1
+| style="background:#efcfff;"| '''Ret'''
+| style="background:#efcfff;"| '''Ret'''
+| style="background:#dfffdf;"| '''5'''
+| style="background:#ffffbf;"| '''1'''
+| style="background:#ffffbf;"| ''1''
+| style="background:#efcfff;"| '''''Ret'''''
+| style="background:#cfcfff;"| '''14'''
+| style="background:#ffffbf;"| ''1''
+| style="background:#ffdf9f;"| 3
+| style="background:#efcfff;"| Ret
+| style="background:#ffffbf;"| 1
+| style="background:#ffffbf;"| '''1'''
+| style="background:#fff;"| DNS
+|
+|-
+|align="left"| [[Nelson Piquet]]
+| style="background:#dfdfdf;"| ''2''
+| style="background:#fff;"| DNS
+| style="background:#efcfff;"| Ret
+| style="background:#dfdfdf;"| 2
+| style="background:#dfdfdf;"| 2
+| style="background:#dfdfdf;"| ''2''
+| style="background:#dfdfdf;"| '''2'''
+| style="background:#ffffbf;"| 1
+| style="background:#ffffbf;"| ''1''
+| style="background:#dfdfdf;"| '''2'''
+| style="background:#ffffbf;"| '''1'''
+| style="background:#ffdf9f;"| 3
+| style="background:#dfffdf;"| '''4'''
+| style="background:#dfdfdf;"| ''2''
+| style="background:#cfcfff;"| 15
+| style="background:#efcfff;"| Ret
+|-
+|align="left"| [[Riccardo Patrese]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| style="background:#cfcfff;"| 9
+|}
+
+==Sponsors==
+
+{| class="wikitable"
+|-
+! Brand
+! Country
+! Placed on
+|-
+|[[Canon (company)|Canon]]
+|{{JPN}}
+|Sidepods, nose, front wing, rear wing
+|-
+|[[Tactel (fiber)|Tactel]]
+|{{USA}}
+|Fin, nose, front wing end plate
+|-
+|[[Calma]]
+|{{USA}}
+|Sidepods
+|-
+|[[Denim (aftershave)|Denim]]
+|{{ITA}}
+|Sidepods
+|-
+|[[Imperial Chemical Industries|ICI]]
+|{{GBR}}
+|Fin, nose
+|-
+|[[Save The Children]]
+|{{GBR}}
+|Side
+|-
+|[[Mobil 1]]
+|{{USA}}
+|Sides, nose
+|}
+
+== References ==
+{{Reflist}}
+
+{{S-start}}
+{{S-ach|aw}}
+{{Succession box | before = [[Williams FW10B]] | title = [[Autosport]]<br />Racing Car Of The Year | after = [[Jaguar XJR-8]]| years = 1986}}
+{{S-end}}
+
+{{Williams}}
+{{Honda F1}}
+{{F1 cars 1986}}
+{{F1 cars 1987}}
+
+{{DEFAULTSORT:Williams Fw11}}
+[[Category:Williams Formula One cars|Williams FW11]]
+[[Category:1987 Formula One season cars]]
+[[Category:Formula One championship–winning cars]]

@@ -1,0 +1,209 @@
+{{Short description|Formula One racing car}}
+{{Use British English|date=January 2022}}
+{{Use dmy dates|date=February 2023}}
+{{Racing car
+| name = Red Bull Racing RB19
+| image = FIA F1 Austria 2023 Nr. 1 (1).jpg
+| image_size = 270px
+| caption = [[Max Verstappen]] driving an RB19 during the [[2023 Austrian Grand Prix|Austrian Grand Prix]].
+| category = [[Formula One]]
+| constructor = [[Red Bull Racing]] (chassis)<br>[[Honda Racing Corporation]] (power unit)
+| designer = {{Ubl
+  | [[Adrian Newey]] {{smaller|(Chief Technical Officer)}}
+  | [[Pierre Waché]] {{smaller|(Technical Director)}}
+  | [[Rob Marshall (Formula One)|Rob Marshall]] {{smaller|(Chief Engineering Officer)}}
+  | [[Paul Monaghan (engineer)|Paul Monaghan]] {{smaller|(Chief Engineer, Car Engineering)}}
+  | [[Guillaume Cattelani]] {{smaller|(Chief Engineer, Technology and Analysis Tools)}}
+  | [[Craig Skinner (engineer)|Craig Skinner]] {{smaller|(Chief Designer)}}
+  | Steve Winstanley {{smaller|(Chief Designer, Composites and Structures)}}
+  | Edward Aveling {{smaller|(Chief Designer, Mechanical and Systems)}}
+  | [[Ben Waterhouse]] {{smaller|(Head of Performance Engineering)}}
+  | Alistair Brizell {{smaller|(Head of Performance Analysis)}}
+  | [[Enrico Balbo]] {{smaller|(Head of Aerodynamics)}}
+  | Toyoharu Tanabe {{smaller|(Power Unit Technical Director - Honda)}}
+  }}
+| predecessor = [[Red Bull Racing RB18|Red Bull RB18]]
+| successor = [[Red Bull Racing RB20|Red Bull RB20]]
+| entrants = [[Red Bull Racing|Oracle Red Bull Racing]]
+| technical_ref = 
+| chassis = 
+| front_suspension = Multi-link pull-rod actuated dampers and anti-roll bar
+| rear_suspension = Double wishbone push-rod springs, dampers, and anti-roll bar
+| wheelbase = {{convert|NNNN|mm|in|1|abbr=on}}
+| engine_name = [[Honda V6 hybrid Formula One power unit (2015–2025)|Honda RBPTH001]]<ref>{{Cite web |title=ENG – 2023 Motorsport Guide — F1 |url=https://mag.honda.racing/4167279/3/ |access-date=2023-12-26 |website=Honda.Racing |archive-date=26 December 2023 |archive-url=https://web.archive.org/web/20231226172758/https://mag.honda.racing/4167279/3/ |url-status=live }}</ref><hr>{{convert|1.6|L|cuin|0|abbr=on|lk=on}}
+[[Gasoline direct injection|direct injection]] [[V6 engine|V6]] [[Turbocharger|turbocharged]] engine limited to 15,000 [[Revolutions per minute|rpm]] in a [[Rear mid-engine, rear-wheel-drive layout|rear mid-mounted, rear-wheel-drive layout]]
+| capacity = {{convert|NNNN|cc|cuin|1|abbr=on}}
+| configuration = 
+| engine_position = 
+| electric_motor = Honda
+----[[Kinetic energy recovery system|Kinetic]] and [[Waste heat recovery unit|thermal energy recovery systems]]
+| gearbox_name = 
+| gears = 
+| transmission_type = 
+| differential = 
+| power = 1,040 hp (775 kW)
+| battery = Honda Lithium-ion battery
+| length = {{convert|NNNN|mm|in|1|abbr=on}}
+| width = {{convert|NNNN|mm|in|1|abbr=on}}
+| height = {{convert|NNNN|mm|in|1|abbr=on}}
+| track = {{convert|NNNN|mm|in|1|abbr=on}}
+| weight = 798&nbsp;kg (1,759 lbs)
+| fuel = [[Mobil]] Synergy
+| lubricants = [[Mobil 1]]
+| tyres = {{Ubl
+  | [[Pirelli]] P Zero (Dry)
+  | Pirelli Cinturato (Wet)
+  }}
+| brakes = 
+| drivers = {{ubl|{{0}}1. {{flagicon|NED}} [[Max Verstappen]]|11. {{flagicon|MEX}} [[Sergio Pérez]]}}
+| debut = [[2023 Bahrain Grand Prix]]
+| first_win = 2023 Bahrain Grand Prix
+| last_win = [[2023 Abu Dhabi Grand Prix]]
+| last_event = 2023 Abu Dhabi Grand Prix
+| races = 22
+| wins = 21
+| podiums = 30
+| poles = 14
+| fastest_laps = 11
+| constructors_championships = 1 ({{F1|2023}})
+| drivers_championships = 1 ({{F1|2023}}, [[Max Verstappen]])
+}}
+The '''Red Bull Racing RB19''' is a championship-winning [[Formula One car]] designed and constructed by [[Red Bull Racing]] and powered by the [[Honda V6 hybrid Formula One power unit|Honda RBPTH001]] power unit which competed in the [[2023 Formula One World Championship]].<ref>{{cite web|url=https://www.redbullracing.com/int-en/join-our-2023-season-launch|title=You Host, We'll Launch|website=RedBullRacing.com|date=6 January 2023|access-date=9 January 2023|archive-date=9 January 2023|archive-url=https://web.archive.org/web/20230109053148/https://www.redbullracing.com/int-en/join-our-2023-season-launch|url-status=live}}</ref><ref>{{cite web |url=https://www.youtube.com/watch?v=w54aoXZ5mAs&t=5s |title=Wat Weten We Over De NIEUWE F1-bolide Van Verstappen? |website=Racingnews365.nl film op Youtube |date=2 January 2023 |access-date=3 February 2023 |archive-date=4 January 2023 |archive-url=https://web.archive.org/web/20230104170008/https://www.youtube.com/watch?v=w54aoXZ5mAs&t=5s |url-status=live }}</ref> The car was unveiled in New York City on 3 February 2023.<ref>{{cite web|url=https://www.redbullracing.com/int-en/races/2023-season-launch|title=2023 Season Launch|website=redbullracing.com|date=13 January 2023|access-date=3 February 2023|archive-date=14 January 2023|archive-url=https://web.archive.org/web/20230114152909/https://www.redbullracing.com/int-en/races/2023-season-launch|url-status=live}}</ref> The RB19 was driven by defending world champion [[Max Verstappen]] and [[Sergio Pérez]]. The car also marked the return of [[Honda in Formula One|Honda]] as a named engine supplier to Red Bull Racing and [[Scuderia AlphaTauri|AlphaTauri]], with both teams' engines badged as [[Honda in Formula One|Honda]] [[Red Bull Powertrains|RBPT]].<ref>{{cite web |last1=Beer |first1=Matt |title=Honda back in Red Bull's F1 engine name for 2023 |url=https://the-race.com/formula-1/honda-back-in-red-bulls-f1-engine-name-for-2023/ |website=The Race |access-date=16 December 2022 |date=15 December 2022 |archive-date=30 December 2022 |archive-url=https://web.archive.org/web/20221230055738/https://the-race.com/formula-1/honda-back-in-red-bulls-f1-engine-name-for-2023/ |url-status=live }}</ref>
+
+The RB19 is one of the most dominant cars<!-- Please do not change this to *the* most dominant car - the MP4/4 beats the RB19 in several statistics, e.g. percentage of poles, percentage of laps led --> in the history of the Formula One World Championship, winning 21 out of the 22 races (95.45%) it competed in, thereby outperforming the [[McLaren MP4/4]]'s previous record of winning 15 out of 16 races (93.8%) that had stood since the 1988 F1 season. It has the second highest percentage of laps led in a season at 86.7% (1,149 out of 1,325), behind the MP4/4's 97.3% (1,003 out of 1,031).<ref>{{Cite web|url=https://www.statsf1.com/en/statistiques/constructeur/entete/tour-annee.aspx|title=Statistics Constructors – Lead Laps in a year|website=statsf1.com|access-date=8 December 2023|archive-date=9 December 2023|archive-url=https://web.archive.org/web/20231209023138/https://www.statsf1.com/en/statistiques/constructeur/entete/tour-annee.aspx|url-status=live}}</ref>
+
+== Competitive history ==
+During preseason testing in Sakhir at the [[Bahrain International Circuit]], the car was immediately proven to be an improvement over its predecessor, the [[Red Bull Racing RB18|RB18]], which was already dominant over its competitors. Pundits noted that the car looked stable, reliable and easy to drive, backed up by Red Bull topping the timesheets on both day 1 and day 3 of testing.<ref>{{cite report|url=https://www.formula1.com/en/latest/article.perez-and-red-bull-fastest-as-2023-pre-season-testing-comes-to-an-end-in.5DjdxdyxR9CCJwc9UTJSyX.html|date=23 Feb 2023|access-date=31 Mar 2023|website=www.formula1.com|title=Perez and Red Bull fastest as 2023 pre-season testing comes to an end in Bahrain|archive-date=29 March 2023|archive-url=https://web.archive.org/web/20230329002143/https://www.formula1.com/en/latest/article.perez-and-red-bull-fastest-as-2023-pre-season-testing-comes-to-an-end-in.5DjdxdyxR9CCJwc9UTJSyX.html|url-status=live}}</ref><ref>{{Cite report|url=https://www.telegraph.co.uk/formula-1/2023/02/24/formula-one-pre-season-testing-2023-live-bahrain-day-two/|date=24 Feb 2023|access-date=31 Mar 2023|website=www.telegraph.co.uk|title=Mercedes hit trouble in Bahrain as Red Bull look strong|archive-date=31 March 2023|archive-url=https://web.archive.org/web/20230331140144/https://www.telegraph.co.uk/formula-1/2023/02/24/formula-one-pre-season-testing-2023-live-bahrain-day-two/|url-status=live}}</ref> When asked about where the car improved relative to its predecessor, reigning champion Max Verstappen stated that the car improved 'everywhere'.<ref>{{cite web|url=https://www.crash.net/f1/news/1021316/1/everywhere-verstappen-s-ominous-warning-about-red-bull-s-improvement|date=2 Mar 2023|access-date=31 Mar 2023|title="Everywhere" – Max Verstappen's ominous warning about Red Bull's improvement for F1 2023|website=www.crash.net|archive-date=9 April 2023|archive-url=https://web.archive.org/web/20230409114506/https://www.crash.net/f1/news/1021316/1/everywhere-verstappen-s-ominous-warning-about-red-bull-s-improvement|url-status=live}}</ref>
+
+=== Opening rounds ===
+
+Despite encountering balance issues during free practice, the RB19 confirmed its pace at the opening round in [[2023 Bahrain Grand Prix|Bahrain]] by comfortably locking out the front row with Verstappen on pole position and Pérez alongside him in second.<ref>{{cite web|url=https://racingnews365.com/verstappen-explains-red-bull-problems-during-bahrain-gp|title=Verstappen explains persistent Red Bull issue during Bahrain GP|date=5 Mar 2023|access-date=31 Mar 2023|website=racingnews365.com|archive-date=31 March 2023|archive-url=https://web.archive.org/web/20230331103108/https://racingnews365.com/verstappen-explains-red-bull-problems-during-bahrain-gp|url-status=live}}</ref><ref>{{cite report|url=https://www.bahraingp.com/blog/news/verstappen-leads-red-bull-front-row-lock-out-for-f1-bahrain-gp-2023/|title=VERSTAPPEN LEADS RED BULL FRONT-ROW LOCK-OUT FOR F1 BAHRAIN GP 2023|date=4 Mar 2023|access-date=31 Mar 2023|website=www.bahraingp.com|archive-date=31 March 2023|archive-url=https://web.archive.org/web/20230331143212/https://www.bahraingp.com/blog/news/verstappen-leads-red-bull-front-row-lock-out-for-f1-bahrain-gp-2023/|url-status=live}}</ref> Although Pérez was beaten off the line by Ferrari driver [[Charles Leclerc]], Verstappen demonstrated the ominous race pace of the RB19 by pulling away from Leclerc at almost a second per lap during the opening stint. Pérez was ordered by his Red Bull engineer to stay behind Leclerc during the first stint to protect his tyres. Pérez stayed out until lap 17 where he pitted for the soft tyres. With Leclerc on slower hard tyres, Pérez quickly caught Leclerc and by lap 25 he managed to overtake Leclerc for second place. Mid-race, Verstappen reported some issues with his downshifts, but this didn't seem to hinder his pace.<ref>{{cite news|url=https://www.skysports.com/f1/news/12433/12834255/red-bulls-dominance-in-bahrain-not-as-smooth-as-it-looked-says-chief-technical-officer-adrian-newey#:~:text=Red%20Bull's%20dominance%20in%20Bahrain,officer%20Adrian%20Newey%20%7C%20F1%20News|date=16 Mar 2023|access-date=31 Mar 2023|title=Red Bull's dominance in Bahrain 'not as smooth as it looked', says chief technical officer Adrian Newey|website=www.skysports.com|archive-date=31 March 2023|archive-url=https://web.archive.org/web/20230331143209/https://www.skysports.com/f1/news/12433/12834255/red-bulls-dominance-in-bahrain-not-as-smooth-as-it-looked-says-chief-technical-officer-adrian-newey#:~:text=Red%20Bull's%20dominance%20in%20Bahrain,officer%20Adrian%20Newey%20%7C%20F1%20News|url-status=live}}</ref> Verstappen crossed the line to comfortably win in Bahrain, and Perez finished second to make it a Red Bull 1-2, with Verstappen finishing nearly 40 seconds ahead of third-place finisher [[Fernando Alonso]].<ref>{{cite report|url=https://www.autosport.com/f1/news/f1-race-results-max-verstappen-wins-2023-bahrain-gp-alonso-stars/10440187/|date=5 Mar 2023|access-date=31 Mar 2023|title=F1 race results: Max Verstappen wins 2023 Bahrain GP, Alonso stars|website=www.autosport.com|archive-date=31 March 2023|archive-url=https://web.archive.org/web/20230331143205/https://www.autosport.com/f1/news/f1-race-results-max-verstappen-wins-2023-bahrain-gp-alonso-stars/10440187/|url-status=live}}</ref>
+
+Red Bull looked set to dominate in [[2023 Saudi Arabian Grand Prix|Saudi Arabia]], with Verstappen and Pérez taking turns topping the timings in the three practice sessions allocated.<ref>{{cite report|url=https://racingnews365.com/verstappen-leads-hat-trick-of-sessions-in-jeddah|title=Verstappen completes hat trick of practice sessions in Jeddah|date=18 Mar 2023|access-date=4 Apr 2023|website=racingnews365.com|archive-date=4 April 2023|archive-url=https://web.archive.org/web/20230404170738/https://racingnews365.com/verstappen-leads-hat-trick-of-sessions-in-jeddah|url-status=live}}</ref> However, during Q2, Verstappen encountered a [[Drive shaft|driveshaft]] issue on his first flying lap, forcing him to abandon the rest of the session, and as a result, he wound up only fifteenth on the starting grid.<ref>{{cite web|title=Verstappen: "Anything is possible" from 15th after driveshaft failure|url=https://www.autosport.com/f1/news/verstappen-anything-is-possible-from-15th-in-saudi-f1-gp/10445483/|date=18 Mar 2023|access-date=4 Apr 2023|website=www.autosport.com|archive-date=4 April 2023|archive-url=https://web.archive.org/web/20230404171356/https://www.autosport.com/f1/news/verstappen-anything-is-possible-from-15th-in-saudi-f1-gp/10445483/|url-status=live}}</ref> Pérez took advantage of Verstappen's misfortune to take pole position for only the second time in his career.<ref>{{cite report|url=https://www.formula1.com/en/latest/article.perez-storms-to-pole-for-saudi-arabian-gp-as-verstappen-suffers-dramatic-q2.7gCZMp446nHFKrhFWrRi3d.html|title=Perez storms to pole for Saudi Arabian GP as Verstappen suffers dramatic Q2 exit|date=18 Mar 2023|access-date=4 Apr 2023|website=www.formula1.com|archive-date=31 March 2023|archive-url=https://web.archive.org/web/20230331041033/https://www.formula1.com/en/latest/article.perez-storms-to-pole-for-saudi-arabian-gp-as-verstappen-suffers-dramatic-q2.7gCZMp446nHFKrhFWrRi3d.html|url-status=live}}</ref> Pérez was passed by [[Fernando Alonso]] as the lights went out, but he successfully re-took first place on lap 4. From fifteenth on the grid, Verstappen overtook the cars ahead of him one by one, taking advantage of a safety car to make a pitstop, meaning he was running fourth at the restart. After the restart, he passed [[George Russell (racing driver)|George Russell]] and Fernando Alonso in quick succession to take second on lap 25, with Pérez around five seconds ahead. Around lap 37, Verstappen reported on team radio that he sensed some high-pitched noises, implying that he was bound to suffer another driveshaft failure.<ref>{{cite news|url=https://www.autosport.com/f1/news/verstappen-saudi-gp-vibrations-similar-to-q2-driveshaft-failure/10446384/|title=Verstappen: Saudi GP vibrations similar to Q2 driveshaft failure|date=20 Mar 2023|access-date=4 Apr 2023|website=www.autosport.com|archive-date=4 April 2023|archive-url=https://web.archive.org/web/20230404170738/https://www.autosport.com/f1/news/verstappen-saudi-gp-vibrations-similar-to-q2-driveshaft-failure/10446384/|url-status=live}}</ref> However, both drivers were able to cross the line to complete a Red Bull 1-2, with Pérez victorious and Verstappen finishing runner-up, taking the fastest lap on the final lap.<ref>{{cite report|url=https://www.skysports.com/f1/news/12040/12837981/saudi-arabian-gp-sergio-perez-holds-off-max-verstappen-to-seal-red-bull-one-two-in-jeddah|date=20 Mar 2023|title=Saudi Arabian GP: Sergio Perez holds off Max Verstappen to seal Red Bull one-two in Jeddah|access-date=4 Apr 2023|website=www.skysports.com|archive-date=20 March 2023|archive-url=https://web.archive.org/web/20230320234132/https://www.skysports.com/f1/news/12040/12837981/saudi-arabian-gp-sergio-perez-holds-off-max-verstappen-to-seal-red-bull-one-two-in-jeddah|url-status=live}}</ref> This was not without controversy, as Red Bull instructed both drivers via team radio to drive to a lap time delta of 1:33.0 during the closing stages.<ref>{{cite web|title=How Red Bull handled Perez and Verstappen's scrap for fastest lap in Jeddah|date=20 Mar 2023|access-date=4 Apr 2023|url=https://www.racefans.net/2023/03/20/transcript-red-bull-perez-verstappen-scrap-fastest-lap/|website=www.racefans.net|archive-date=4 April 2023|archive-url=https://web.archive.org/web/20230404171650/https://www.racefans.net/2023/03/20/transcript-red-bull-perez-verstappen-scrap-fastest-lap/|url-status=live}}</ref>
+
+The RB19 did not appear to handle anywhere near as smoothly in [[2023 Australian Grand Prix|Australia]], particularly in the hands of Sergio Pérez, who endured a torrid third practice session, ending up in the gravel traps frequently, suspecting brake issues on his car.<ref>{{cite web|url=https://www.motorsport.com/f1/news/perez-explains-brake-problem-that-left-him-a-passenger-in-australian-gp-q1/10451447/|title=Perez says brake problem made him "a passenger" in Q1 incident|date=1 Apr 2023|access-date=13 Apr 2023|website=www.motorsport.com|archive-date=13 April 2023|archive-url=https://web.archive.org/web/20230413221605/https://www.motorsport.com/f1/news/perez-explains-brake-problem-that-left-him-a-passenger-in-australian-gp-q1/10451447/|url-status=live}}</ref> This issue seemed to carry over into qualifying, where Pérez spun into the gravel at turn 3 during his first flying lap in Q1.<ref>{{cite web|title=Formula 1: Red Bull to investigate after Sergio Perez's 'terrible day' sees him start last for Australian GP|url=https://www.skysports.com/f1/news/12040/12847043/formula-1-red-bull-to-investigate-after-sergio-perezs-terrible-day-sees-him-start-last-for-australian-gp|date=1 Apr 2023|access-date=13 Apr 2023|website=www.skysports.com|archive-date=13 April 2023|archive-url=https://web.archive.org/web/20230413221605/https://www.skysports.com/f1/news/12040/12847043/formula-1-red-bull-to-investigate-after-sergio-perezs-terrible-day-sees-him-start-last-for-australian-gp|url-status=live}}</ref> As a result, this meant Pérez would start at the back of the grid. Meanwhile, Verstappen comfortably secured pole position despite further complaints about his gearbox's downshifts and a potential issue with his car's battery.<ref>{{cite report|title=Verstappen claims first ever Melbourne pole as Russell bags front row start|url=https://www.formula1.com/en/latest/article.verstappen-claims-first-ever-melbourne-pole-as-russell-bags-front-row-start.3IxM1nwxybesiW95o5C1sE.html|date=1 Apr 2023|access-date=13 Apr 2023|website=www.formula1.com|archive-date=8 April 2023|archive-url=https://web.archive.org/web/20230408064149/https://www.formula1.com/en/latest/article.verstappen-claims-first-ever-melbourne-pole-as-russell-bags-front-row-start.3IxM1nwxybesiW95o5C1sE.html|url-status=live}}</ref><ref>{{Cite web|url=https://www.autosport.com/f1/news/f1-australian-gp-verstappen-beats-mercedes-pair-to-pole/10451354/|title=F1 Australian GP: Verstappen beats Mercedes pair to pole, Perez starts last|date=1 Apr 2023|access-date=13 Apr 2023|website=www.autosport.com|archive-date=13 April 2023|archive-url=https://web.archive.org/web/20230413221604/https://www.autosport.com/f1/news/f1-australian-gp-verstappen-beats-mercedes-pair-to-pole/10451354/|url-status=live}}</ref> As a precaution, Red Bull replaced a raft of components on Pérez's car, resulting in a pit lane start.<ref>{{Cite news|url=https://www.formula1.com/en/latest/article.perez-and-bottas-to-start-from-the-pit-lane-for-the-australian-grand-prix.7z19QtJ6QEhQNv0bKNSe9i.html|title=Perez and Bottas to start from the pit lane for the Australian Grand Prix after parc ferme changes|date=2 Apr 2023|access-date=13 Apr 2023|website=www.formula1.com|archive-date=13 April 2023|archive-url=https://web.archive.org/web/20230413221604/https://www.formula1.com/en/latest/article.perez-and-bottas-to-start-from-the-pit-lane-for-the-australian-grand-prix.7z19QtJ6QEhQNv0bKNSe9i.html|url-status=live}}</ref> Verstappen was overtaken by [[Mercedes-Benz in Formula One|Mercedes]] drivers [[George Russell (racing driver)|George Russell]] and [[Lewis Hamilton]] on lap 1. Pérez gradually climbed up the order until on lap 7 [[Alex Albon|Alexander Albon]] crashed his Williams at turn 7, bringing out a safety car, which led Russell to pit for hard tyres, while Verstappen and Hamilton stayed out. On the next lap, a red flag was brought out, eliminating Russell as a threat for the race win as all drivers were able to change their tyres without any time loss, with Verstappen and Perez opting for another set of hard tyres. Verstappen remained in second at the restart, with Pérez dropping to fifteenth at the restart. On lap 13, Verstappen breezed past Hamilton to reclaim the lead of the race. After the restart, Pérez once again made progress up the order, climbing up to seventh by lap 53 before [[Kevin Magnussen]] crashed into the wall at turn 2, bringing out another red flag. At the next restart, Verstappen kept his lead into turn 1, but several incidents lower down the order hampered Pérez's progress, where he dropped to tenth position. A red flag was signalled before any driver completed the first sector, meaning that the cars would restart in the order they were before the second restart. As there was only one lap remaining, the drivers finished the race behind the safety car. Verstappen crossed the line to win in Australia, while Pérez benefitted from Gasly's retirement and Sainz's penalty at the second restart to take fifth.<ref>{{cite news|url=https://racer.com/2023/04/02/verstappen-wins-in-australia-amid-manic-restart-confusion/|title=Verstappen wins in Australia amid manic restart confusion|website=racer.com|date=2 Apr 2023|access-date=13 Apr 2023|archive-date=13 April 2023|archive-url=https://web.archive.org/web/20230413221604/https://racer.com/2023/04/02/verstappen-wins-in-australia-amid-manic-restart-confusion/|url-status=live}}</ref>
+
+=== Mid-season rounds ===
+[[File:RB19 Petersen.jpg|thumb|RB19 show-car at the [[Petersen Automotive Museum]] in Los Angeles, 2025]]
+Over the four-week break before the next race in Azerbaijan, Red Bull designed an upgrade package for the RB19, with modifications centring around the car's sidepods; the shape of the inlet and the underbite was altered to improve airflow to the ancillaries, coolers and radiators.<ref>{{Cite web|title=How Red Bull has further improved its dominant RB19 F1 car|url=https://www.autosport.com/f1/news/how-red-bull-has-further-improved-its-dominant-rb19-f1-car/10461716/|date=28 Apr 2023|access-date=15 May 2023|website=www.autosport.com|archive-date=14 May 2023|archive-url=https://web.archive.org/web/20230514093839/https://www.autosport.com/f1/news/how-red-bull-has-further-improved-its-dominant-rb19-f1-car/10461716/|url-status=live}}</ref>
+
+The [[2023 Azerbaijan Grand Prix|Azerbaijan Grand Prix]], which was dubbed a 'sprint weekend' due to its unique format, saw Red Bull beaten in qualifying for the first time, with [[Charles Leclerc]] grabbing pole position on Friday for the main race, with Verstappen and Perez qualifying second and third respectively.<ref>{{Cite news|title=F1 Confirms New Sprint Race Format Ahead Of Azerbaijan Grand Prix|url=https://www.si.com/fannation/racing/f1briefings/news/f1-confirms-new-sprint-race-format-ahead-of-azerbaijan-grand-prix-lm22|date=25 Apr 2023|access-date=10 May 2023|website=www.si.com|archive-date=11 May 2023|archive-url=https://web.archive.org/web/20230511165950/https://www.si.com/fannation/racing/f1briefings/news/f1-confirms-new-sprint-race-format-ahead-of-azerbaijan-grand-prix-lm22|url-status=live}}</ref><ref>{{Cite report|title=Azerbaijan GP: Charles Leclerc stuns Red Bulls to claim Baku pole for Ferrari|url=https://www.skysports.com/f1/news/12433/12868085/azerbaijan-gp-charles-leclerc-stuns-red-bulls-to-claim-baku-pole-for-ferrari|date=29 Apr 2023|access-date=10 May 2023|website=www.skysports.com|archive-date=11 May 2023|archive-url=https://web.archive.org/web/20230511165950/https://www.skysports.com/f1/news/12433/12868085/azerbaijan-gp-charles-leclerc-stuns-red-bulls-to-claim-baku-pole-for-ferrari|url-status=live}}</ref> This feat was repeated on Saturday sprint qualifying, with Pérez instead qualifying on the front row, and Verstappen in third. At the start of the sprint race, Verstappen tangled with George Russell, causing significant damage to his sidepod. Red Bull team principal [[Christian Horner]] suggested this damage cost him 'three-quarters of a second of a lap'.<ref>{{cite web|title=Christian Horner Provides Evidence to Suggest That Max Verstappen Would Have Beaten Charles Leclerc if He Didn't Have Damage|website=thesportsrush.com|url=https://thesportsrush.com/f1-news-christian-horner-provides-evidence-to-suggest-that-max-verstappen-would-have-beaten-charles-leclerc-if-he-didnt-have-damage/|access-date=10 May 2023|date=30 Apr 2023|archive-date=11 May 2023|archive-url=https://web.archive.org/web/20230511170329/https://thesportsrush.com/f1-news-christian-horner-provides-evidence-to-suggest-that-max-verstappen-would-have-beaten-charles-leclerc-if-he-didnt-have-damage/|url-status=live}}</ref> As a result, Verstappen lost third to Russell. A virtual safety car was brought out due to debris from the [[Scuderia AlphaTauri|Alphatauri]] of [[Yuki Tsunoda]], who hit the wall at turn 13. On lap 5, the race restarted, with Verstappen immediately passing Russell to take back third place. On lap 7, Pérez used DRS to pass Leclerc for the lead on the main straight, after which he streaked ahead into a comfortable lead. Verstappen spent the rest of the sprint race trying to pass Leclerc unsuccessfully. Pérez went on to win the sprint race, while Verstappen finished third despite suffering significant damage.<ref>{{Cite report|website=www.autosport.com|date=29 Apr 2023|access-date=10 May 2023|title=F1 results: Sergio Perez wins Azerbaijan GP sprint|url=https://www.autosport.com/f1/news/f1-results-sergio-perez-wins-azerbaijan-gp-sprint/10462601/|archive-date=11 May 2023|archive-url=https://web.archive.org/web/20230511170653/https://www.autosport.com/f1/news/f1-results-sergio-perez-wins-azerbaijan-gp-sprint/10462601/|url-status=live}}</ref> In the opening stint of the main race, both Verstappen and Pérez passed polesitter Leclerc on the main straight with ease on lap 3 and lap 6 respectively. Pérez generally remained within DRS range of Verstappen in the first ten laps, before a safety car was called out due to [[Nyck de Vries|Nyck De Vries]] clipping the wall at turn 5, but not before Verstappen made a pitstop for hard tyres. This allowed Pérez and Leclerc to pit for new tires without losing much time, relegating Verstappen to third. At the restart, Verstappen made short work of Leclerc to reclaim second, while Pérez took advantage of the squabbling behind to build a small gap to Verstappen. Pérez remained in the lead for the rest of the race to take the win, with Verstappen finishing second to complete the third Red Bull 1-2 of the season.<ref>{{cite report|website=www.theguardian.com|url=https://www.theguardian.com/sport/2023/apr/30/sergio-perez-holds-off-max-verstappen-to-win-azerbaijan-grand-prix|title=Sergio Pérez wins Azerbaijan Grand Prix amid Esteban Ocon pit lane chaos|access-date=10 May 2023|date=30 May 2023|archive-date=25 May 2024|archive-url=https://web.archive.org/web/20240525143233/https://www.theguardian.com/sport/2023/apr/30/sergio-perez-holds-off-max-verstappen-to-win-azerbaijan-grand-prix|url-status=live}}</ref>
+
+The effects of the RB19's upgrade would be more pronounced in [[2023 Miami Grand Prix|Miami]], with Verstappen topping the second and third free practices.<ref>{{Cite report|website=www.formula1.com|title=FP2: Red Bull's Verstappen shrugs off issue to top second Miami practice session as Leclerc crashes late on|url=https://www.formula1.com/en/latest/article.fp2-red-bulls-verstappen-shrugs-off-issue-to-top-second-miami-practice.7wNndu3ysjkazpRBq29ZcY.html|date=5 May 2023|access-date=15 May 2023|archive-date=15 May 2023|archive-url=https://web.archive.org/web/20230515050746/https://www.formula1.com/en/latest/article.fp2-red-bulls-verstappen-shrugs-off-issue-to-top-second-miami-practice.7wNndu3ysjkazpRBq29ZcY.html|url-status=live}}</ref><ref>{{Cite report|title=F1 Miami GP: Verstappen tops FP3 from Leclerc|date=6 May 2023|access-date=15 May 2023|url=https://www.autosport.com/f1/news/f1-miami-gp-verstappen-tops-fp3-from-leclerc/10466059/|website=www.autosport.com|archive-date=15 May 2023|archive-url=https://web.archive.org/web/20230515082830/https://www.autosport.com/f1/news/f1-miami-gp-verstappen-tops-fp3-from-leclerc/10466059/|url-status=live}}</ref> In qualifying, Pérez comfortably secured pole position, although Verstappen qualified only ninth due to an ill-timed red flag caused by Charles Leclerc crashing at turn 5.<ref>{{Cite report|website=www.skysports.com|url=https://www.skysports.com/f1/news/12433/12874843/miami-gp-qualifying-sergio-perez-takes-pole-as-charles-leclerc-crash-leaves-max-verstappen-ninth|date=7 May 2023|access-date=15 May 2023|title=Miami GP Qualifying: Sergio Perez takes pole as Charles Leclerc crash leaves Max Verstappen ninth|archive-date=15 May 2023|archive-url=https://web.archive.org/web/20230515212728/https://www.skysports.com/f1/news/12433/12874843/miami-gp-qualifying-sergio-perez-takes-pole-as-charles-leclerc-crash-leaves-max-verstappen-ninth|url-status=live}}</ref> Pérez, starting on medium tyres along with the other frontrunners, maintained first place into turn 1, while Verstappen on hard tyres gradually made up positions as the first stint progressed, making a double overtake on [[Kevin Magnussen]] and [[Charles Leclerc]] into turn 1 on lap 4 for sixth place, before passing [[George Russell (racing driver)|George Russell]], [[Pierre Gasly]], [[Carlos Sainz Jr.|Carlos Sainz]] and [[Fernando Alonso]] in succession to rise up to second place by lap 15. Pérez, who was around three seconds ahead of Verstappen at this moment, pitted for fresh hard tyres as his medium tyres began to lose performance. However, despite this, Verstappen lost little time to Pérez as he extended his stint on hard tyres to 46 laps, emerging only around 1.5 seconds behind Pérez when he pitted for new medium tyres. As such, Verstappen made use of his fresher tyres to overtake Pérez for the lead on lap 47. The order remained the same for the rest of the race, resulting in another one-two finish for Red Bull.<ref>{{Cite report|title=F1 – VERSTAPPEN POWERS TO VICTORY IN MIAMI FROM NINTH ON THE GRID, AS RED BULL FINISH 1-2|date=7 May 2023|access-date=15 May 2023|url=https://www.fia.com/news/f1-verstappen-powers-victory-miami-ninth-grid-red-bull-finish-1-2|website=www.fia.com|archive-date=15 May 2023|archive-url=https://web.archive.org/web/20230515214617/https://www.fia.com/news/f1-verstappen-powers-victory-miami-ninth-grid-red-bull-finish-1-2|url-status=live}}</ref>
+
+The [[2023 Monaco Grand Prix|Monaco Grand Prix]] marked differing fortunes for the RB19's drivers; while Verstappen topped all but the first practice session and just barely took pole position ahead of Fernando Alonso and [[Esteban Ocon]], Pérez' qualifying was brought to a halt after crashing out of the opening ''St. Devote'' corner,<ref>{{Cite web|url=https://www.autosport.com/f1/news/f1-monaco-gp-verstappen-edges-alonso-to-thrilling-pole-after-perez-crash/10474329/|title=F1 Monaco GP: Verstappen edges Alonso to thrilling pole after Perez crash|last=Boxall-Legge|first=Jake|website=Autosport.com|date=27 May 2023|access-date=3 June 2023|archive-date=27 May 2023|archive-url=https://web.archive.org/web/20230527191717/https://www.autosport.com/f1/news/f1-monaco-gp-verstappen-edges-alonso-to-thrilling-pole-after-perez-crash/10474329/|url-status=live}}</ref><ref>{{Cite web|url=https://www.autosport.com/f1/news/f1-qualifying-results-max-verstappen-takes-monaco-gp-pole/10474337/|title=F1 qualifying results: Max Verstappen takes Monaco GP pole|last=Bradley|first=Charles|website=Autosport.com|date=27 May 2023|access-date=3 June 2023|archive-date=27 May 2023|archive-url=https://web.archive.org/web/20230527191715/https://www.autosport.com/f1/news/f1-qualifying-results-max-verstappen-takes-monaco-gp-pole/10474337/|url-status=live}}</ref> a similar fate which had befouled him in the previous year's [[2022 Monaco Grand Prix|Monaco race]] and Australia earlier in the season. Starting from last on the grid, Pérez was only able to make up only four positions (including the retirements of [[Lance Stroll]] and [[Kevin Magnussen]]) and was further hindered by an accident between him and George Russell as rain started to trickle onto the Circuit de Monaco, and by the end of the race, was two laps down on teammate Verstappen, who won the race comfortably ahead of Fernando Alonso and Esteban Ocon.<ref>{{Cite web|url=https://www.autosport.com/f1/news/f1-race-results-max-verstappen-wins-wild-2023-monaco-gp-/10474825/|title=F1 race results: Max Verstappen wins wild 2023 Monaco GP|last=Bradley|first=Charles|date=28 May 2023|website=Autosport|access-date=3 June 2023|archive-date=29 May 2023|archive-url=https://web.archive.org/web/20230529114910/https://www.autosport.com/f1/news/f1-race-results-max-verstappen-wins-wild-2023-monaco-gp-/10474825/|url-status=live}}</ref><ref>{{Cite web|url=https://www.autosport.com/f1/news/f1-monaco-gp-verstappen-survives-late-rain-to-win-as-alonso-gambles/10474817/|title=F1 Monaco GP: Verstappen survives late rain to defeat Alonso|last=Boxall-Legge|first=Jake|date=28 May 2023|website=Autosport|access-date=3 June 2023|archive-date=5 June 2023|archive-url=https://web.archive.org/web/20230605013731/https://www.autosport.com/f1/news/f1-monaco-gp-verstappen-survives-late-rain-to-win-as-alonso-gambles/10474817/|url-status=live}}</ref>
+
+== Complete Formula One results ==
+{{hidden
+| style = width: 25%;
+| headerstyle = background: #ccccff; font-size: 110%;
+| contentstyle = text-align: center; color: green;
+| header = Key
+| content = {{F1 driver results legend 8}}
+}}
+<div style="overflow-x: auto; margin: 1em 0">
+{| class="wikitable" style="text-align:center; font-size:90%"
+|-
+! rowspan="2" | Year
+! rowspan="2" | Entrant
+! rowspan="2" | Power unit
+! rowspan="2" | Tyres
+! rowspan="2" | Driver name
+! colspan="22" | Grands Prix
+! rowspan="2" | Points
+! rowspan="2" | {{abbr|WCC pos.|World Constructor' Championship position}}
+|-
+![[2023 Bahrain Grand Prix|BHR]]
+![[2023 Saudi Arabian Grand Prix|SAU]]
+![[2023 Australian Grand Prix|AUS]]
+![[2023 Azerbaijan Grand Prix|AZE]]
+![[2023 Miami Grand Prix|MIA]]
+![[2023 Monaco Grand Prix|MON]]
+![[2023 Spanish Grand Prix|ESP]]
+![[2023 Canadian Grand Prix|CAN]]
+![[2023 Austrian Grand Prix|AUT]]
+![[2023 British Grand Prix|GBR]]
+![[2023 Hungarian Grand Prix|HUN]]
+![[2023 Belgian Grand Prix|BEL]]
+![[2023 Dutch Grand Prix|NED]]
+![[2023 Italian Grand Prix|ITA]]
+![[2023 Singapore Grand Prix|SIN]]
+![[2023 Japanese Grand Prix|JPN]]
+![[2023 Qatar Grand Prix|QAT]]
+![[2023 United States Grand Prix|USA]]
+![[2023 Mexico City Grand Prix|MXC]]
+![[2023 São Paulo Grand Prix|SAP]]
+![[2023 Las Vegas Grand Prix|LVG]]
+![[2023 Abu Dhabi Grand Prix|ABU]]
+|-
+! rowspan="2" | {{F1|2023}}
+| rowspan="2" | [[Oracle Red Bull Racing]]
+| rowspan="2" | [[Honda in Formula One|Honda]] RBPTH001
+| rowspan="2" | {{tire|Pirelli}}
+|align=left|{{nowrap|{{flagicon|MEX}} [[Sergio Pérez]]}}
+|{{F1R2023|PER|BHR}}
+|{{F1R2023|PER|SAU}}
+|{{F1R2023|PER|AUS}}
+|{{F1R2023|PER|AZE}}
+|{{F1R2023|PER|MIA}}
+|{{F1R2023|PER|MON}}
+|{{F1R2023|PER|ESP}}
+|{{F1R2023|PER|CAN}}
+|{{F1R2023|PER|AUT}}
+|{{F1R2023|PER|GBR}}
+|{{F1R2023|PER|HUN}}
+|{{F1R2023|PER|BEL}}
+|{{F1R2023|PER|NED}}
+|{{F1R2023|PER|ITA}}
+|{{F1R2023|PER|SIN}}
+|{{F1R2023|PER|JPN}}
+|{{F1R2023|PER|QAT}}
+|{{F1R2023|PER|USA}}
+|{{F1R2023|PER|MXC}}
+|{{F1R2023|PER|SAP}}
+|{{F1R2023|PER|LVG}}
+|{{F1R2023|PER|ABU}}
+!rowspan="2" style="background:#ffffbf;"|860
+!rowspan="2" style="background:#ffffbf;"|1st
+|-
+|align=left|{{nowrap|{{flagicon|NLD}} [[Max Verstappen]]}}
+|{{F1R2023|VER|BHR}}
+|{{F1R2023|VER|SAU}}
+|{{F1R2023|VER|AUS}}
+|{{F1R2023|VER|AZE}}
+|{{F1R2023|VER|MIA}}
+|{{F1R2023|VER|MON}}
+|{{F1R2023|VER|ESP}}
+|{{F1R2023|VER|CAN}}
+|{{F1R2023|VER|AUT}}
+|{{F1R2023|VER|GBR}}
+|{{F1R2023|VER|HUN}}
+|{{F1R2023|VER|BEL}}
+|{{F1R2023|VER|NED}}
+|{{F1R2023|VER|ITA}}
+|{{F1R2023|VER|SIN}}
+|{{F1R2023|VER|JPN}}
+|{{F1R2023|VER|QAT}}
+|{{F1R2023|VER|USA}}
+|{{F1R2023|VER|MXC}}
+|{{F1R2023|VER|SAP}}
+|{{F1R2023|VER|LVG}}
+|{{F1R2023|VER|ABU}}
+|-
+! colspan="29" | Reference:<ref name="Team">{{Cite web|url=https://www.formula1.com/en/results.html/2023/team.html|title=2023 Constructor Standings|website=Formula1.com|date=5 March 2023|accessdate=2022-03-05|archive-date=19 November 2023|archive-url=https://web.archive.org/web/20231119174909/https://www.formula1.com/en/results.html/2023/team.html|url-status=live}}</ref><ref name="Car">{{Cite web|url=https://www.statsf1.com/en/red-bull-rb19.aspx|title=Red Bull Racing RB19|website=StatsF1|date=5 March 2023|accessdate=2022-03-05|archive-date=5 March 2023|archive-url=https://web.archive.org/web/20230305130904/https://www.statsf1.com/en/red-bull-rb19.aspx|url-status=live}}</ref>
+|}
+</div>
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{official website|https://www.redbullracing.com/int-en/}}
+
+{{F1 cars 2023}}
+{{Red Bull Racing}}
+
+{{DEFAULTSORT:Red Bull RB19}}
+[[Category:2023 Formula One season cars]]
+[[Category:Red Bull Formula One cars]]
+[[Category:Formula One championship–winning cars]]

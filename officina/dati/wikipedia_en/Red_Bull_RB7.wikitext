@@ -1,0 +1,203 @@
+{{Short description|2011 Formula One car}}
+{{Use dmy dates|date=February 2023}}
+{{Infobox racing car
+| name = Red Bull RB7
+| image = S Vettel 3 Monza 2011 (cropped).jpg
+| caption = Sebastian Vettel driving the RB7 at the {{F1 GP|2011|Italian}}
+| image_size = 270px
+| category = [[Formula One]]
+| constructor = [[Red Bull Racing|Red Bull]]
+| designer = [[Adrian Newey]] {{smaller|(Chief Technical Officer)}}<br>[[Rob Marshall (Formula One)|Rob Marshall]] {{smaller|(Chief Designer)}}<br />[[Mark Ellis (Formula One)|Mark Ellis]] {{smaller|(Chief Engineer, Performance)}}<br /> [[Giles Wood]] {{smaller|(Chief Engineer, Simulation and Analysis)}}<br /> [[Steve Winstanley]] {{smaller|(Deputy Chief Designer, Composites and Structures)}}<br /> [[David Worner]] {{smaller|(Deputy Chief Designer, Mechanics and Suspension)}}<br /> [[Rob Gray (engineer)|Rob Gray]] {{smaller|(Head of R&D)}} <br>[[Peter Prodromou]] {{smaller|(Chief Engineer, Aerodynamics)}}<br /> [[Dan Fallows]] {{smaller|(Chief Aerodynamicist)}}
+| predecessor = [[Red Bull RB6]]
+| successor = [[Red Bull RB8]]
+| drivers = 1. {{flagicon|GER}} [[Sebastian Vettel]] <br/>2. {{flagicon|AUS}} [[Mark Webber (racing driver)|Mark Webber]]
+| technical_ref = <ref>{{cite web |title=Red Bull RB7 Renault |url=https://www.f1technical.net/f1db/cars/978/red-bull-rb7 |website=F1Technical.net |access-date=16 September 2016}}</ref>
+| chassis = carbon-fibre and honeycomb composite [[monocoque]], designed and built in-house, carrying engine as fully stressed member
+| front_suspension = Aluminium alloy uprights, carbon-composite double [[Double wishbone suspension|wishbones]] with springs and anti-roll bar, push rod-actuated [[Multimatic]] dampers
+| rear_suspension = ''as front'', except pull rod-actuated rear dampers
+| length = {{convert|NNNN|mm|in|1|abbr=on}}
+| width = {{convert|NNNN|mm|in|1|abbr=on}}
+| height = {{convert|NNNN|mm|in|1|abbr=on}}
+| track = {{convert|NNNN|mm|in|1|abbr=on}}
+| wheelbase = {{convert|NNNN|mm|in|1|abbr=on}}
+| engine_name = [[Renault Sport F1|Renault]] RS27-2011
+| capacity = {{convert|2400|cc|cuin|1|abbr=on}}
+| configuration = 90° [[V8 engine|V8]], limited to 18,000 RPM with KERS
+| aspiration = [[naturally aspirated]]
+| engine_position = [[MR layout|mid-mounted]]
+| power = >750 hp @ 18,000 rpm<ref>{{cite web |url=https://www.redbullracing.com/int-en/cars/rb7 |title=RB7 |website=RedBullRacing.com |access-date=27 July 2026}}</ref>
+| gearbox_name = 
+| gears = Seven-speed semi-automatic gearbox with reverse gear
+| transmission_type = Hydraulic system for power shift and clutch operation
+| differential = 
+| weight = {{convert|640|kg|lb|0|abbr=on}} {{smaller|(including driver)}}
+| fuel = [[TotalEnergies|Total]]
+| tyres = [[Pirelli]] P Zero<br />OZ Wheels (front and rear): 13"
+| debut = [[2011 Australian Grand Prix]]
+| first_win = [[2011 Australian Grand Prix]]
+| last_win = [[2011 Brazilian Grand Prix]]
+| last_event = [[2011 Brazilian Grand Prix]]
+| races = 19
+| wins = 12
+| poles = 18
+| fastest_laps = 10
+| podiums = 27
+| constructors_championships = 1 ({{F1|2011}})
+| drivers_championships = 1 ({{F1|2011}}, [[Sebastian Vettel]])
+}}
+
+The '''Red Bull RB7''' is a [[Formula One]] [[racing car]] designed by the [[Red Bull Racing]] team for the [[2011 Formula One season]]. It was driven by defending champion [[Sebastian Vettel]] and [[Australia]]n driver [[Mark Webber (racing driver)|Mark Webber]] for the third year running. The highly competitive and reliable RB7 took 12 victories and 27 podiums as Red Bull took the Constructors' Championship and Vettel taking the Drivers' Championship title that year.
+
+==Season summary==
+The car was launched at the [[Circuit Ricardo Tormo]] in [[Valencia, Spain]] on 1 February 2011.<ref>{{cite news |title=RB7 Launch Date Announced |url=http://www.redbullracing.com/cs/Satellite/en_INT/Article/RB7-Launch-Date-Announced-021242949958471?refmod=ContentFeed&refmodpos=A1 |work=[[Red Bull Racing]] |date=20 January 2011 |access-date=16 September 2016 |url-status=dead |archive-url=https://web.archive.org/web/20110123013634/http://www.redbullracing.com/cs/Satellite/en_INT/Article/RB7-Launch-Date-Announced-021242949958471?refmod=ContentFeed&refmodpos=A1 |archive-date=23 January 2011}}</ref> Sebastian Vettel was the first driver to test the car.<ref>{{cite news |title=Driver line-up set for first F1 test of 2011 |url=http://www.f1fanatic.co.uk/2011/01/29/driver-line-up-set-for-first-f1-test-of-2011/ |first=Keith |last=Collantine |work=F1 Fanatic |publisher=Keith Collantine |date=29 January 2011 |access-date=31 January 2011}}</ref>
+
+The car was fastest throughout [[Circuit de Catalunya|Barcelona]] testing with Vettel at the wheel. It won the first race of the season at [[Melbourne Grand Prix Circuit|Melbourne]] with Vettel, whilst Webber finished fifth. In the nineteen races of the 2011 season, the RB7 only failed to finish in the top five twice, when Mark Webber crashed out of the {{F1GP|2011|Italian}} and when Sebastian Vettel retired from the {{F1 GP|2011|Abu Dhabi}}.
+
+[[File:Interlagos 2011 box (cropped).jpg|thumb|left|Webber leaving the pit lane during [[2011 Brazilian Grand Prix|Brazilian Grand Prix]], in what would be his only victory of the year]]
+
+Vettel used the RB7 to claim the 2011 World Drivers' Championship in [[2011 Japanese Grand Prix|Japan]] and Red Bull won the World Constructors' Championship the following weekend in [[2011 Korean Grand Prix|South Korea]]. The car achieved three 1-2 finishes during the season. It is one of the most dominant Formula One cars ever built, winning 12 of the 19 races and claiming all but one pole position in the 2011 season, in part due to the innovative but controversial exhaust-blown [[Diffuser_(automotive)|diffuser]].
+
+Sebastian Vettel, who (since joining [[Scuderia Toro Rosso]]) makes a habit of naming his cars, named his RB7 chassis ''Kinky Kylie''.<ref>{{cite news |last1=Weaver |first1=Paul |title=Red Bull's Sebastian Vettel enjoys perfect day with Kinky Kylie |url=https://www.theguardian.com/sport/2011/mar/28/sebastian-vettel-red-bull-australian-grand-prix |work=[[The Guardian]] |date=28 March 2011 |language=en}}</ref>
+
+The RB7 was the first Red Bull car to assume [[Renault F1|Renault]] full-works team partnership status<ref>{{cite news |title=Red Bull now Renault's works team – Horner |url=http://www.motorsport.com/f1/news/f1-red-bull-now-renault-s-works-team-horner/411557/ |work=[[Motorsport.com]] |date=14 September 2011 |access-date=22 February 2023 |archive-url=https://web.archive.org/web/20230216153547/https://www.motorsport.com/f1/news/f1-red-bull-now-renault-s-works-team-horner/411557/ |archive-date=16 February 2023 |url-status=live}}</ref> after the Renault F1 Team was rebranded to [[Lotus Renault GP]] and later [[Lotus F1|Lotus F1 Team]] following Renault's sale of their 25 percent stake in the team to [[Lotus Cars]] in late 2010.<ref>{{cite news |title=Lotus buys Renault stake as legendary F1 name doubles its presence |url=https://edition.cnn.com/2010/SPORT/motorsport/12/08/motorsport.lotus.renault.f1/index.html |work=CNN |date=8 December 2010 |language=en}}</ref> The RB7 was also the first-ever [[KERS]]-equipped [[Formula One car]] to win the constructors' title.
+
+==Sponsorship and livery==
+The livery is the team's traditional one, featuring blue and yellow colors and a large red bull on the engine cover. Starting this year, the sponsor Infiniti has been added; in the years to follow, it would come to occupy increasingly prominent spaces.
+
+From the Hungarian Grand Prix onwards, the sponsor [[ServusTV]] appeared on the endplate of the car's rear wing. At the Japanese Grand Prix, the sponsor [[7-Eleven]] appeared on the endplate of the car's [[Bargeboard (aerodynamics)|bargeboards]]. At the Brazilian Grand Prix, the Brazilian telecommunications company [[Sky Brazil|Sky]] logo could be seen on the [[Bargeboard (aerodynamics)|bargeboard]] of the cars.
+
+==Later uses==
+[[File:Brendon Hartley Driving an RB7 for Red Bull Racing at the 2025 Adelaide Grand Final - 15.jpg|thumb|right|[[Brendon Hartley]] driving the RB7 during the [[2025 Supercars Championship|2025 Adelaide 500]]]]
+
+After the 2011 season, the RB7 was frequently used in demonstrations and rewrapped in different liveries throughout the years:
+* On 15 March 2014 [[Daniel Ricciardo]] raced an RB7 against a [[Royal Australian Air Force]] (RAAF) [[F/A-18 Hornet]], piloted by RAAF [[Aircraft pilot|pilot]] [[Michael Keightley]].<ref>{{cite news |url=https://www.redbull.com/int-en/f1-v-jet-fighter |title=Red Bull v Hornet: Ricciardo joins the RAAF |work=Redbull.com |publisher=[[Red Bull GmbH|Red Bull]] |date=15 March 2014 |access-date=28 August 2020}}</ref>
+* On 14 January 2016, the RB7 was used by future Red Bull driver [[Max Verstappen]] to make a snow demonstration run at [[Kitzbühel]].<ref>{{Cite news |url=https://www.skysports.com/f1/news/31381/10129976/watch-max-verstappen-tackles-ski-slope-in-red-bull-f1-car |title=F1 in the snow as Max Verstappen tackles ski slope in Red Bull car |date=16 January 2016 |access-date=27 March 2025 |work=[[Sky Sports]] |archive-url=https://web.archive.org/web/20160630022404/https://www.skysports.com/f1/news/31381/10129976/watch-max-verstappen-tackles-ski-slope-in-red-bull-f1-car |archive-date=30 June 2016 |url-status=live}}</ref>
+* On 4 February 2023, the RB7 was used by [[New Zealand]] [[Formula Two|Formula 2]] driver [[Liam Lawson]] to make a demonstration lap of the [[Mount Panorama Circuit|Mount Panorama]] race track in between practice and qualifying sessions for the [[2023 Bathurst 12 Hour|2023 Liqui Moly Bathurst 12 Hour]].<ref>{{cite news |last1=Leeuwen |first1=Andrew van |title=Lawson to drive Red Bull F1 car at Bathurst |url=https://www.autosport.com/intercontinental-gt-challenge/news/lawson-to-drive-red-bull-f1-car-at-bathurst/10425120/ |work=[[Autosport]] |date=27 January 2023 |language=en}}</ref><ref>{{cite web |title=Kiwi star Liam Lawson to drive Oracle Red Bull Racing F1 car at Bathurst |url=https://www.bathurst12hour.com.au/news/kiwi-star-liam-lawson-to-drive-oracle-red-bull-racing-f1-car-at-bathurst/ |website=Bathurst 12 Hour |access-date=6 February 2023 |language=en-AU}}</ref>
+* On 15 March 2025, the Brazilian city of [[Curitiba]], Paraná staged a Red Bull Showrun with two RB7s. A Red Bull Racing-liveried example was driven by [[Patrick Friesacher]], and a Racing Bulls-liveried example by [[Scott Speed]]. This event mobilized over 100,000 people to watch and was an absolute success.<ref>{{Cite news |url=https://motor1.uol.com.br/news/753643/redbull-showrun-curitiba-brasil-evento/ |title=Curitiba recebe Red Bull Showrun e encanta com velocidade e adrenalina |date=16 March 2025 |work=[[Motor1]] |archive-url=https://web.archive.org/web/20250317181320/https://motor1.uol.com.br/news/753643/redbull-showrun-curitiba-brasil-evento/ |archive-date=17 March 2025 |language=pt |url-status=live |trans-title=Curitiba hosts Red Bull Showrun and enchants with speed and adrenaline |access-date=27 March 2025}}</ref>
+* On 2 April 2025, these cars reappeared with the same liveries during the Red Bull Showrun x Powered by Honda event at [[Tokyo]] ahead of the Japanese Grand Prix.
+* On 8 June 2025 the same cars participated in Red Bull Showrun [[Sofia]] and were driven by [[David Coulthard]] and [[Nikola Tsolov]].
+* On 26 July 2025, the Lithuanian city of [[Klaipėda]] organized the second Red Bull Showrun in [[Lithuania]]. The car was driven by [[Patrick Friesacher]].
+* On 13 September 2025, the car took part of the Red Bull Motormania in [[Magny-Cours]] in France. Two RB7s were driven by F1 driver [[Isack Hadjar]] and former F1 driver [[Sébastien Buemi]]. They notably demonstrated with former [[MotoGP]] rider [[Dani Pedrosa]] and multiple [[World Rally Championship|WRC]] champion [[Sébastien Loeb]], each with their own machinery.
+* On 27-30 November 2025, these cars participated in the Red Bull Demo Run where they did on track demonstrations for the [[Adelaide 500|Adelaide Grand Final]] at the [[Adelaide Street Circuit]] in Australia. Two RB7s were driven by Former F1 drivers [[David Coulthard]], [[Scott Speed]] and [[Brendon Hartley]].
+* On 21 February 2026, one of the cars caught fire during the Red Bull Showrun in [[Marina Green]] [[San Francisco]], while the Red Bull and [[Racing Bulls]] teams' reserve driver [[Yuki Tsunoda]] was doing demonstrations for the fans. Yuki was forced to jump out the RB7 by the fire.<ref>{{cite web |url=https://www.redbull.com/us-en/events/red-bull-showrun-san-fran |title=Red Bull Showrun San Francisco Presented By Ford |website=Redbull.com |publisher=[[Red Bull GmbH|Red Bull]] |access-date=22 February 2026 |archive-url=https://web.archive.org/web/20260219170040/https://www.redbull.com/us-en/events/red-bull-showrun-san-fran/ |archive-date=19 February 2026 |url-status=live}}</ref><ref>{{cite news |last=Harden |first=Oliver |url=https://www.planetf1.com/news/yuki-tsunoda-red-bull-fire |title=Watch: Yuki Tsunoda makes quick escape as Red Bull catches fire during show run |work=planetf1.com |publisher=Planet Sport Limited |date=22 February 2026 |access-date=22 February 2026}}</ref>
+* On 25 July 2026 (postponed from July 18 due to air quality concerns), these cars participated in the Red Bull Showrun, doing track demonstrations in Dearborn Michigan.
+
+== Complete Formula One results ==
+([[:Template:F1 driver results legend 2|key]]) (results in '''bold''' indicate pole position; results in ''italics'' indicate fastest lap)
+{| class="wikitable" style="text-align:center; font-size:95%"
+|-
+! Year
+! Entrant
+! Engine
+! Tyres
+! Drivers
+! 1
+! 2
+! 3
+! 4
+! 5
+! 6
+! 7
+! 8
+! 9
+! 10
+! 11
+! 12
+! 13
+! 14
+! 15
+! 16
+! 17
+! 18
+! 19
+! Points
+! WCC
+|-
+!rowspan=3| {{F1|2011}}
+|rowspan=3| [[Red Bull Racing]]
+|rowspan=3| [[Renault Sport F1|Renault]] ''RS27'' [[V8 engine|V8]]
+|rowspan=3| {{tire|Pirelli}}
+|
+| [[2011 Australian Grand Prix|AUS]]
+| [[2011 Malaysian Grand Prix|MAL]]
+| [[2011 Chinese Grand Prix|CHN]]
+| [[2011 Turkish Grand Prix|TUR]]
+| [[2011 Spanish Grand Prix|ESP]]
+| [[2011 Monaco Grand Prix|MON]]
+| [[2011 Canadian Grand Prix|CAN]]
+| [[2011 European Grand Prix|EUR]]
+| [[2011 British Grand Prix|GBR]]
+| [[2011 German Grand Prix|GER]]
+| [[2011 Hungarian Grand Prix|HUN]]
+| [[2011 Belgian Grand Prix|BEL]]
+| [[2011 Italian Grand Prix|ITA]]
+| [[2011 Singapore Grand Prix|SIN]]
+| [[2011 Japanese Grand Prix|JPN]]
+| [[2011 Korean Grand Prix|KOR]]
+| [[2011 Indian Grand Prix|IND]]
+| [[2011 Abu Dhabi Grand Prix|ABU]]
+| [[2011 Brazilian Grand Prix|BRA]]
+|rowspan=3 style="background-color:#ffffbf"| '''650'''
+|rowspan=3 style="background-color:#ffffbf"| '''1st'''
+|-
+| {{flagicon|GER}} [[Sebastian Vettel]]
+|style="background-color:#ffffbf"| '''1'''
+|style="background-color:#ffffbf"| '''1'''
+|style="background-color:#DFDFDF"| '''2'''
+|style="background-color:#ffffbf"| '''1'''
+|style="background-color:#ffffbf"| 1 
+|style="background-color:#ffffbf"| '''1'''
+|style="background-color:#DFDFDF"| '''2'''
+|style="background-color:#ffffbf"| '''''1'''''
+|style="background-color:#DFDFDF"| 2
+|style="background-color:#dfffdf"| 4
+|style="background-color:#dfdfdf"| '''2'''
+|style="background-color:#ffffbf"| '''1''' 
+|style="background-color:#ffffbf"| '''1'''  
+|style="background-color:#ffffbf"| '''1'''
+|style="background-color:#ffdf9f"| '''3'''
+|style="background-color:#ffffbf"| ''1'' 
+|style="background-color:#ffffbf"| '''''1'''''
+|style="background-color:#efcfff"| '''Ret'''
+|style="background-color:#dfdfdf"| '''2'''
+|-
+| {{flagicon|AUS}} [[Mark Webber (racing driver)|Mark Webber]]
+|style="background-color:#dfffdf"| 5
+|style="background-color:#dfffdf"| ''4''
+|style="background-color:#ffdf9f"| ''3''
+|style="background-color:#DFDFDF"| ''2''
+|style="background-color:#dfffdf"| '''4'''
+|style="background-color:#dfffdf"| ''4''
+|style="background-color:#ffdf9f"| 3
+|style="background-color:#ffdf9f"| 3
+|style="background-color:#ffdf9f"| '''3'''
+|style="background-color:#ffdf9f"| '''3'''
+|style="background-color:#dfffdf"| 5
+|style="background-color:#DFDFDF"| ''2''
+|style="background-color:#efcfff"| Ret
+|style="background-color:#ffdf9f"| 3
+|style="background-color:#dfffdf"| 4
+|style="background-color:#ffdf9f"| 3
+|style="background-color:#dfffdf"| 4 
+|style="background-color:#dfffdf"| ''4'' 
+|style="background-color:#ffffbf"| ''1''
+|}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+{{commons category}}
+
+{{s-start}}
+{{s-ach|aw}}
+{{succession box | before = [[Red Bull RB6]] | title = [[Autosport]]<br />Racing Car Of The Year | after = [[Red Bull RB8]] | years = 2011}}
+{{s-end}}
+
+{{RBR}}
+{{F1 cars 2011}}
+{{Red Bull}}
+
+{{DEFAULTSORT:Red Bull RB07}}
+[[Category:Red Bull Formula One cars]]
+[[Category:Formula One championship–winning cars]]

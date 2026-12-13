@@ -1,0 +1,185 @@
+{{Short description|Formula One racing car}}
+{{Infobox racing car
+| name = Red Bull RB9
+| image = Sebastian Vettel 2013 Malaysia FP1.jpg
+| image_size = 250px
+| caption = The RB9 driven by Sebastian Vettel during the {{F1 GP|2013|Malaysian}}
+| category = [[Formula One]]
+| constructor = [[Red Bull Racing|Red Bull]]
+| designer = [[Adrian Newey]] {{smaller|(Chief Technical Officer)}}<br>[[Rob Marshall (Formula One)|Rob Marshall]] {{smaller|(Chief Designer)}}<br />[[Mark Ellis (Formula One)|Mark Ellis]] {{smaller|(Chief Engineer, Performance)}}<br /> [[Giles Wood]] {{smaller|(Chief Engineer, Simulation and Analysis)}}<br /> [[Steve Winstanley]] {{smaller|(Deputy Chief Designer, Composites and Structures)}}<br /> [[David Worner]] {{smaller|(Deputy Chief Designer, Mechanics and Suspension)}}<br /> [[Rob Gray (engineer)|Rob Gray]] {{smaller|(Head of R&D)}} <br>[[Peter Prodromou]] {{smaller|(Chief Engineer, Aerodynamics)}}<br /> [[Dan Fallows]] {{smaller|(Chief Aerodynamicist)}}
+| predecessor = [[Red Bull RB8]]
+| successor = [[Red Bull RB10]]
+| entrants = [[Red Bull Racing|Infiniti Red Bull Racing]]
+| drivers = 1. {{flagicon|DEU}} [[Sebastian Vettel]]<ref name="Vettel">{{cite news|title=Horner pleased to end Vettel rumours|url=http://www.autosport.com/news/report.php/id/89914|first=Matt|last=Beer|work=[[Autosport]]|publisher=[[Haymarket Media Group|Haymarket Publications]]|date=14 March 2011|access-date=7 January 2013}}</ref><br>2. {{flagicon|AUS}} [[Mark Webber (racing driver)|Mark Webber]]<ref name="Webber">{{cite news|title=Webber will stay with Red Bull Racing for the 2013 Formula 1 season|url=http://www.autosport.com/news/report.php/id/101114|first=Matt|last=Beer|work=Autosport.com|publisher=[[Haymarket Media Group|Haymarket Publications]]|date=10 July 2012|access-date=7 January 2012}}</ref>
+| technical_ref = <ref name=RBRCar>{{cite web |title= Red Bull Racing Car |url= http://www.infiniti-redbullracing.com/cs/Satellite/en_INT/Red-Bull-Racing-Car/001242807166675 |work= Infinity-RedBullRacing.com |publisher= Red Bull Racing Ltd. |access-date= 6 February 2013 |url-status=usurped |archive-url= https://web.archive.org/web/20130203085320/http://www.infiniti-redbullracing.com/cs/Satellite/en_INT/Red-Bull-Racing-Car/001242807166675 |archive-date= 3 February 2013 }}</ref>
+| chassis = [[Carbon-fiber-reinforced polymer|Carbon fibre]] Composite monocoque structure, designed and built in-house, carrying the Renault V8 engine as a fully-stressed member.
+| front_suspension = Aluminium alloy uprights, carbon-composite double wishbone with springs and anti-roll bar, multi-matic dampers
+| rear_suspension = ''Same as front''
+| brakes = Brembo callipers. Carbon discs and pads
+| engine_name = [[Mecachrome]]-built [[Renault in Formula One|Renault]] RS27-2013
+| capacity = {{convert|2.4|L|cuin|0|abbr=on}}
+| configuration = [[V8 engine|V8]] (90°).
+| power = {{convert|750|hp|abbr=on}}<ref>{{cite web | url=https://www.redbullracing.com/int-en/cars/rb9/ | title=The Cars }}</ref>
+| aspiration = [[Naturally aspirated engine|Naturally aspirated]], 18,000 rpm limited with [[Kinetic energy recovery system|KERS]],
+| engine_position = [[Rear mid-engine, rear-wheel-drive layout|mid-mounted]].
+| gearbox_name = [[Red Bull Racing|Red Bull Technology]]
+| gears = <br />Seven-speed, longitudinally mounted with hydraulic system for power shift and clutch operation. AP racing clutch.
+| transmission_type = [[Semi-automatic transmission|semi-automatic]] hydraulic paddle shift gearbox including reverse.
+| length = {{convert|5080|mm|in|0|abbr=on}}
+| width = {{convert|1800|mm|in|0|abbr=on}}
+| height = {{convert|950|mm|in|0|abbr=on}}
+| track = {{convert|NNNN|mm|in|1|abbr=on}}
+| wheelbase = {{convert|3100|mm|in|0|abbr=on}}
+| weight = {{convert|642|kg|lb|0|abbr=on}} including driver and fuel
+| fuel = [[TotalEnergies|Total]] 94.25% 102 [[Octane number|RON]] [[unleaded gasoline]] + 5.75% [[biofuel]]
+| lubricants = [[TotalEnergies|Total]] Quartz 7000
+| tyres = [[Pirelli]] P Zero radial dry slick and Pirelli Cinturato intermediate-wet treaded tyres<ref>{{cite news|title=F1 teams expert enough to avoid early tyre struggles&nbsp;– Ross Brawn|url=http://www.autosport.com/news/report.php/id/104797|first1=Jonathan|last1=Noble|first2=Matt|last2=Beer|work=Autosport.com|publisher=[[Haymarket Group|Haymarket Publications]]|date=11 December 2013|access-date=7 January 2013}}</ref><br/>[[OZ Group|O.Z. Racing]] forged magnesium alloy wheels.front: 12.0in x 13in diam., rear: 13.7in x 13in diam.
+| debut = [[2013 Australian Grand Prix]]
+| first_win = [[2013 Malaysian Grand Prix]]
+| last_win = [[2013 Brazilian Grand Prix]]
+| last_event = 2013 Brazilian Grand Prix
+| races = 19
+| wins = 13
+| poles = 11
+| fastest_laps = 12
+| podiums = 24
+| constructors_championships = 1 ({{F1|2013}})
+| drivers_championships = 1 ({{F1|2013}}, [[Sebastian Vettel]])
+}}
+
+The '''Red Bull RB9''' is a [[Formula One]] [[auto racing|racing car]] designed by [[Adrian Newey]] for [[Red Bull Racing]] to compete in the [[2013 Formula One season]].<ref name="Newey">{{cite news|title=Red Bull's Adrian Newey says title wins affecting 2013 preparation|url=https://www.bbc.co.uk/sport/formula1/20898956|first=Andrew|last=Benson|work=BBC F1|publisher=[[BBC]]|date=3 January 2013|access-date=4 January 2013|quote=[Designer Adrian Newey] said that the challenge of running dual programmes and the necessity to keep developing the 2012 car to the end of the season had delayed work on the 2013 car, the RB9.}}</ref><ref name="WCC decided">{{cite news|title=Red Bull win third constructors' title in a row|url=http://www.f1fanatic.co.uk/2012/11/18/red-bull-clinch-constructors-title-victory-row/|first=Keith|last=Collantine|work=F1 Fanatic|publisher=Keith Collantine|date=18 November 2012|access-date=7 January 2013}}</ref> The car was driven by (then) three-time [[List of Formula One World Drivers' Champions|World Drivers' Champion]] [[Sebastian Vettel]] and teammate [[Mark Webber (racing driver)|Mark Webber]].<ref name="Vettel"/><ref name="Webber"/> Sebastian Vettel, in keeping with his tradition of naming his cars, named his RB9 "Hungry Heidi," after ([[Flavio Briatore]]'s former partner) German model [[Heidi Klum]].<ref name="F1 News - Vettel names RB9 Hungry Heidi">{{cite news|title=F1 News - Vettel names RB9 Hungry Heidi|url=http://www.sportpulse.net/content/f1-news-vettel-names-rb9-hungry-heidi-7402|first=Dessislava|last=Jeleva|work=SportPulse|publisher=Dessislava Jeleva|date=14 March 2013|access-date=8 June 2013|archive-date=13 October 2013|archive-url=https://web.archive.org/web/20131013230329/http://www.sportpulse.net/content/f1-news-vettel-names-rb9-hungry-heidi-7402|url-status=dead}}</ref> Vettel would ultimately claim the Drivers' Championship title, for the fourth consecutive season, at the {{F1 GP|2013|Indian}}, after ten wins during the season. Vettel and Webber also brought the car to the last win and world titles for a [[V8]] and a naturally-aspirated engine-powered F1 car, marking the end of the V8 and the [[naturally-aspirated engine]]-era of Formula One which began in [[1989 Formula One season|1989]] when [[turbocharged]] engines were banned at that time.
+
+As of {{F1|2026}}, the Red Bull RB9 was the most recent [[Renault in Formula One|Renault]]-powered Formula One car to win either the Drivers' or Constructors' Championship.
+
+==Competition history==
+In January 2013, Red Bull Chief Technical Officer Adrian Newey admitted that development of the RB9 chassis had been put on hold during the second half of the [[2012 Formula One season|2012 season]] so that the team could concentrate on developing its predecessor, the [[Red Bull RB8|RB8]], in order to secure the 2012 World Drivers' and Constructors' Championship titles.<ref name="Newey"/>
+
+The RB9 had a strong debut in [[2013 Australian Grand Prix|Australia]], with Vettel topping both Friday practice sessions,<ref>{{cite news|url=http://www.formula1.com/news/headlines/2013/3/14340.html|title=Vettel on top in Australia|work=Formula1.com|publisher=[[Formula One Group|Formula One Administration]]|date=15 March 2013|access-date=29 March 2013|archive-date=18 March 2013|archive-url=https://web.archive.org/web/20130318024447/http://www.formula1.com/news/headlines/2013/3/14340.html|url-status=dead}}</ref><ref>{{cite news|url=http://www.formula1.com/news/headlines/2013/3/14341.html|title=Vettel leads Red Bull 1-2 in Melbourne|work=Formula1.com|publisher=[[Formula One Group|Formula One Administration]]|date=15 March 2013|access-date=29 March 2013|archive-date=28 March 2013|archive-url=https://web.archive.org/web/20130328032351/http://www.formula1.com/news/headlines/2013/3/14341.html|url-status=dead}}</ref> before taking pole position in qualifying, ahead of teammate Webber.<ref>{{cite news|url=http://www.formula1.com/news/headlines/2013/3/14355.html|title=Vettel storms to Sunday pole in Australia|work=Formula1.com|publisher=[[Formula One Group|Formula One Administration]]|date=17 March 2013|access-date=29 March 2013|archive-date=20 March 2013|archive-url=https://web.archive.org/web/20130320030239/http://www.formula1.com/news/headlines/2013/3/14355.html|url-status=dead}}</ref> Webber suffered a poor start due to a problem with [[kinetic energy recovery system|KERS]],<ref>{{cite news|url=http://www.autosport.com/news/report.php/id/106121|title=Webber hit by telemetry, KERS issues|first1=Edd|last1=Straw|first2=Matt|last2=Beer|work=[[Autosport]]|publisher=[[Haymarket Media Group|Haymarket Publications]]|date=17 March 2013|access-date=29 March 2013}}</ref> while Vettel suffered with tyre degradation and finished the race in third place. Webber finished the race in sixth place.<ref>{{cite news|url=http://www.formula1.com/news/headlines/2013/3/14365.html|title=Raikkonen and Lotus triumph in Australia|work=Formula1.com|publisher=[[Formula One Group|Formula One Administration]]|date=17 March 2013|access-date=29 March 2013|archive-date=29 March 2013|archive-url=https://web.archive.org/web/20130329083521/http://www.formula1.com/news/headlines/2013/3/14365.html|url-status=dead}}</ref>
+
+[[File:Sebastian Vettel overtaking Mark Webber 2013 Malaysia 1.jpg|thumb|left|Vettel overtook teammate Webber in the controversial Malaysian Grand Prix.]]
+
+In [[2013 Malaysian Grand Prix|Malaysia]], Vettel went on to win the race, following an order (which he ignored) to let his teammate Webber win the race. In [[2013 Chinese Grand Prix|China]], Vettel did not set any time in the last session of qualifying, and Webber originally qualified 14th, but moved to the back of the grid for failing to provide a one-litre fuel sample after qualifying. In the race, Webber lost his rear right wheel on lap 15, meanwhile Vettel was almost close to get a podium finish to [[Lewis Hamilton]], finishing 4th with a 0.203 second gap. In [[2013 Bahrain Grand Prix|Bahrain]], Vettel went on to win the race ahead of both Lotus drivers [[Kimi Räikkönen]] and [[Romain Grosjean]]. 
+
+The next race at [[2013 Spanish Grand Prix|Spain]] at [[Circuit de Barcelona-Catalunya|Catalunya]] was disappointing for the team; neither driver got onto the podium. In [[2013 Monaco Grand Prix|Monaco]], Vettel finished 2nd with a fastest lap set on the 77th lap, and Webber finished 3rd. In [[2013 Canadian Grand Prix|Canada]], Vettel went on to win the race ahead of [[Fernando Alonso]] and [[Lewis Hamilton]], meanwhile Webber finished 4th. At the [[2013 British Grand Prix|British Grand Prix]], Vettel and Webber qualified 3rd and 4th respectively, but on lap 41 of the race, Vettel suffered from a gearbox problem coming to the final turn of the circuit, costing him a victory. The safety car would be deployed, and the race was won by [[Nico Rosberg]]. His teammate Webber would finish 2nd. Vettel went on to win at his home race in [[2013 German Grand Prix|Germany]] at [[Nürburgring]]. In [[2013 Hungarian Grand Prix|Hungary]] Vettel and Webber finished 3rd and 4th respectively. 
+
+[[File:Red Bull racing, Noida F1 2013(Ank Kumar) 10.jpg|thumb|left|Vettel went on a nine-consecutive race win after the summer break. Pictured here is during the Indian Grand Prix, where he clinched his fourth World Drivers' Championship title.]]
+
+From [[2013 Belgian Grand Prix|Belgium]] to the season-ending race at [[2013 Brazilian Grand Prix|Brazil]], Vettel broke the record for most consecutive wins in a season by a total of 9. Sebastian Vettel would eventually clinch his fourth and final World Drivers' Championship title at the [[2013 Indian Grand Prix|Indian Grand Prix]].
+
+Mark Webber announced his Formula One retirement at the British Grand Prix, and the seat went to fellow Australian [[Daniel Ricciardo]] which was confirmed in September.
+
+== Sponsorship and livery ==
+The basic colors of the RB9 are dark blue and purple. In addition to sponsor stickers from [[Infiniti]], there are large Red Bull stickers on the side pods, the Red Bull logo on the hood and nose, and the Red Bull lettering on the front and rear wings. Other sponsors on the vehicle are [[Rauch (company)|Rauch]], [[Pepe Jeans]], [[Casio]] and [[Geox]].
+
+At the {{F1 GP|2013|Korean}}, the [[CU (store)|CU]] logo could be seen on the [[Bargeboard (aerodynamics)|bargeboard]] of the cars.
+
+== Electric version ==
+On August 20, 2014, on the sidelines of the [[2014 Belgian Grand Prix]], Red Bull presented a fully electric version of the RB9, fitted with the nose of the [[Red Bull RB10]], intended to facilitate pit stop training for mechanics; indeed, this electric single-seater can easily move forwards and backwards, which makes it possible to increase the frequency of operations devolved to mechanics.<ref>{{cite web|url=https://motorsport.nextgen-auto.com/fr/formule-1/Red-Bull-utilise-une-F1-100-electrique-a-Spa,80502.html|title=Red Bull utilise une F1 100% électrique à Spa|website=Motorsport.nextgen-auto.com|date=21 August 2014 |access-date=6 October 2022}}</ref>
+
+==Other events==
+At the start of the [[2014 Formula One World Championship|2014 F1 season]], [[Daniel Ricciardo]] raced an RB9 against a [[Royal Australian Air Force]] (RAAF) [[F/A-18 Hornet]], piloted by RAAF [[Aircraft pilot|pilot]] [[Michael Keightley]].<ref>{{cite news|url=https://www.redbull.com/int-en/f1-v-jet-fighter|title=Red Bull v Hornet: Ricciardo joins the RAAF|work=Redbull.com|publisher=[[Red Bull GmbH|Red Bull]]|date=15 March 2014|access-date=28 August 2020}}</ref>
+[[File:Mark Webber and his lost wheel 2013 China.jpg|thumb|left|Webber losing his wheel at the Chinese Grand Prix.]]
+{{clear}}
+
+==Complete Formula One results==
+([[:Template:F1 driver results legend 2|key]]) (results in '''bold''' indicate pole position; results in ''italics'' indicate fastest lap)
+{| class="wikitable" style="text-align:center; font-size:95%"
+|-
+! rowspan="2" | Year
+! rowspan="2" | Entrant
+! rowspan="2" | Engine
+! rowspan="2" | Tyres
+! rowspan="2" | Drivers
+! colspan="19" | Grands Prix
+! rowspan="2" | Points
+! rowspan="2" | {{Tooltip|WCC|World Constructors' Championship position}}
+|-
+! [[2013 Australian Grand Prix|AUS]]
+! [[2013 Malaysian Grand Prix|MAL]]
+! [[2013 Chinese Grand Prix|CHN]]
+! [[2013 Bahrain Grand Prix|BHR]]
+! [[2013 Spanish Grand Prix|ESP]]
+! [[2013 Monaco Grand Prix|MON]]
+! [[2013 Canadian Grand Prix|CAN]]
+! [[2013 British Grand Prix|GBR]]
+! [[2013 German Grand Prix|GER]]
+! [[2013 Hungarian Grand Prix|HUN]]
+! [[2013 Belgian Grand Prix|BEL]]
+! [[2013 Italian Grand Prix|ITA]]
+! [[2013 Singapore Grand Prix|SIN]]
+! [[2013 Korean Grand Prix|KOR]]
+! [[2013 Japanese Grand Prix|JPN]]
+! [[2013 Indian Grand Prix|IND]]
+! [[2013 Abu Dhabi Grand Prix|ABU]]
+! [[2013 United States Grand Prix|USA]]
+! [[2013 Brazilian Grand Prix|BRA]]
+|-
+! rowspan=2 | {{F1|2013}}
+| rowspan=2 | [[Red Bull Racing|Infiniti Red Bull Racing]]
+| rowspan=2 | [[Renault in Formula One|Renault]] RS27-2013
+| rowspan=2 | {{tire|Pirelli}}
+| align="left" | {{flagicon|GER}} [[Sebastian Vettel]]
+| style="background-color:#ffdf9f" | '''3'''
+| style="background-color:#ffffbf" | '''1'''
+| style="background-color:#dfffdf" | ''4''
+| style="background-color:#ffffbf" | ''1''
+| style="background-color:#dfffdf" | 4
+| style="background-color:#dfdfdf" | ''2''
+| style="background-color:#ffffbf" | '''1'''
+| style="background-color:#efcfff" | Ret
+| style="background-color:#ffffbf" | 1
+| style="background-color:#ffdf9f" | 3
+| style="background-color:#ffffbf" | ''1''
+| style="background-color:#ffffbf" | '''1'''
+| style="background-color:#ffffbf" | '''''1'''''
+| style="background-color:#ffffbf" | '''''1'''''
+| style="background-color:#ffffbf" | 1
+| style="background-color:#ffffbf" | '''1'''
+| style="background-color:#ffffbf" | 1
+| style="background-color:#ffffbf" | '''''1'''''
+| style="background-color:#ffffbf" | '''1'''
+| rowspan="2" style="background-color:#ffffbf" | '''596'''
+| rowspan="2" style="background-color:#ffffbf" | '''1st'''
+|-
+| align="left" | {{flagicon|AUS}} [[Mark Webber (racing driver)|Mark Webber]]
+| style="background-color:#dfffdf" | 6
+| style="background-color:#dfdfdf" | 2
+| style="background-color:#efcfff" | Ret
+| style="background-color:#dfffdf" | 7
+| style="background-color:#dfffdf" | 5
+| style="background-color:#ffdf9f" | 3
+| style="background-color:#dfffdf" | ''4''
+| style="background-color:#dfdfdf" | ''2''
+| style="background-color:#dfffdf" | 7
+| style="background-color:#dfffdf" | ''4''
+| style="background-color:#dfffdf" | 5
+| style="background-color:#ffdf9f" | 3
+| style="background-color:#cfcfff" | 15{{sup|†}}
+| style="background-color:#efcfff" | Ret
+| style="background-color:#dfdfdf" | '''''2'''''
+| style="background-color:#efcfff" | Ret
+| style="background-color:#dfdfdf" | '''2'''
+| style="background-color:#ffdf9f" | 3
+| style="background-color:#dfdfdf" | ''2''
+|}
+{{sup|†}} Driver failed to finish the race, but was classified as they had completed greater than 90% of the race distance.
+
+==References==
+{{reflist}}
+
+==External links==
+{{commons category}}
+* [http://www.redbullracing.com/cs/Satellite/en_INT/Red-Bull-Racing/001242807156063 redbullracing.com]
+
+{{s-start}}
+{{s-ach|aw}}
+{{succession box | before = [[Red Bull RB8]] | title = [[Autosport]]<br />Racing Car Of The Year | after = [[Mercedes F1 W05 Hybrid]] | years = 2013}}
+{{s-end}}
+
+{{F1 cars 2013}}
+{{RBR}}
+{{Red Bull}}
+
+{{DEFAULTSORT:Red Bull RB09}}
+[[Category:Red Bull Formula One cars]]
+[[Category:Formula One championship–winning cars]]

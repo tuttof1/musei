@@ -1,0 +1,254 @@
+{{Racing car
+| name = Williams FW30
+| image = [[File:Kazuki Nakajima 2008 Britain.jpg|260px|]]
+| category = [[Formula One]]
+| caption = [[Kazuki Nakajima]] driving the FW30 at the [[2008 British Grand Prix]]
+| constructor = [[Williams Grand Prix Engineering|Williams]]
+| designer = [[Sam Michael]] {{small|(Technical Director)}}<br/>[[Ed Wood (engineer)|Ed Wood]] {{small|(Chief Designer)}}<br/>Clive Cooper {{small|(Head of Design - Composites and Structures)}}<br /> Christopher Brawn {{small|(Head of Design - Suspension, Steering, Breaks)}}<br /> Mark Loasby {{small|(Head of Design - Systems)}}<br />[[Jon Tomlinson]] {{small|(Head of Aerodynamics)}}
+| predecessor = [[Williams FW29]]
+| successor = [[Williams FW31]]
+| entrants = [[AT&T]] [[Williams Grand Prix Engineering|Williams]]
+| drivers = 7. {{flagicon|GER}} [[Nico Rosberg]]<br>8. {{flagicon|JPN}} [[Kazuki Nakajima]]
+| technical_ref = <ref name=tech>{{cite web|title= FW30 Technical Specification |url= http://www.williamsf1.com/ |work= WilliamsF1.com |access-date= 2008-04-05 }}</ref>
+| chassis = [[Carbon fiber|Carbon]]-[[aramid]] and honeycomb [[composite material|composite]] [[monocoque]].
+| front_suspension = [[Carbon fiber|Carbon fibre]] [[double wishbone suspension|double wishbone]] with toelink and [[Push-rod suspension|pushrod]] operated [[torsion spring]]s.
+| rear_suspension = [[Double wishbone suspension|Double wishbone]] with [[Push-rod suspension|pushrod]] and rocker operated [[torsion spring]]s.
+| wheelbase = {{convert|3100|mm|in|1|abbr=on}}
+| track = <!-- Use appropriate template from Category:Automobile conversion templates -->
+| engine_name = [[Toyota F1|Toyota]] ''RVX-08''
+| capacity = {{convert|2400|cc|cuin|1|abbr=on}}
+| configuration = 90° [[V8 engine|V8]],
+| aspiration = [[naturally aspirated]],
+| engine_position = [[RMR layout|mid-mounted]].
+| power = 750 hp @ 19,000 rpm<ref>{{Cite web|url=https://www.statsf1.com/en/moteur-toyota.aspx|title=Engine Toyota • STATS F1}}</ref>
+| gearbox_name = Williams F1
+| gears = seven-speed,
+| transmission_type = seamless shift, [[Sequential gearbox|sequential]], [[Semi-automatic transmission|semi-automatic]].
+| differential = 
+| weight = {{convert|605|kg|lb|0|abbr=on}} {{smaller|(inc. driver and ballast.)}}
+| fuel = [[Petrobras]]
+| tyres = [[Bridgestone]]
+| debut = [[2008 Australian Grand Prix]]
+| last_event = [[2008 Brazilian Grand Prix]]
+| races = 18
+| wins = 0
+| constructors_championships = 
+| drivers_championships = 
+| poles = 0
+| fastest_laps = 0
+| podiums = 2|
+}}
+The '''Williams FW30''' is a [[Formula One]] [[racing car]], designed by [[Williams Grand Prix Engineering|Williams]] for the [[2008 Formula One World Championship|2008 Formula One season]]. The car is largely an evolution of its predecessor, the [[Williams FW29|FW29]].<ref name=noble>{{cite magazine|title= Williams: new car a good step forward |last= Noble |first= J |author-link= Jonathan Noble |url= http://www.autosport.com/news/report.php/id/64777 |magazine= [[Autosport]] |date= 2008-01-21 |access-date= 2008-04-05 }}</ref> As with its predecessor, the FW30 is powered by engines manufactured by [[Toyota Racing (Formula One team)|Toyota]]. The FW30 was unveiled to the public on 21 January 2008 at the [[Circuit Ricardo Tormo|Circuit de Valencia]], [[Spain]], and made its race debut at the [[2008 Australian Grand Prix|Australian Grand Prix]] and was driven by [[Nico Rosberg]] and [[Kazuki Nakajima]].
+
+==Design==
+In comparison to the preceding [[Williams FW29]] car, Williams Technical Director [[Sam Michael]] described the aim of the FW30's construction as being "refining our package and weight distribution"<ref name=noble/> rather than being a radical redesign.<ref name=scarbs>{{cite magazine|title= Technical analysis of the Williams FW30 |last= Scarborough |first= C |author-link= Craig Scarborough |url= http://www.autosport.com/news/report.php/id/64781 |magazine= [[Autosport]] |date= 2008-01-21 |access-date= 2008-04-05 }}</ref> Although not confirmed by Williams, weight distribution was likely moved forward somewhat, to better utilise the traction characteristics of the single-supply [[Bridgestone]] tyres.<ref name=scarbs/>
+
+===Chassis and suspension===
+[[Image:Nico Rosberg 2008 Monaco.jpg|thumb|left|[[Nico Rosberg]] driving the FW30 at the [[2008 Monaco Grand Prix]].]]
+
+In common with all contemporary Formula One designs, the FW30's basic architecture is built around a [[carbon fibre]], [[aramid]] and honeycomb [[composite material]] [[monocoque]].<ref name=tech/> The design carries over the FW29's [[zero keel]], [[double wishbone suspension]] arrangement, along with the twin-pillar rear [[Formula One car#Wings|wing]]. The FW30's front wing is one area in which the design of the FW29 was not followed. In place of the older car's two-element wing a three-element design was introduced, similar to that used on the 2007 [[McLaren MP4-22]]. As with the McLaren design the Williams wing's upper element features a central section that is raised up and passes over the tip of the car's, slightly lower, nose cone. However, unlike the McLaren, the FW30's front wing is suspended from the nose cone using the forward element.<ref name=scarbs/>
+
+Around the drivers, in accordance with new [[FIA]] regulations,<ref name=FIAchanges>{{cite web |title= 2008 season changes |url= http://www.formula1.com/inside_f1/rules_and_regulations/sporting_regulations/6844/ |work= Formula1.com |access-date= 2008-04-05 |archive-date= 2008-06-05 |archive-url= https://web.archive.org/web/20080605201809/http://www.formula1.com/inside_f1/rules_and_regulations/sporting_regulations/6844/ |url-status= dead }}</ref> the cockpit sides are significantly raised in comparison to previous years. The exhaust chimneys were altered from the FW29's side-exit design, to a slimmer, vertical-exit one. Other, less obvious, chassis alterations include an increase in the number of cooling louvres in the upper surfaces of the [[side pods]], made in response to a change in the orientation of the main [[Radiator#Automobiles|radiators]] within the pods, and an increase in the backward sweep of the [[Roll hoop|roll bar]]-mounted mid wing.<ref name=scarbs/>
+
+====Aerodynamic development during the 2008 season====
+During the season various additions and modifications were made to the FW30's aerodynamic appendages. The design of the front wing bridge was tweaked slightly from the [[2008 Turkish Grand Prix]] onward. The bridge element gained two small airflow "fences" that allowed the Williams aerodynamic team to extend the depth of the wing profile. This resulted in an increase in the aerodynamic downforce generated by the wing, without a concomitant increase in drag.<ref>{{cite web |title= Williams FW30 - revised front bridge wing |url= http://www.formula1.com/news/technical/2008/791/535.html |work= Formula1.com |access-date= 2008-05-14 |archive-date= 2008-05-13 |archive-url= https://web.archive.org/web/20080513030616/http://www.formula1.com/news/technical/2008/791/535.html |url-status= dead }}</ref> Later in the season, prior to the [[2008 German Grand Prix]], Williams also altered the lower front wing elements, offering their drivers a choice of drag-reducing flap tweaks to the rearmost element.<ref>{{cite web |title= Williams FW30 - front-wing development |url= http://www.formula1.com/news/technical/2008/796/564.html |work= Formula1.com |access-date= 2008-08-11 |archive-date= 2008-07-31 |archive-url= https://web.archive.org/web/20080731065551/http://www.formula1.com/news/technical/2008/796/564.html |url-status= dead }}</ref> The bumps expected at the new [[Marina Bay Street Circuit]], used for the [[2008 Singapore Grand Prix]], prompted Williams to tweak the design of the front wing yet again. On this occasion the central "spoon profile" was given a more rounded aspect, in place of the rather more squared-off design used to this point. The change in profile reduced downforce slightly, but resulted in the FW30 being significantly less sensitive to the changes in ride height expected as the cars negotiated the bumpy surface.<ref>{{cite web |title= Williams FW30 - front-wing development |url= http://www.formula1.com/news/technical/2008/801/591.html |work= Formula1.com |access-date= 2008-10-01 |archive-date= 2008-10-01 |archive-url= https://web.archive.org/web/20081001005515/http://www.formula1.com/news/technical/2008/801/591.html |url-status= dead }}</ref> For the final race of the season, the [[2008 Brazilian Grand Prix]], Williams again tweaked the profile of the main and middle elements of the front wing. Small curved steps were added to the outer extremities of these elements to increase the speed of airflow through the wing tip, increasing downforce without increasing drag.<ref>{{cite web |title= Williams FW30 - front-wing development |url= http://www.formula1.com/news/technical/2008/804/606.html |work= Formula1.com |access-date= 2008-11-03 |archive-date= 2008-11-06 |archive-url= https://web.archive.org/web/20081106050419/http://www.formula1.com/news/technical/2008/804/606.html |url-status= dead }}</ref>
+
+Small sidepod winglets were significantly altered prior to the [[2008 French Grand Prix]], providing twin turning vanes to better control airflow over the rear of the car.<ref>{{cite web |title= Williams FW30 - front sidepod winglets |url= http://www.formula1.com/news/technical/2008/794/552.html |work= Formula1.com |access-date= 2008-08-11 |archive-date= 2008-10-11 |archive-url= https://web.archive.org/web/20081011170703/http://www.formula1.com/news/technical/2008/794/552.html |url-status= dead }}</ref> At the Canadian Grand Prix tweaks were also made to the flip-up flaps in front of the rear wheels, to reduce drag.<ref>{{cite web|title= Williams FW30 - additional rear flip-ups |url= http://www.formula1.com/news/technical/2008/796/561.html |work= Formula1.com |access-date= 2008-08-11}}</ref> For the [[2008 Italian Grand Prix|Italian Grand Prix]], at the low-downforce [[Autodromo Nazionale Monza|Monza circuit]], Williams tweaked the design of the FW30's bodywork, and front and rear wings.<ref>{{cite web|title= Italy preview quotes: Williams |url= http://www.autosport.com/news/report.php/id/70460 |work= Autosport.com |date= 11 September 2008 |access-date= 2008-09-17}}</ref> Sporting only a single element, with its outer edges turned upward, the rear wing was designed to reduce drag on Monza's long, fast straights, while still providing sufficient downforce during cornering.<ref>{{cite web|title= Williams FW30 - Monza-specific rear wing |url= http://www.formula1.com/news/technical/2008/800/589.html |work= Formula1.com |access-date= 2008-09-17 }}</ref> Final adjustments were made to the FW30's rear aerodynamics prior to the Brazilian Grand Prix. Here, the small winglets in front of the rear wheels were augmented by the addition of a small flap beneath their main elements, in order to better deflect airflow around the wheels and reduce the aerodynamic disruption caused by the wheels' rotation.<ref>{{cite web|title= Williams FW30 - rear double winglets development |url= http://www.formula1.com/news/technical/2008/804/608.html |work= Formula1.com |access-date= 2008-11-03 }}</ref> In a later documentary, William stated that the front wing of the FW30 generated 800{{nbsp}}kg of downforce and accounted for 25% of the car's total downforce of 3200{{nbsp}}kg at 300 kilometres per hour.
+
+For the [[2008 Monaco Grand Prix|Monaco Grand Prix]], a race that traditionally demands a high-downforce set-up, Williams experimented with a "shark fin" engine cover, similar to that run by [[Renault F1|Renault]] and [[Red Bull Racing|Red Bull]].<ref>{{cite web |title= Williams FW30 - long shark-fin engine cover |url= http://www.formula1.com/news/technical/2008/792/538.html |work= Formula1.com |access-date= 2008-08-11 |archive-date= 2008-06-13 |archive-url= https://web.archive.org/web/20080613202147/http://www.formula1.com/news/technical/2008/792/538.html |url-status= dead }}</ref> A modification was made to the front brakes' cooling ducting specifically for the [[2008 Canadian Grand Prix]], enlarging them to better cope with high brake loads commonly experienced when racing on the [[Circuit Gilles Villeneuve]].<ref>{{cite web |title= Williams FW30 - enlarged brake ducts |url= http://www.formula1.com/news/technical/2008/793/546.html |work= Formula1.com |access-date= 2008-08-11 |archive-date= 2008-06-12 |archive-url= https://web.archive.org/web/20080612230046/http://www.formula1.com/news/technical/2008/793/546.html |url-status= dead }}</ref>
+
+====Engine and transmission====
+For the first time since the [[2005 Formula One season]] Williams maintained continuity with their engine supplier. The FW30 is powered by [[Toyota F1|Toyota's]] ''RVX-08'' engine, which conforms to FIA {{convert|2400|cc|cuin|1|abbr=on}} [[V8 engine|V8]] regulations. One major change within the engine package is due to the enforcement of a standardised, FIA-approved [[Engine control unit|ECU]],<ref name=FIAchanges/> manufactured by [[McLaren Electronic Systems]] and distributed under the [[Microsoft]] brand. This was introduced to eliminate [[traction control system|traction control]] and engine-assisted braking. Drive is via Williams's own seven-speed, [[semi-automatic transmission]], with an electro-hydraulically activated, seamless shift mechanism.
+
+==Competition history==
+[[Image:Kazuki Nakajima 2008 Britain.jpg|thumb|right|[[Kazuki Nakajima]] driving an FW30 at the [[2008 British Grand Prix]].]]
+
+===Launch and pre-season testing===
+The Williams FW30 was unveiled to the public at an FIA test session at the [[Circuit de Valencia]], [[Spain]], on 21 January 2008. There was no official, ceremonial launch event. In early pre-season testing the cars ran in six liveries that marked, variously, the names of all those employed by Williams during the development of the FW30, the 85 sponsors who have supported Williams since the formation of ''Williams Grand Prix Engineering'' in 1978, and the team's 30th season in Formula One racing.<ref name=gp>{{cite news|title= More new cars in Spain |url= http://www.grandprix.com/ns/ns19995.html |publisher= GrandPrix.com |date= 2008-01-22 |access-date= 2008-04-05 }}</ref>
+
+===Season review===
+In the opening race of the season, it was a solid start for the Williams team to celebrate its 30 years in Formula One as Nico Rosberg finally took his first podium finish while Nakajima scored his first points in Formula One in just his 2nd race for Williams. However, the remaining races saw the team slipping backwards and often struggling to score points. But the new [[2008 Singapore Grand Prix|Singapore Grand Prix]] saw Rosberg finish in a shock second place in front of title contender [[Lewis Hamilton]]. Williams were looking set to clinch their first victory since the [[2004 Brazilian Grand Prix]] but Rosberg just could not overtake another shock podium finisher and winner Fernando Alonso. Thus, a first victory for Rosberg was denied but still it was his best finish in Formula One until the [[2012 Chinese Grand Prix]] where he took his maiden career victory after starting from pole position. The team eventually finished the season eighth with 26 points, convincingly beaten by the Toyota F1 team.
+
+== Sponsorship and livery ==
+The Williams' base colour is dark blue, with white accents. Large sponsor decals were provided by the [[Royal Bank of Scotland]] and [[Lenovo]].
+
+At the [[2008 Monaco Grand Prix|Monaco Grand Prix]], [[Frank Williams (Formula One)|Frank Williams]] reached his milestone 600th Grand Prix. At the British Grand Prix, Williams celebrated its ten-year partnership with [[Petrobras]]; the cars' sidepods featured the Petrobras logo and the Brazilian flag, with the text "Dez Anos" underneath, as well as the logo for the 100th anniversary of the [[Territorial Army]] and text Reserve With Pride.<ref>{{cite web|url=https://www.gettyimages.fi/search/2/image?family=editorial&phrase=f1%20williams%202008%20british%20gp&sort=mostpopular|title=Williams 2008|website=Gettyimages.fi|access-date=1 November 2026}}</ref>
+
+The [[2008 Italian Grand Prix|Italian Grand Prix]] was the Williams team's 500th race.
+
+== Williams FW30B ==
+Williams used a B version of the FW30 during the season to test the KERS, which could be used from 2009. The car was fitted experimental aerodynamics, as well with the 2009-spec rear end and gearbox. The car was driven by Rosberg, Nakajima and [[Dani Clos]].<ref>{{cite web|url=https://www.f1technical.net/news/11261|title=Williams satisfied with test Jerez session|website=F1technical.net|date=11 December 2008 |access-date=28 September 2022}}</ref><ref>{{cite web|url=https://www.f1technical.net/news/11199|title=Clos to test for Williams once more|website=F1technical.net|date=5 December 2008 |access-date=28 September 2022}}</ref>
+
+{{Clear}}
+
+==Formula One World Championship results==
+([[:Template:F1 driver results legend 2|key]])
+{| class="wikitable" style="text-align:center; font-size:95%"
+|-
+! Year
+! Entrant
+! Engine
+! Tyres
+! Drivers
+! 1
+! 2
+! 3
+! 4
+! 5
+! 6
+! 7
+! 8
+! 9
+! 10
+! 11
+! 12
+! 13
+! 14
+! 15
+! 16
+! 17
+! 18
+! Points
+! WCC
+|-
+!rowspan="3"| {{F1|2008}}
+|rowspan="3"| [[AT&T]] [[WilliamsF1|Williams]]
+|rowspan="3"| [[Toyota F1|Toyota]] ''RVX-08'' [[V8 engine|V8]]
+|rowspan="3"| {{tire|Bridgestone}}
+|
+| [[2008 Australian Grand Prix|AUS]]
+| [[2008 Malaysian Grand Prix|MAL]]
+| [[2008 Bahrain Grand Prix|BHR]]
+| [[2008 Spanish Grand Prix|ESP]]
+| [[2008 Turkish Grand Prix|TUR]]
+| [[2008 Monaco Grand Prix|MON]]
+| [[2008 Canadian Grand Prix|CAN]]
+| [[2008 French Grand Prix|FRA]]
+| [[2008 British Grand Prix|GBR]]
+| [[2008 German Grand Prix|GER]]
+| [[2008 Hungarian Grand Prix|HUN]]
+| [[2008 European Grand Prix|EUR]]
+| [[2008 Belgian Grand Prix|BEL]]
+| [[2008 Italian Grand Prix|ITA]]
+| [[2008 Singapore Grand Prix|SIN]]
+| [[2008 Japanese Grand Prix|JPN]]
+| [[2008 Chinese Grand Prix|CHN]]
+| [[2008 Brazilian Grand Prix|BRA]]
+!rowspan="3"| 26
+!rowspan="3"| 8th
+|- 
+| [[Nico Rosberg|Rosberg]]
+| style="background:#ffdf9f;"| 3
+| style="background:#cfcfff;"| 14
+| style="background:#dfffdf;"| 8
+| style="background:#efcfff;"| Ret
+| style="background:#dfffdf;"| 8
+| style="background:#efcfff;"| Ret
+| style="background:#cfcfff;"| 10
+| style="background:#cfcfff;"| 16
+| style="background:#cfcfff;"| 9
+| style="background:#cfcfff;"| 10
+| style="background:#cfcfff;"| 14
+| style="background:#dfffdf;"| 8
+| style="background:#cfcfff;"| 12
+| style="background:#cfcfff;"| 14
+| style="background:#dfdfdf;"| 2
+| style="background:#cfcfff;"| 11
+| style="background:#cfcfff;"| 15
+| style="background:#cfcfff;"| 12
+|-
+| [[Kazuki Nakajima|Nakajima]]
+| style="background:#dfffdf;"| 6
+| style="background:#cfcfff;"| 17
+| style="background:#cfcfff;"| 14
+| style="background:#dfffdf;"| 7
+| style="background:#efcfff;"| Ret
+| style="background:#dfffdf;"| 7
+| style="background:#efcfff;"| Ret
+| style="background:#cfcfff;"| 15
+| style="background:#dfffdf;"| 8
+| style="background:#cfcfff;"| 14
+| style="background:#cfcfff;"| 13
+| style="background:#cfcfff;"| 15
+| style="background:#cfcfff;"| 14
+| style="background:#cfcfff;"| 12
+| style="background:#dfffdf;"| 8
+| style="background:#cfcfff;"| 15
+| style="background:#cfcfff;"| 12
+| style="background:#cfcfff;"| 17
+|-
+! colspan="25" |Sources:<ref>{{cite web|title=Williams FW30|url=https://www.statsf1.com/en/williams-fw30.aspx|publisher=StatsF1|accessdate=18 September 2021}}</ref><ref>{{cite web|title=All championship race entries, in a Williams FW30|url=https://www.chicanef1.com/query.pl?carmodel=Williams+FW30&nc=0&exact=on&sh_year=on&sh_gp=on&sh_carno=on&sh_driver=on&sh_entrant=on&sh_team=on&sh_car=on&sh_eng=on&sh_tyres=on&sh_qualpos=on&sh_gridpos=on&sh_racepos=on&sh_flappos=on&sh_dpts=on&sh_cpts=on&action=Display|publisher=ChicaneF1|accessdate=18 September 2021}}</ref>
+|}
+
+==Sponsors==
+
+{| class="wikitable"
+|-
+! Brand
+! Country
+! Placed on
+|-
+|[[Royal Bank of Scotland|RBS]]
+|{{GBR}}
+|Nose, fin, sidepods
+|-
+|[[Lenovo]]
+|{{CHN}}
+|Rear wing
+|-
+|[[Petrobras]]
+|{{BRA}}
+|Mirrors, nosecone, sidepods
+|-
+|[[Reuters]]
+|{{GBR}}
+|Cockpit side
+|-
+|[[Hamleys]]
+|{{GBR}}
+|Sidepods
+|-
+|[[Oris]]
+|{{SUI}}
+|Front wing end plate
+|-
+|[[Toyota]]
+|{{JAP}}
+|Side
+|-
+|[[Philips]]
+|{{NLD}}
+|Nose
+|-
+|[[AT&T]]
+|{{USA}}
+|Fin, front wing
+|-
+|[[House of Fraser]]
+|{{GBR}}
+|Nose
+|-
+|[[AllSaints]]
+|{{GBR}}
+|Rear wing end plate
+|-
+|Mydiamonds.com
+|{{GBR}}
+|Rear wing
+|}
+
+==References==
+;Footnotes
+{{reflist}}
+
+;Race results
+*{{cite web|title= Summary of Results: 2008 |url= http://www.chicanef1.com/ress.pl?year=2008 |work= ChicaneF1.com |access-date= 2008-04-05 }}
+
+==External links==
+{{commons category|Williams FW30}}
+*[http://www.formula1.com/gallery/other/2008/264.html Official studio photos of the Williams FW30] {{Webarchive|url=https://web.archive.org/web/20080308163951/http://www.formula1.com/gallery/other/2008/264.html |date=2008-03-08 }}. ''Formula1.com''
+
+{{Williams}}
+{{F1 cars 2008}}
+
+[[Category:Williams Formula One cars]]

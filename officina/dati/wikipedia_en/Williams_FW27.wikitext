@@ -1,0 +1,257 @@
+{{Short description|Formula One Car for 2005 season}}
+{{refimprove|date=November 2010}}
+{{Racing car
+| image            = [[File:Nick Heidfeld Canadian Grand Prix 2005.jpg|260px]]
+| caption          = Williams FW27, driven by [[Nick Heidfeld]], during the [[2005 Canadian Grand Prix]]
+| category         = [[Formula One]]
+| name             = Williams FW27
+| constructor      = [[Williams F1|Williams]]
+| entrants         = BMW-Williams F1 Team
+| designer         = [[Patrick Head]] {{small|(Engineering Director)}}<br />[[Sam Michael]] {{small|(Technical Director)}}<br />[[Gavin Fisher]] {{small|(Chief Designer)}}<br/> Brian O'Roarke {{smaller|(Chief Composites Engineer)}}<br /> Mark Tatham {{smaller|(Chief Mechanical Engineer)}}<br /> Steve Wise {{smaller|(Head of Electronics)}}<br />[[Loïc Bigois]] {{small|(Chief Aerodynamicist)}}<br>[[Heinz Paschen]] {{smaller|(Technical Engine Director - BMW)}}<br /> Angelo Camerini {{smaller|(Chief Designer, Engine - BMW)}}
+| predecessor      = [[Williams FW26]]
+| successor        = [[Williams FW28]]
+| drivers          = 7. {{flagicon|AUS}} [[Mark Webber (racing driver)|Mark Webber]]<br />8. {{flagicon|GER}} [[Nick Heidfeld]]<br />8. {{flagicon|BRA}} [[Antônio Pizzonia]]
+| chassis          = [[carbon fiber|Carbon-fibre]] and honeycomb composite structure
+| front_suspension = Torsion bar
+| rear_suspension  = Torsion bar
+| engine_position  = [[MR layout|Mid-mounted]]
+| engine_name      = [[BMW E41 / P80 engine|BMW P84/5]]
+| capacity         = {{convert|3.0|L|cuin|1|abbr=on}}
+| aspiration       = Naturally Aspirated
+| configuration    = 90° [[V10 engine|V10]]
+| power            = > 950 hp @ 19,000 rpm<ref>{{Cite web|url=https://www.statsf1.com/en/moteur-bmw.aspx|title=Engine BMW • STATS F1|website=www.statsf1.com|access-date=21 September 2023}}</ref><ref>{{cite web|url=https://8000vueltas.com/wp-content/uploads/2015/12/Theissen-10-years-of-BMW-F1-engines.pdf|title=10 Years of BMW F1 Engines |website=8000vueltas.com|access-date=21 September 2023}}</ref>
+| gearbox_name     = Williams
+| gears            = 6-speed transverse
+| transmission_type = [[Semi-automatic transmission|semi-automatic]]
+| differential     = 
+| tyres            = [[Michelin]]
+| fuel             = [[Petrobras]]<br />[[Castrol]] lubrication
+| debut            = [[2005 Australian Grand Prix]]
+|last_event=[[2005 Chinese Grand Prix]]
+| races            = 19
+| constructors_championships = 0
+| drivers_championships = 0
+| wins             = 0
+| podiums          = 4
+| poles            = 1
+| fastest_laps     = 0
+}}
+The '''Williams FW27''' was the [[Formula One]] car which the [[Williams F1|Williams]] team used during the [[2005 Formula One season]].
+
+== Design and development ==
+
+=== Overview ===
+Like the [[Minardi PS05]] and the [[Renault R25]], the FW27 utilized a 6-speed gearbox rather than the 7-speed gearbox found on the other 2005 F1 cars.
+
+This car was the last Williams model that was powered by a BMW engine before BMW moved to [[BMW Sauber]] and also [[Michelin]] tyres before their switch to [[Bridgestone]] tyres. The following year's model, the [[Williams FW28]] had an engine provided by [[Cosworth]].
+
+=== Variants ===
+The '''Williams FW27B''' was prepared for the purpose of testing the BMW V8 engine for the 2006 season, but Cosworth was ultimately chosen when BMW left Williams to buy the Sauber team. The '''Williams FW27C''' was prepared for the purpose of testing the 2006 Cosworth V8 engine.<ref>{{cite web |title=Williams FW27B |url=https://www.statsf1.com/en/williams-fw27b.aspx |access-date=28 November 2021 |website=statsf1.com}}</ref><ref>{{cite web |title=Williams FW27C |url=https://www.statsf1.com/en/williams-fw27c.aspx |access-date=28 November 2021 |website=statsf1.com}}</ref> At the time the Williams team had not confirmed a major team sponsor, so the livery of both the FW27C car and the race suit were both in dark blue, with only the [[Royal Bank of Scotland|RBS]] sponsor branding added.
+
+==Racing history==
+While Williams was able to compete and take a couple of victories home in recent years, the FW27 proved not to be up to the same performance levels as some of the other teams' cars. New drivers [[Mark Webber (racing driver)|Mark Webber]] and [[Nick Heidfeld]] scored points quite frequently, but a [[List of Formula One Grands Prix|Grand Prix]] win was not within their reach. The highlight was the second and third places in [[2005 Monaco Grand Prix|Monaco]]. Heidfeld also scored a second place at the [[2005 European Grand Prix|European]] race, where he started from pole. From the [[2005 Italian Grand Prix|Italian Grand Prix]] onwards, Heidfeld, who was injured, was replaced by [[Antônio Pizzonia]], who had previously been Webber's teammate at [[Jaguar in Formula One|Jaguar]] in 2003. The team ended the season winless for the first time since 2000 in fifth place in the Constructors' Championship, failing to meet their own high expectations.
+
+==Sponsorship and livery==
+BMW-Williams went into 2005 season with renewed major sponsorships such as [[Allianz]], [[FedEx]], [[Hewlett-Packard]], [[Reuters]], [[Oris]], [[Hamleys]], [[Budweiser]], [[Petrobras]] and [[Castrol]]. The team received new  [[Royal Bank of Scotland|RBS]] sponsorship while NiQuitin Co., [[China Central Television|CCTV]] and [[Shanghai International Circuit|Shanghai Circuit]] were discontinued. The livery was similar to 2004 design with subtle changes.
+
+At the European and German Grands Prix, the "Budweiser" logo was simplified as "Bud" due to the licensing issues from its parent company, [[Anheuser-Busch]]. At the French and Turkish Grands Prix, the Budweiser logo was completely removed. In these competitions, Budweiser was replaced by [[SeaWorld]].
+
+== Other use ==
+On 27 September 2005, future four-time world champion [[Sebastian Vettel]] conducted his first ever test in a Formula One car in a Williams FW27 at the [[Circuito de Jerez]].<ref>{{cite web|title=Vettel to test Williams at Jerez|url=https://www.motorsport.com/f1/news/vettel-to-test-williams-at-jerez/|website=motorsport.com|access-date=3 January 2018|archive-url=https://web.archive.org/web/20180103224920/https://www.motorsport.com/f1/news/vettel-to-test-williams-at-jerez/|archive-date=3 January 2018|date=22 September 2005}}</ref><ref>{{cite web|title='I s*** myself when I first tested an F1 car' - Vettel|url=http://en.espn.co.uk/f1/motorsport/story/130411.html|publisher=[[ESPN]]|access-date=3 January 2018|archive-url=https://web.archive.org/web/20180103224917/http://en.espn.co.uk/f1/motorsport/story/130411.html|archive-date=3 January 2018|date=16 October 2013}}</ref>
+
+==Complete Formula One results==
+([[:Template:F1 driver results legend 2|key]]) (results in '''bold''' indicate pole position.)
+{| class="wikitable" style="text-align:center; font-size:95%"
+! Year
+! Team
+! Engine
+! Tyres
+! Drivers
+! 1
+! 2
+! 3
+! 4
+! 5
+! 6
+! 7
+! 8
+! 9
+! 10
+! 11
+! 12
+! 13
+! 14
+! 15
+! 16
+! 17
+! 18
+! 19
+! Points
+! WCC
+|-
+!rowspan="4"| {{F1|2005}}
+|rowspan="4"| [[Williams F1|BMW-Williams F1 Team]]
+|rowspan="4"| [[BMW]] P84/5 [[V10 engine|V10]]
+|rowspan="4"| {{tire|Michelin}}
+|  
+| [[2005 Australian Grand Prix|AUS]]
+| [[2005 Malaysian Grand Prix|MAL]]
+| [[2005 Bahrain Grand Prix|BHR]]
+| [[2005 San Marino Grand Prix|SMR]]
+| [[2005 Spanish Grand Prix|ESP]]
+| [[2005 Monaco Grand Prix|MON]]
+| [[2005 European Grand Prix|EUR]]
+| [[2005 Canadian Grand Prix|CAN]]
+| [[2005 United States Grand Prix|USA]]
+| [[2005 French Grand Prix|FRA]]
+| [[2005 British Grand Prix|GBR]]
+| [[2005 German Grand Prix|GER]]
+| [[2005 Hungarian Grand Prix|HUN]]
+| [[2005 Turkish Grand Prix|TUR]]
+| [[2005 Italian Grand Prix|ITA]]
+| [[2005 Belgian Grand Prix|BEL]]
+| [[2005 Brazilian Grand Prix|BRA]]
+| [[2005 Japanese Grand Prix|JPN]]
+| [[2005 Chinese Grand Prix|CHN]]
+!rowspan="4"|66
+!rowspan="4"|5th
+|-
+| {{Flagicon|AUS}} [[Mark Webber (racing driver)|Mark Webber]]
+|style="background:#DFFFDF;"| 5
+|style="background:#EFCFFF;"| Ret
+|style="background:#DFFFDF;"| 6
+|style="background:#DFFFDF;"| 7
+|style="background:#DFFFDF;"| 6
+|style="background:#FFDF9F;"| 3
+|style="background:#EFCFFF;"| Ret
+|style="background:#DFFFDF;"| 5
+|style="background:#FFFFFF;"| DNS
+|style="background:#CFCFFF;"| 12
+|style="background:#CFCFFF;"| 11
+|style="background:#CFCFFF;"| NC
+|style="background:#DFFFDF;"| 7
+|style="background:#EFCFFF;"| Ret
+|style="background:#CFCFFF;"| 14
+|style="background:#DFFFDF;"| 4
+|style="background:#CFCFFF;"| NC
+|style="background:#DFFFDF;"| 4
+|style="background:#DFFFDF;"| 7
+|-
+| {{Flagicon|DEU}} [[Nick Heidfeld]]
+|style="background:#EFCFFF;"| Ret
+|style="background:#FFDF9F;"| 3
+|style="background:#EFCFFF;"| Ret
+|style="background:#DFFFDF;"| 6
+|style="background:#CFCFFF;"| 10
+|style="background:#DFDFDF;"| 2
+|style="background:#DFDFDF;"| '''2'''
+|style="background:#EFCFFF;"| Ret
+|style="background:#FFFFFF;"| DNS
+|style="background:#CFCFFF;"| 14
+|style="background:#CFCFFF;"| 12
+|style="background:#CFCFFF;"| 11
+|style="background:#DFFFDF;"| 6
+|style="background:#EFCFFF;"| Ret
+|| PO
+|
+|
+|
+|
+|-
+| {{Flagicon|BRA}} [[Antônio Pizzonia]]
+|style="background:#F0F8FF;"| TD
+|style="background:#F0F8FF;"| TD
+|style="background:#F0F8FF;"| TD
+|style="background:#F0F8FF;"| TD
+|style="background:#F0F8FF;"| TD
+|style="background:#F0F8FF;"| TD
+|style="background:#F0F8FF;"| TD
+|style="background:#F0F8FF;"| TD
+|style="background:#F0F8FF;"| TD
+|style="background:#F0F8FF;"| TD
+|style="background:#F0F8FF;"| TD
+|style="background:#F0F8FF;"| TD
+|style="background:#F0F8FF;"| TD
+|style="background:#F0F8FF;"| TD
+|style="background:#DFFFDF;"| 7
+|style="background:#CFCFFF;"| 15<sup>†</sup>
+|style="background:#EFCFFF;"| Ret
+|style="background:#EFCFFF;"| Ret
+|style="background:#CFCFFF;"| 13<sup>†</sup>
+|}
+{{Clear}}
+
+==Sponsors==
+
+{| class="wikitable"
+|-
+! Brand
+! Country
+! Placed on
+|-
+|[[HP Inc.|HP]]
+|{{USA}}
+|Front wing, rear wing, sidepods
+|-
+|[[Royal Bank of Scotland|RBS]]
+|{{GBR}}
+|Front wing, nose, fin
+|-
+|[[Castrol]]
+|{{GBR}}
+|Rear wing end plate
+|-
+|[[Petrobras]]
+|{{BRA}}
+|Mirrors, nosecone
+|-
+|[[Reuters]]
+|{{GBR}}
+|Sidepods, nose
+|-
+|[[Allianz]]
+|{{GER}}
+|Front wing end plate, cockpit side
+|-
+|[[BMW]]
+|{{GER}}
+|Nosecone, fin
+|-
+|[[FedEx]]
+|{{USA}}
+|Front wing
+|-
+|[[Budweiser]]
+|{{USA}}
+|Fin, nose
+|-
+|[[Hamleys]]
+|{{GBR}}
+|Nose
+|-
+|[[Oris]]
+|{{SUI}}
+|Rear wing end plate
+|}
+
+== Gallery ==
+<gallery>
+File:Mark Webber 2005 San Marino.jpg|[[Mark Webber (racing driver)|Mark Webber]] makes a pitstop at the [[2005 San Marino Grand Prix]]
+File:Nick Heidfeld 2005 San Marino.jpg|[[Nick Heidfeld]] makes a pitstop at the [[2005 San Marino Grand Prix]]
+File:Mark Webber 2005 Canada (crop).JPG|Webber at the [[2005 Canadian Grand Prix]]
+File:Heidfeld (Williams) in practice at USGP 2005.jpg|Heidfeld during the [[2005 United States Grand Prix]] practice session
+File:Mark Webber 2005 USA.jpg|Webber at the [[2005 United States Grand Prix]]
+</gallery>
+
+==References==
+{{Reflist}}
+*[https://web.archive.org/web/20100324032828/http://www.williamsf1.com/team/timeline Williams F1]
+
+==External links==
+{{Commons category inline}}
+
+{{Williams}}
+{{F1 cars 2005}}
+
+[[Category:Williams Formula One cars]]
+[[Category:2005 Formula One season cars]]

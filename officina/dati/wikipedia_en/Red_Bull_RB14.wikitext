@@ -1,0 +1,159 @@
+{{Short description|2018 Formula One racing car}}
+{{Racing car
+| name = Red Bull RB14
+| image = FIA F1 Austria 2018 Nr. 33 Verstappen.jpg
+| image_size = 270px
+| caption = [[Max Verstappen]] driving an RB14 at the {{F1 GP|2018|Austrian}}
+| category = [[Formula One]]
+| constructor = [[Red Bull Racing]]
+| designer = [[Adrian Newey]] {{smaller|(Chief Technical Officer)}}<br />[[Rob Marshall (Formula One)|Rob Marshall]] {{smaller|(Chief Engineering Officer)}}<br /> [[Rob Gray (engineer)|Rob Gray]] {{smaller|(Chief Designer)}}<br /> [[Steve Winstanley]] {{smaller|(Deputy Chief Designer, Composites and Structures)}}<br /> [[David Worner]] {{smaller|(Deputy Chief Designer, Mechanics and Suspension)}}<br />[[Pierre Waché]] {{smaller|(Chief Engineer, Performance)}} <br />[[Ben Waterhouse]] {{smaller|(Deputy Head of Performance Engineering)}} <br/> [[Dan Fallows]] {{smaller|(Head of Aerodynamics)}}<br/>[[Craig Skinner (engineer)|Craig Skinner]] {{smaller|(Deputy Head of Aerodynamics)}}
+| predecessor = [[Red Bull RB13]]
+| successor = [[Red Bull Racing RB15|Red Bull RB15]]
+| entrants = [[Red Bull Racing|Aston Martin Red Bull Racing]]
+| technical_ref = <ref name="Redbull RB14">{{cite web|url=http://redbullracing.redbull.com/car/rb14|title=Redbull RB14 Specs|publisher= [[Red Bull Racing]]|date=25 February 2018|access-date=25 February 2018}}</ref><ref name="Renault RE18">{{cite web|url=https://www.renaultsport.com/renault-sport-formula-one-team-reveals-2018-challenger.html|title=Formula 1 - Press release - Renault Sport Formula One Team reveals 2018 challenger - renaultsport.com|publisher=[[Renault Sport]]|date=20 February 2018|access-date=20 February 2018|archive-date=20 February 2018|archive-url=https://web.archive.org/web/20180220201156/https://www.renaultsport.com/renault-sport-formula-one-team-reveals-2018-challenger.html|url-status=dead}}</ref><ref name="tag heuer">{{cite web|title=Red Bull to run TAG Heuer-badged Renault engines in 2016|url=https://www.formula1.com/en/latest/headlines/2015/12/red-bull-to-run-tag-heuer-badged-renault-engines-in-2016.html|website=formula1.com|publisher=Formula One World Championship Limited|access-date=1 March 2017|archive-url=https://web.archive.org/web/20170301140618/https://www.formula1.com/en/latest/headlines/2015/12/red-bull-to-run-tag-heuer-badged-renault-engines-in-2016.html|archive-date=1 March 2017|date=4 December 2015|url-status=dead}}</ref><ref>{{cite news|url=https://www.autosport.com/f1/news/132981/pirelli-to-introduce-new-softest-tyre-in-2018|title=Pirelli to introduce new softest-compound pink-walled F1 tyre in '18|last=Mitchell|first=Scott|date=12 November 2017|work=[[Autosport]]|archive-url=https://web.archive.org/web/20171113112906/https://www.autosport.com/f1/news/132981/pirelli-to-introduce-new-softest-tyre-in-2018|archive-date=13 November 2017|url-status=dead|publisher=[[Motorsport Network]]}}</ref>
+| chassis = Composite monocoque structure
+| front_suspension = Aluminium alloy uprights, carbon fibre composite double wishbones with pushrods, springs, anti-roll bar and dampers
+| rear_suspension = Aluminium alloy uprights, carbon fibre composite double wishbones with pullrods, springs, anti-roll bar and dampers
+| engine_name = [[Renault in Formula One|Renault]] R.E.18 (rebadged as [[TAG Heuer#Motorsport|TAG Heuer]] F1-2018),
+| capacity = {{convert|1.6|L|cuin|0|abbr=on}}
+| configuration = direct injection [[V6 engine|V6]] [[turbocharger|turbocharged]] engine limited to 15,000 [[Revolutions per minute|RPM]]
+| engine_position = in a [[Rear mid-engine, rear-wheel-drive layout|mid-mounted, rear-wheel drive layout]]
+| power = 900 hp<ref>{{cite web | url=https://www.redbullracing.com/int-en/cars/rb14/ | title=The Cars }}</ref>
+| electric_motor = Renault (rebadged as TAG Heuer) [[Kinetic energy recovery system|kinetic]] and [[Waste heat recovery unit|thermal]] energy recovery systems
+| gearbox_name = Red Bull Technology
+| gears = Eight-speed gearbox, longitudinally mounted with hydraulic system for power shift and clutch operation
+| battery = 
+| length = 
+| width = 
+| height = 
+| weight = 
+| tyres = [[Pirelli]] P Zero (dry)<br/>Pirelli Cinturato (wet)<br> [[OZ Group|OZ]] [[Magnesium wheels#Forged magnesium wheels|forged magnesium wheels]]: 13"
+| brakes = [[Brembo]] calipers
+| fuel = [[Esso]]/[[Mobil]] Synergy race fuels
+| lubricants = [[Mobil 1]]
+| drivers = {{0}}3.&nbsp;{{flagicon|AUS}} [[Daniel Ricciardo]] <br> 33. {{flagicon|NED}} [[Max Verstappen]]
+| debut = [[2018 Australian Grand Prix]]
+| first_win = [[2018 Chinese Grand Prix]]
+| last_win = [[2018 Mexican Grand Prix]]
+| last_event = [[2018 Abu Dhabi Grand Prix]]
+| races = 21
+| wins = 4
+| podiums = 13
+| poles = 2
+| fastest_laps = 6
+}}
+
+The '''Red Bull RB14''' was a [[Formula One car|Formula One racing car]] designed and constructed by [[Red Bull Racing]] to compete during the [[2018 FIA Formula One World Championship]]. The car was driven by [[Daniel Ricciardo]] and [[Max Verstappen]],<ref>{{Cite news|url=https://www.fia.com/events/fia-formula-one-world-championship/season-2018/2018-f1-entry-list|title=2018 F1 Entry List|date=1 February 2018|archive-url=https://web.archive.org/web/20180201202904/https://www.fia.com/events/fia-formula-one-world-championship/season-2018/2018-f1-entry-list|archive-date=1 February 2018|url-status=dead|publisher=[[Fédération Internationale de l'Automobile]]}}</ref> and made its competitive début at the [[2018 Australian Grand Prix]]. Like its predecessors the [[Red Bull RB12|RB12]] and [[Red Bull RB13|RB13]], the RB14 used a [[Renault in Formula One|Renault]] engine badged as a [[TAG Heuer#Motorsport|TAG Heuer]].<ref name="tag heuer"/>
+
+The RB14 was the last car built by Red Bull Racing to use customer Renault engines as the team switched to [[Honda in Formula One|Honda]] power in {{F1|2019}}.<ref>{{cite news|url=https://www.autosport.com/f1/news/136852/red-bull-announces-2019-honda-engine-deal|title=Red Bull drops Renault for 2019 Honda Formula 1 engine deal|first=Andrew|last=van Leeuwen|work=[[Autosport|autosport.com]]|publisher=[[Motorsport Network]]|date=19 June 2018|access-date=19 June 2018}}</ref>
+
+==Design and development==
+[[File:FIA F1 Austria 2018 race scene 9.jpg|thumb|left|Ricciardo exiting his retired RB14 during the Austrian Grand Prix. Despite its race-winning pace, the car suffered nine mechanical retirements over the course of the season — more than any other constructor.]]
+
+Following difficult pre-season tests in {{F1|2016}} and {{F1|2017}} in which the team attended the first tests with older-model cars, Red Bull announced that they would launch the RB14 earlier in the year than they had with the [[Red Bull RB12|RB12]] and [[Red Bull RB13|RB13]].<ref>{{cite news|url=https://speedcafe.com/red-bull-move-rb14-launch-forward-five-days/|title=Red Bull to move RB14 launch forward by five days|date=9 November 2017|work=[[Speedcafe]]|archive-url=https://web.archive.org/web/20171114193825/https://www.speedcafe.com/2017/11/09/red-bull-move-rb14-launch-forward-five-days/|archive-date=14 November 2017|url-status=live}}</ref> Where previous cars had been delayed to allow the team more time to develop the chassis in their factory, the team brought the launch of the RB14 forward to gather more on-track data. Team principal [[Christian Horner]] justified the decision by revealing that analysis of the team's performances in 2016 and 2017 showed that while the chassis were competitive by the end of the season, the decision to delay their respective launches had resulted in an uncompetitive car at the start of the championship.
+
+The RB14 made its public debut in February. Daniel Ricciardo completed a [[Shakedown (testing)|shakedown]] of the car at the [[Silverstone Circuit]] one week before pre-season testing began.<ref>{{cite news|url=https://www.autosport.com/f1/news/134434/new-red-bull-hits-track-at-silverstone|title=Red Bull F1 launch: New RB14 hits track for Silverstone shakedown|first=Jonathan|last=Noble|work=[[Autosport]]|publisher=[[Motorsport Network]]|date=19 February 2018|access-date=20 February 2018}}</ref>
+
+== Livery ==
+Ricciardo and Verstappen competed in the United States Grand Prix wearing special cowboy-styled race suits as a special tribute to Austin and Texas.<ref>{{Cite web|url=https://www.grandprix247.com/2018/10/21/max-and-daniel-to-race-with-cowboy-race-suits-in-texas/|title=Max and Daniel to race with cowboy race suits in Texas|website=grandprix247.com|date=21 October 2018|access-date=4 December 2021}}</ref>
+
+==Complete Formula One results==
+([[:Template:F1 driver results legend 2|key]]) (results in '''bold''' indicate pole position; results in ''italics'' indicate fastest lap)
+{| class="wikitable" style="text-align:center; font-size:90%"
+|-
+! rowspan="2" | Year
+! rowspan="2" | Entrant
+! rowspan="2" | Engine
+! rowspan="2" | Tyres
+! rowspan="2" | Drivers
+! colspan="21" | Grands Prix
+! rowspan="2" | Points
+! rowspan="2" | {{Tooltip|WCC|World Constructors' Championship position}}
+|-
+! [[2018 Australian Grand Prix|AUS]]
+! [[2018 Bahrain Grand Prix|BHR]]
+! [[2018 Chinese Grand Prix|CHN]]
+! [[2018 Azerbaijan Grand Prix|AZE]]
+! [[2018 Spanish Grand Prix|ESP]]
+! [[2018 Monaco Grand Prix|MON]]
+! [[2018 Canadian Grand Prix|CAN]]
+! [[2018 French Grand Prix|FRA]]
+! [[2018 Austrian Grand Prix|AUT]]
+! [[2018 British Grand Prix|GBR]]
+! [[2018 German Grand Prix|GER]]
+! [[2018 Hungarian Grand Prix|HUN]]
+! [[2018 Belgian Grand Prix|BEL]]
+! [[2018 Italian Grand Prix|ITA]]
+! [[2018 Singapore Grand Prix|SIN]]
+! [[2018 Russian Grand Prix|RUS]]
+! [[2018 Japanese Grand Prix|JPN]]
+! [[2018 United States Grand Prix|USA]]
+! [[2018 Mexican Grand Prix|MEX]]
+! [[2018 Brazilian Grand Prix|BRA]]
+! [[2018 Abu Dhabi Grand Prix|ABU]]
+|-
+! rowspan="2" | {{F1|2018}}
+| rowspan="2" | [[Aston Martin]] [[Red Bull Racing]]
+| rowspan="2" | TAG Heuer F1-2018
+| rowspan="2" | {{tire|Pirelli}}
+| {{flagicon|AUS}} [[Daniel Ricciardo]]
+|style="background-color:#dfffdf"|''4''
+|style="background-color:#efcfff"|Ret
+|style="background-color:#ffffbf"|''1''
+|style="background-color:#efcfff"|Ret
+|style="background-color:#dfffdf"|''5''
+|style="background-color:#ffffbf"|'''1'''
+|style="background-color:#dfffdf"|4
+|style="background-color:#dfffdf"|4
+|style="background-color:#efcfff"|Ret
+|style="background-color:#dfffdf"|5
+|style="background-color:#efcfff"|Ret
+|style="background-color:#dfffdf"|''4''
+|style="background-color:#efcfff"|Ret
+|style="background-color:#efcfff"|Ret
+|style="background-color:#dfffdf"|6
+|style="background-color:#dfffdf"|6
+|style="background-color:#dfffdf"|4
+|style="background-color:#efcfff"|Ret
+|style="background-color:#efcfff"|'''Ret'''
+|style="background-color:#dfffdf"|4
+|style="background-color:#dfffdf"|4
+| rowspan="2" style="background:#ffdf9f;"| '''419'''
+| rowspan="2" style="background:#ffdf9f;"| '''3rd'''
+|-
+| {{flagicon|NED}} [[Max Verstappen]]
+|style="background-color:#dfffdf"|6
+|style="background-color:#efcfff"|Ret
+|style="background-color:#dfffdf"|5
+|style="background-color:#efcfff"|Ret
+|style="background-color:#ffdf9f"|3
+|style="background-color:#dfffdf"|''9''
+|style="background-color:#ffdf9f"|''3''
+|style="background-color:#dfdfdf"|2
+|style="background-color:#ffffbf"|1
+|style="background-color:#cfcfff"|15{{sup|†}}
+|style="background-color:#dfffdf"|4
+|style="background-color:#efcfff"|Ret
+|style="background-color:#ffdf9f"|3
+|style="background-color:#dfffdf"|5
+|style="background-color:#dfdfdf"|2
+|style="background-color:#dfffdf"|5
+|style="background-color:#ffdf9f"|3
+|style="background-color:#dfdfdf"|2
+|style="background-color:#ffffbf"|1
+|style="background-color:#dfdfdf"|2
+|style="background-color:#ffdf9f"|3
+|-
+|}
+{{sup|†}} Driver failed to finish the race, but was classified as they had completed over 90% of the race distance.
+
+==References==
+{{reflist|30em}}
+
+{{F1 cars 2018}}
+{{Red Bull Racing}}
+{{Red Bull}}
+
+{{DEFAULTSORT:Red Bull RB14}}
+[[Category:Red Bull Formula One cars]]
+[[Category:2018 Formula One season cars]]

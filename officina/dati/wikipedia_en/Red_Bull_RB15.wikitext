@@ -1,0 +1,240 @@
+{{short description|2019 Formula One racing car}}
+{{Racing car
+| name = Red Bull RB15
+| image = FIA F1 Austria 2019 Nr. 33 Verstappen 1.jpg
+| image_size = 270px
+| caption = [[Max Verstappen]] driving the RB15 during the {{F1 GP|2019|Austrian}}
+| category = [[Formula One]]
+| constructor = [[Red Bull Racing]] (chassis)<br>[[Honda in Formula One|Honda Racing Development Sakura]] (power unit)
+| designer = [[Adrian Newey]] {{smaller|(Chief Technical Officer)}}<br />[[Pierre Waché]] {{smaller|(Technical Director)}}<br />[[Rob Marshall (Formula One)|Rob Marshall]] {{smaller|(Chief Engineering Officer)}}<br /> [[Rob Gray (engineer)|Rob Gray]] {{smaller|(Chief Designer)}}<br /> Steve Winstanley {{smaller|(Deputy Chief Designer, Composites and Structures)}}<br /> [[David Worner]] {{smaller|(Deputy Chief Designer, Mechanics and Suspension)}}<br />[[Ben Waterhouse]] {{smaller|(Head of Performance Engineering)}} <br />[[Dan Fallows]] {{smaller|(Head of Aerodynamics)}}<br/>[[Craig Skinner (engineer)|Craig Skinner]] {{smaller|(Chief Aerodynamicist)}}<br />Toyoharu Tanabe {{smaller|(Power Unit Technical Director - Honda)}}
+| predecessor = [[Red Bull Racing RB14|Red Bull RB14]]
+| successor = [[Red Bull Racing RB16|Red Bull RB16]]
+| entrants = [[Red Bull Racing|Aston Martin Red Bull Racing]]
+| technical_ref = <ref>{{cite news|url=https://www.autosport.com/f1/news/132981/pirelli-to-introduce-new-softest-tyre-in-2018|title=Pirelli to introduce new softest-compound pink-walled F1 tyre in '18|last=Mitchell|first=Scott|date=12 November 2017|work=[[Autosport]]|archive-url=https://web.archive.org/web/20171113112906/https://www.autosport.com/f1/news/132981/pirelli-to-introduce-new-softest-tyre-in-2018|archive-date=13 November 2017|url-status=dead|publisher=[[Motorsport Network]]}}</ref>
+| chassis = Carbon-epoxy composite structure designed by regulation and built in-house
+| front_suspension = Aluminium alloy uprights, carbon fibre composite double wishbones with pushrods, springs, anti-roll bar and dampers
+| rear_suspension = Aluminium alloy uprights, carbon fibre composite double wishbones with pullrods, springs, anti-roll bar and dampers
+| engine_name = [[Honda V6 hybrid Formula One power unit|Honda RA619H]]
+| capacity = {{convert|1.6|L|cuin|0|abbr=on|lk=on}}
+| configuration = [[Gasoline direct injection|direct injection]] [[V6 engine|V6]] [[Turbocharger|turbocharged]] engine limited to 15,000 [[Revolutions per minute|rpm]]
+| engine_position = in a [[Rear mid-engine, rear-wheel-drive layout|mid-mounted, rear-wheel drive layout]]
+| power = 900 hp (671 kW)<ref>{{cite web | url=https://www.redbullracing.com/int-en/cars/rb15/ | title=The Cars }}</ref>
+| electric_motor = [[Kinetic energy recovery system|Kinetic]] and [[Waste heat recovery unit|thermal energy recovery systems]]
+| gearbox_name = [[Red Bull Technology]]
+| gears = 8-speed + 1 reverse
+| transmission_type = sequential [[semi-automatic transmission|semi-automatic]] paddle shift
+| differential = with limited-slip differential
+| battery = Honda lithium-ion batteries
+| length = {{convert|5400|mm|in|0|abbr=on|lk=on}}
+| width = {{convert|2000|mm|in|0|abbr=on|lk=on}}
+| height = {{convert|950|mm|in|0|abbr=on|lk=on}} (excluding roll-hoop onboard T-camera)
+| weight = {{convert|743|kg|lb|abbr=on}} including driver and fuel
+| tyres = [[Pirelli]] P Zero (dry)<br/>Pirelli Cinturato (wet)
+| brakes = [[Brembo]] carbon discs, [[Brembo]] 6-piston calipers and pads
+| fuel = [[Exxon]]/[[Esso]] ([[Exxon]] for [[2019 United States Grand Prix|US]] race only) Synergy and [[Mobil]] High Performance Unleaded ([[2019 Mexican Grand Prix|Mexican]] race only) 94.25% gasoline + 5.75% bio fuel
+| lubricants = [[Mobil 1]] 0W-40 fully-synthetic motor oil
+| drivers = {{ubl|10. {{flagicon|FRA}} [[Pierre Gasly]]|23. {{flagicon|THA}} [[Alexander Albon]]|33. {{flagicon|NLD}} [[Max Verstappen]]}}
+| debut = [[2019 Australian Grand Prix]]
+| first_win = [[2019 Austrian Grand Prix]]
+| last_win = [[2019 Brazilian Grand Prix]]
+| last_event = [[2019 Abu Dhabi Grand Prix]]
+| races = 21
+| wins = 3
+| podiums = 9
+| poles = 2
+| fastest_laps = 5
+}}
+
+The '''Red Bull RB15''' is a [[Formula One car|Formula One racing car]] designed and constructed by [[Red Bull Racing]] to compete during the [[2019 FIA Formula One World Championship]] and the first to be powered by a [[Honda in Formula One|Honda]] engine, in the form of the [[Honda V6 hybrid Formula One power unit|RA619H]].<ref>{{Cite web|url=https://www.formula1.com/en/latest/article.red-bull-unveil-first-honda-powered-car-in-one-off-livery.3G0CvqSog3fwrcdURZxYqz.html|title=Red Bull unveil first Honda-powered car in one-off livery|website=www.formula1.com|language=en|access-date=13 February 2019}}</ref> The car was driven  by [[Max Verstappen]], [[Pierre Gasly]] and [[Alexander Albon]]. [[Pierre Gasly]] was originally meant to be driving the car for the entire season after moving from [[Scuderia Toro Rosso|Toro Rosso]] to replace [[Daniel Ricciardo]].<ref>{{cite web|url=https://www.formula1.com/en/latest/headlines/2018/8/gasly-to-partner-verstappen-at-red-bull-in-2019.html|title=Gasly to partner Verstappen at Red Bull in 2019|date=20 August 2018|work=www.formula1.com|access-date=20 August 2018|archive-date=25 March 2019|archive-url=https://web.archive.org/web/20190325141948/https://www.formula1.com/en/latest/headlines/2018/8/gasly-to-partner-verstappen-at-red-bull-in-2019.html|url-status=dead}}</ref> However, after the [[2019 Hungarian Grand Prix]] it was announced that [[Alexander Albon]] would be replacing Gasly for the remainder of the season.<ref>{{Cite web|url=https://www.formula1.com/en/latest/article.albon-to-replace-gasly-at-red-bull-from-belgium.5f9BkwxuJ5TF86EPKqqwJa.html|title=Albon to replace Gasly at Red Bull from Belgium|website=formula1|date=12 August 2019|access-date=2019-08-15}}</ref> The car made its competitive début at the [[2019 Australian Grand Prix]]. Max Verstappen's win at the [[2019 Austrian Grand Prix]] made the RB15 the first Honda-powered car to achieve victory since [[Jenson Button]] won for Honda at the [[2006 Hungarian Grand Prix]] in the [[Honda RA106]].
+
+== Development ==
+[[File:2019 Formula One tests Barcelona, Gasly (40248356523).jpg|left|thumb|Gasly during pre-season testing]]
+Development of the RB15 marked a big transition due to the switch from [[Renault in Formula One|Renault]] to Honda power units. This change required a complete redesign of the car's rear end in order to accommodate the new engine. The Honda engine has a unique design; it has a split turbo system similar to [[Mercedes V6 hybrid Formula One power unit|Mercedes]]. There were also changes to the cooling system, new aerodynamic adjustments such as the wing design, an improves airflow, optimized bargeboards to maximize the chassis performance.
+
+== Competition history ==
+{{Main|2019 Formula One World Championship}}
+
+===Opening rounds===
+
+In [[2019 Australian Grand Prix|Australia]], the team showed good pace during the free practice sessions. However, Gasly was knocked out in Q1 after a strategy error by the team, while team-mate Verstappen qualified fourth, behind the [[Scuderia Ferrari|Ferrari]] of [[Sebastian Vettel]].<ref>{{Cite news|url=https://www.skysports.com/f1/news/12433/11662041/australian-gp-qualifying-lewis-hamilton-leads-mercedes-one-two|title=Australian GP Qualifying: Lewis Hamilton leads Mercedes one-two|work=Sky Sports|last=Morlidge|first=Matt|date=17 March 2019|access-date=5 June 2023}}</ref> In the race, Verstappen finished third, giving Honda their first podium finish since [[2008 Formula One World Championship|2008]].<ref>{{Cite news|url=https://www.skysports.com/f1/news/12433/11662019/max-verstappen-takes-red-bull-honda-to-australian-gp-podium|work=Sky Sports|date=17 March 2019|access-date=5 June 2023|last=Galloway|first=James|location=Melbourne|title=Max Verstappen takes Red Bull-Honda to Australian GP podium}}</ref> Gasly recovered from seventeenth to finish eleventh, just outside the points. Team principal [[Christian Horner]] praised Gasly for his effort over the radio during the cool-down lap.<ref>{{Cite news|url=https://www.formula1.com/en/latest/article.horner-predicts-more-days-in-the-sunshine-for-gasly-after-difficult-2019.4aEku9Qf1LqqKiuSVUPdWx.html|date=22 March 2019|access-date=5 June 2023|work=Formula 1|title=Horner predicts 'more days in the sunshine' for Gasly after difficult 2019 start}}</ref>
+
+In [[2019 Bahrain Grand Prix|Bahrain]], Ferrari dominated the timing sheets of the practice sessions.<ref>{{Cite news|url=https://bleacherreport.com/articles/2828492-bahrain-f1-grand-prix-2019-qualifying-results-times-from-fridays-practice|work=Bleacher Report|date=29 March 2019|access-date=6 June 2023|last=Simpson|first=Christopher|title=Bahrain F1 Grand Prix 2019 Qualifying: Results, Times from Friday's Practice}}</ref> Verstappen qualified in 5th, while Gasly qualified in 13th.<ref>{{Cite news|url=https://www.formula1.com/en/latest/article.qualifying-report-bahrain-grand-prix-2019.2VzKPagxKahBdv6oyeTluD.html|title=Leclerc takes maiden pole in Bahrain as Ferrari lock out front row|work=Formula 1|date=30 March 2019|access-date=6 June 2023}}</ref> In the race, Verstappen narrowly missed out on the podium as he finished in 4th, while Gasly finished in 8th.<ref>{{Cite news|url=https://www.formula1.com/en/latest/article.report-bahrain-grand-prix-2019-hamilton-leclerc.XaZcYj1U3innMvc5zJZqK.html|title=Hamilton profits from Leclerc reliability woe to win in Bahrain|date=31 March 2019|access-date=6 June 2023|work=Formula 1}}</ref>
+
+[[File:2019 Chinese Grand Prix Verstappen (47628580321).jpg|left|thumb|Verstappen during the Chinese Grand Prix]]
+In [[2019 Chinese Grand Prix|China]], both Red Bull cars secured third-row lockout with Verstappen and Gasly qualifying 5th and 6th respectively, giving the latter his first Q3 appearance this season.<ref>{{Cite news|url=https://www.formula1.com/en/latest/article.qualifying-report-highlights-chinese-grand-prix-2019.5LUVWswmDX0tr4d66KHOlS.html|title=Bottas beats Hamilton to pole by just 0.023s as Mercedes lock out front row in China|work=Formula 1|date=13 April 2019|access-date=20 June 2023}}</ref> In the race, Verstappen finished in fourth, while Gasly finished in sixth place whilst setting the fastest lap to secure an additional point.<ref>{{Cite news|url=https://www.formula1.com/en/latest/article.chinese-grand-prix-2019-report-and-highlights.3xURpL9EG0aF9cbGMx4cgH.html|title=Hamilton beats Bottas in China as Mercedes dominate 1000th race|work=Formula 1|date=14 April 2019|access-date=20 June 2023}}</ref>
+
+In [[2019 Azerbaijan Grand Prix|Azerbaijan]], Verstappen finished fourth, while Gasly retired from the race with a mechanical issue.<ref>{{Cite news|url=https://bleacherreport.com/articles/2833576-azerbaijan-f1-grand-prix-2019-results-valtteri-bottas-wins-leads-championship|first=Gianni|last=Verschueren|work=Bleacher Report|date=28 April 2019|access-date=20 June 2023|title=Azerbaijan F1 Grand Prix 2019 Results: Valtteri Bottas Wins, Leads Championship}}</ref> After the race, Verstappen dropped into fourth in the Drivers' Championship, trailing by a point from third-placed [[Sebastian Vettel]] who had 52 points.<ref>{{Cite web|url=https://www.statsf1.com/en/2019/azerbaidjan/championnat.aspx|date=28 April 2019|access-date=20 June 2023|work=StatsF1|title=Azerbaijan 2019}}</ref>
+
+===European and Canadian rounds===
+In [[2019 Spanish Grand Prix|Spain]], Verstappen and Gasly qualified 4th and 6th respectively. Verstappen went on to finish 3rd after a move on [[Sebastian Vettel]] on Lap 1 (replicating his result from [[2018 Spanish Grand Prix|the previous year]]), whilst Gasly finished where he started, in 6th place.
+
+In [[2019 Monaco Grand Prix|Monaco]], Verstappen qualified 3rd, with Gasly 5th (but he took a 3-place grid penalty for impeding [[Romain Grosjean]] in Q1, and would therefore start 8th). Verstappen would cross the line in 2nd but was demoted to 4th after a 5-second penalty for an unsafe release, whilst Gasly was 5th (setting the fastest lap in the process).
+
+In [[2019 Canadian Grand Prix|Canada]], Verstappen was caught out by red flags for [[Kevin Magnussen]] crashing at the end of Q2 and would only qualify 11th, with Gasly 5th. In the race, Verstappen came back through to finish in 5th, with Gasly falling to 8th.
+
+In [[2019 French Grand Prix|France]], Verstappen qualified 4th with Gasly in a disappointing 9th. The race would be worse for the Frenchman as he fell to 11th, before being promoted back up into 10th following a 5-second penalty for [[Daniel Ricciardo]]. Verstappen finished 4th.
+
+In [[2019 Austrian Grand Prix|Austria]], Verstappen qualified 3rd, before being promoted to the front row following a 3-place grid penalty for [[Lewis Hamilton]]; Gasly was 9th for the second weekend in a row. In the race, despite going into [[Anti-stall (engine)|anti-stall]] at the start and falling to 8th, Verstappen came back through to win, to give Honda their first win since [[2006 Hungarian Grand Prix|2006]], as well as his first win since [[2018 Mexican Grand Prix|Mexico the previous year]], and the first non-Mercedes win of 2019. Gasly finished down in 7th and was lapped by Verstappen, putting his Red Bull seat further into question.
+
+In [[2019 British Grand Prix|Britain]], Verstappen qualified 4th, with Gasly 5th. On Lap 37, the Dutchman overtook [[Sebastian Vettel]] into Stowe, before being rear-ended by the German; he went on to finish 5th, with Gasly in 4th. (Also, on Lap 12, Red Bull broke the record for the fastest pitstop with Gasly, with 1.91 seconds - this beat the previous time of 1.92 seconds, jointly held by Red Bull and [[Williams Grand Prix Engineering|Williams]] and had stood since 2013).
+
+In [[2019 German Grand Prix|Germany]], the two Red Bulls took advantage of power unit problems for both Ferraris to qualify 3rd (Verstappen) and 4th (Gasly). In a chaotic wet-to-dry race, Verstappen came through to win the race (despite spinning on Lap 27) for the 7th race win of his career, and 2nd of the season. Gasly had a miserable race; after dropping a number of places on Lap 1, he was stuck in the midfield for the most part, eventually retiring after a collision with [[Alex Albon]] on Lap 62 (after running into the back of the [[Scuderia Toro Rosso STR14|Toro Rosso]] approaching Turn 7).
+
+[[File:Pierre Gasly during Hungarian Formula 1 GP - Q1.jpg|left|thumb|Gasly qualifying for the Hungarian Grand Prix]]
+In [[2019 Hungarian Grand Prix|Hungary]], Verstappen took the first pole position of his F1 career (in turn becoming, at the time, the 5th-youngest pole sitter in F1 history, the first Dutchman to take an F1 pole position, and the 100th different polesitter in F1 since 1950), as well as Honda's first pole since [[2006 Australian Grand Prix|2006]]. Gasly was down in 6th. In the race, Red Bull were outdone by Mercedes strategy that saw [[Lewis Hamilton]] pass Verstappen on fresher mediums on Lap 67 - the Dutchman still finished 2nd with the fastest lap. Gasly finished a disappointing 6th, stuck behind [[Carlos Sainz Jr.|Carlos Sainz's]] [[McLaren MCL34|McLaren]] for most of the race, and ended up being lapped by Verstappen.
+
+===Post-summer break (Belgium to Japan)===
+
+[[File:Red Bull 2019.jpg|thumb|left|Albon on his second outing with Red Bull at the Italian Grand Prix]] 
+On 12 August, Red Bull announced that [[Alexander Albon]] would be promoted to the team for the remainder of the season, with Gasly taking Albon's seat at [[Scuderia Toro Rosso|Toro Rosso]]. The change took place with immediate effect starting with the [[2019 Belgian Grand Prix|Belgian Grand Prix]].<ref>{{Cite news|url=https://www.skysports.com/f1/news/12433/11783641/red-bull-drop-pierre-gasly-and-promote-alex-albon|title=Red Bull drop Pierre Gasly and promote Alex Albon|date=12 August 2019|access-date=20 June 2023|last=Galloway|first=James|work=Sky Sports}}</ref>
+
+In [[2019 Belgian Grand Prix|Belgium]], Verstappen qualified 5th, with Albon in 14th (he started 17th after grid penalties were applied). Verstappen retired from the race on the first lap, after colliding with [[Kimi Räikkönen]] at La Source (Turn 1) and; following a suspension failure from clipping Räikkönen again, hitting the wall at Radillion (Turn 5). Albon went on to finish 5th on his Red Bull debut.
+
+In [[2019 Italian Grand Prix|Italy]], Verstappen was due to start at the back of the grid after taking new engine components, but suffered power unit issues in qualifying and didn't set a time. Albon, meanwhile, got through to Q3, but failed to set a time after getting caught out by every driver moving rather slowly in order to avoid the slipstream effect, and qualified in 8th. In the race, after getting caught behind slow-moving cars at Turn 1, Verstappen damaged his front wing and had to pit at the end of Lap 1 - he eventually finished in 8th. Albon was 6th, despite losing positions after a collision with [[Carlos Sainz Jr.]] at the first Lesmo corner on Lap 3 which saw Albon run into the gravel.
+
+In [[2019 Singapore Grand Prix|Singapore]], Verstappen and Albon qualified 4th and 6th respectively, and went on to finish in 3rd (Verstappen), and 6th (Albon).
+
+In [[2019 Russian Grand Prix|Russia]], both cars were due to take 5-place grid penalties for new engine components. Verstappen qualified 4th (so started 9th), whilst Albon crashed in Q1 (he eventually started from the pit lane after he had his floor changed). They went on to finish 4th and 5th respectively.
+
+In [[2019 Japanese Grand Prix|Japan]] ([[Honda in Formula One|Honda's]] home race), Verstappen and Albon qualified 5th and 6th respectively (with the pair setting the exact same time; Verstappen qualified in front as he set his time first). Albon finished in 4th (his best F1 result), while Verstappen retired after colliding with [[Charles Leclerc]] at Turn 2 on Lap 1 and suffering from damage the team deemed too great to continue with on Lap 13.
+
+===Closing rounds===
+
+In [[2019 Mexican Grand Prix|Mexico]], Verstappen took pole, only for a crash for [[Valtteri Bottas]] to bring out the yellow flags, forcing all other drivers to slow down. As Verstappen failed to slow down for the yellow flag zone, he received a three-place grid penalty, dropping him to 4th on the grid. Albon, meanwhile, qualified 5th. In the race, Verstappen made slight contact with the Mercedes of [[Lewis Hamilton]] at the start and fell behind Albon and the [[McLaren]]s of [[Carlos Sainz Jr.|Carlos Sainz]] and [[Lando Norris]], before suffering a puncture as a result of contact with Bottas. Both drivers would go on to finish 5th (Albon) and 6th (Verstappen) respectively.
+
+At [[2019 United States Grand Prix|Austin]], Verstappen and Albon qualified 3rd and 6th respectively, and went on to finish 3rd (Verstappen) and 5th (Albon).
+
+In [[2019 Brazilian Grand Prix|Brazil]], Verstappen took pole and Albon qualified 6th. In the race, Verstappen took his 3rd win of the season, while Albon had been on course for 2nd until being hit by Lewis Hamilton on the penultimate lap, dropping him to 15th (he would be promoted to 14th after a time penalty for [[Nico Hülkenberg]]).
+
+For the season finale in [[2019 Abu Dhabi Grand Prix|Abu Dhabi]], Verstappen qualified 3rd while Albon was 6th again. In the race, Verstappen passed [[Charles Leclerc]] late on to finish 2nd, while Albon finished where he started.
+
+==Sponsorship and livery==
+At the [[2019 Monaco Grand Prix|Monaco Grand Prix]], the team paid tribute to [[Niki Lauda]] with his image and text reading "Danke Niki" on the sidepods. At the [[2019 Chinese Grand Prix|Chinese Grand Prix]], they ran with a retro-inspired Esso logo on the rear wing and Mobil logo on the front wing. At the [[2019 British Grand Prix|British Grand Prix]], the "[[007]]" logo was featured on the front side and front rear wing, commemorating the 1007th World Championship race. The license plate featured on both cars; Verstappen's rear wing was "BMT 216A" (1964 [[Aston Martin DB5]] from ''[[Goldfinger (film)|Goldfinger]]'') while for Gasly's rear wing was "B549 WUU" (1977 [[Aston Martin V8 Vantage (1977)|Aston Martin V8 Vantage]] from ''[[The Living Daylights]]''). The drivers worn the race suit in likeness of James Bond's suit.
+
+== Later use ==
+A modified RB15 was used during testing of the 2022 tyre compounds after the [[2021 Abu Dhabi Grand Prix]].<ref>{{Cite web|last=Somerfield|first=Matthew|date=2021-12-15|title=The technology on show in Abu Dhabi F1 testing ahead of new-look 2022|url=https://www.motorsport.com/f1/news/test-f1-testing-photos-2022/6885090/|access-date=2021-12-16|website=[[Motorsport.com]]|publisher=[[Motorsport Network]]|language=en}}</ref>{{Clear}}
+
+==Complete Formula One results==
+([[:Template:F1 driver results legend 5|key]])
+{| class="wikitable" style="text-align:center; font-size:90%"
+|-
+! rowspan="2" | Year
+! rowspan="2" | Entrant
+! rowspan="2" | Engine
+! rowspan="2" | Tyres
+! rowspan="2" | Drivers
+! colspan="21" | Grands Prix
+! rowspan="2" | Points
+! rowspan="2" | {{Tooltip|WCC|World Constructors' Championship position}}
+|-
+! [[2019 Australian Grand Prix|AUS]]
+! [[2019 Bahrain Grand Prix|BHR]]
+! [[2019 Chinese Grand Prix|CHN]]
+! [[2019 Azerbaijan Grand Prix|AZE]]
+! [[2019 Spanish Grand Prix|ESP]]
+! [[2019 Monaco Grand Prix|MON]]
+! [[2019 Canadian Grand Prix|CAN]]
+! [[2019 French Grand Prix|FRA]]
+! [[2019 Austrian Grand Prix|AUT]]
+! [[2019 British Grand Prix|GBR]]
+! [[2019 German Grand Prix|GER]]
+! [[2019 Hungarian Grand Prix|HUN]]
+! [[2019 Belgian Grand Prix|BEL]]
+! [[2019 Italian Grand Prix|ITA]]
+! [[2019 Singapore Grand Prix|SIN]]
+! [[2019 Russian Grand Prix|RUS]]
+! [[2019 Japanese Grand Prix|JPN]]
+! [[2019 Mexican Grand Prix|MEX]]
+! [[2019 United States Grand Prix|USA]]
+! [[2019 Brazilian Grand Prix|BRA]]
+! [[2019 Abu Dhabi Grand Prix|ABU]]
+|-
+! rowspan="3" | {{F1|2019}}
+| rowspan="3" | [[Red Bull Racing|Aston Martin Red Bull Racing]]
+| rowspan="3" | [[Honda V6 hybrid Formula One power unit|Honda RA619H]]
+| rowspan="3" | {{tire|Pirelli}}
+| {{flagicon|FRA}} [[Pierre Gasly]]
+|style="background-color:#cfcfff"|11
+|style="background-color:#dfffdf"|8
+|style="background-color:#dfffdf"|{{F1 race position|6|f}}
+|style="background-color:#EFCFFF"|Ret
+|style="background-color:#dfffdf"|6
+|style="background-color:#dfffdf"|{{F1 race position|5|f}}
+|style="background-color:#dfffdf"|8
+|style="background-color:#dfffdf"|10
+|style="background-color:#dfffdf"|7
+|style="background-color:#dfffdf"|4
+|style="background-color:#CFCFFF"|14†
+|style="background-color:#dfffdf"|6
+|
+|
+|
+|
+|
+|
+|
+|
+|
+! rowspan="3" style="background:#ffdf9f;" |417
+! rowspan="3" style="background:#ffdf9f;" |3rd
+|-
+| {{flagicon|THA}} {{nowrap|[[Alexander Albon]]}}
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|style="background-color:#dfffdf"|5
+|style="background-color:#dfffdf"|6
+|style="background-color:#dfffdf"|6
+|style="background-color:#dfffdf"|5
+|style="background-color:#dfffdf"|4
+|style="background-color:#dfffdf"|5
+|style="background-color:#dfffdf"|5
+|style="background-color:#CFCFFF"|14
+|style="background-color:#dfffdf"|6
+|-
+| {{flagicon|NED}} [[Max Verstappen]]
+|style="background-color:#ffdf9f"|3
+|style="background-color:#dfffdf"|4
+|style="background-color:#dfffdf"|4
+|style="background-color:#dfffdf"|4
+|style="background-color:#ffdf9f"|3
+|style="background-color:#dfffdf"|4
+|style="background-color:#dfffdf"|5
+|style="background-color:#dfffdf"|4
+|style="background-color:#FFFFBF"|{{F1 race position|1|f}}
+|style="background-color:#dfffdf"|5
+|style="background-color:#FFFFBF"|{{F1 race position|1|f}}
+|style="background-color:#dfdfdf"|{{F1 race position|2|p|f}}
+|style="background-color:#EFCFFF"|Ret
+|style="background-color:#dfffdf"|8
+|style="background-color:#ffdf9f"|3
+|style="background-color:#dfffdf"|4
+|style="background-color:#EFCFFF"|Ret
+|style="background-color:#dfffdf"|6
+|style="background-color:#ffdf9f"|3
+|style="background-color:#FFFFBF"|{{F1 race position|1|p}}
+|style="background:#dfdfdf;"| 2
+|}
+{{sup|†}} Driver failed to finish the race, but was classified as they had completed over 90% of the winner's race distance.
+
+==References==
+{{reflist}}
+
+==External links==
+*[http://redbullracing.redbull.com Red Bull Racing Official Website]
+{{F1 cars 2019}}
+{{Red Bull Racing}}
+{{Red Bull}}
+
+{{DEFAULTSORT:Red Bull RB15}}
+[[Category:Red Bull Formula One cars]]
+[[Category:2019 Formula One season cars]]

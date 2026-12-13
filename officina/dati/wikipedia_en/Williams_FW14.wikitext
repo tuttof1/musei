@@ -1,0 +1,289 @@
+{{short description|Formula One racing car}}
+{{Essay-like|date=October 2019}}
+{{Infobox racing car
+| name     = Williams FW14<br>Williams FW14B
+| image = [[File:Williams FW14B.jpg|275px|The Williams FW14B being exhibited.]]<br>The Williams FW14B being exhibited
+| category = [[Formula One]]
+| constructor = [[Williams Grand Prix Engineering|Williams]] (chassis, transmission, electronics)<br>[[Renault Sport]] (engine)
+| designer = [[Patrick Head]] {{smaller|(Technical Director)}}<br />[[Adrian Newey]] {{smaller|(Chief Designer)}}<br />[[Paddy Lowe]] {{smaller|(Head of Special Projects)}}<br /> Steve Wise {{smaller|(Head of Electronics)}}<br />[[Frank Dernie]] {{smaller|(Head of Chassis)}}<br />[[Eghbal Hamidy]] {{smaller|(Chief Aerodynamicist)}}<br>[[Bernard Dudot]] {{smaller|(Chief Engine Designer)}}
+| predecessor = [[Williams FW13|FW13B]]
+| successor = [[Williams FW15C|FW15C]]
+| entrants = [[Canon Inc.|Canon]] [[Williams Grand Prix Engineering|Williams Team]]
+| drivers = 5. {{flagicon|GBR}} [[Nigel Mansell]]<br>6. {{flagicon|ITA}} [[Riccardo Patrese]]
+| technical_ref =<ref>{{cite web|url=http://www.attwilliams.com/team/timeline |title=AT&T Williams F1 |publisher=Attwilliams.com |access-date=23 August 2010}}</ref><ref>{{cite web|url=http://www.statsf1.com/en/williams/modeles.aspx|title=Williams – Models|website=statsf1.com|access-date=16 July 2017}}</ref>
+| chassis = [[Carbon fiber|Carbon fibre]] and [[Honeycomb structures|honeycomb]] composite structure
+| front_suspension = {{F1|1991}}: Pushrod, inboard spring / dampers <br> {{F1|1992}}: [[Active suspension]]
+| rear_suspension = {{F1|1991}}: Pushrod, inboard spring / dampers <br> {{F1|1992}}: [[Active suspension]]
+| engine_name = {{F1|1991}}–{{F1|1992}}: [[Renault RS engine|Renault RS3C]], {{convert|3493|cc|cuin|1|abbr=on}}, 67° [[V10 engine|V10]], [[Naturally-aspirated engine|NA]], [[mid-engine]], [[longitudinal engine|longitudinally mounted]]. <br> {{F1|1992}}: [[Renault RS engine|Renault RS4]], {{convert|3493|cc|cuin|1|abbr=on}}, 67° [[V10 engine|V10]], [[Naturally-aspirated engine|NA]], [[mid-engine]], [[longitudinal engine|longitudinally mounted]].
+| power = {{Convert|700-750|bhp|kW PS|0|abbr=on}} @ 12,500–14,500 rpm
+| gearbox_name = Williams
+| gears = 6 speed
+| transmission_type = [[sequential manual transmission|sequential]] [[Semi-automatic transmission|semi-automatic]]<ref>{{Cite web|url=https://www.f1technical.net/features/10705|title=Formula One transmissions|website=f1technical.net|date=22 February 2002 |access-date=18 August 2020}}</ref>
+| differential = 
+| fuel = [[Elf Aquitaine|Elf]]
+| tyres = [[Goodyear Tire and Rubber Company|Goodyear]]
+| debut = [[1991 United States Grand Prix]]
+|first_win=[[1991 Mexican Grand Prix]]
+|last_win=[[1992 Japanese Grand Prix]]
+|last_event=[[1992 Australian Grand Prix]]
+| races = 32
+| wins = 17
+| constructors_championships = 1 ({{f1|1992}})
+| drivers_championships = 1 ({{f1|1992}}, [[Nigel Mansell]])
+| poles = 21
+| fastest_laps = 19
+| podiums = 38
+|}}
+
+The '''Williams FW14''' is a [[Formula One car]] designed by [[Adrian Newey]], used by the [[WilliamsF1|Williams]] team during the [[1991 Formula One season|1991]] and [[1992 Formula One season|1992]] Formula One seasons. The car was driven by [[Nigel Mansell]] and [[Riccardo Patrese]].
+
+==Overview==
+The development of the Williams FW14 was prompted by team's underachievement in the [[1989 Formula One season|1989]] and [[1990 Formula One season|1990]] seasons despite being competitive. In mid-1990, Adrian Newey, a renowned aerodynamicist, joined the team and started to work on the new car. Newey had previously designed cost-effective and efficient cars for [[March Engineering|March]] and was now able to apply his ideas to a fully-funded project with Williams. The FW14 was a completely new design, except for the engine, and its promising performance was enough to convince [[Nigel Mansell]] to rejoin Williams from [[Scuderia Ferrari|Ferrari]] and delay his retirement plans.<ref>{{Cite news|url=https://www.telegraph.co.uk/cars/features/when-williams-ruled-the-world/nigel-mansell-overtaking-ayrton-senna/|title=When Williams ruled the world|newspaper=The Telegraph|date=9 January 2016|access-date=15 December 2019}}</ref>
+
+Powered by a 3.5-litre [[V10 engine|V10]] Renault engine with its design and development led by [[Bernard Dudot]], the car is considered one of the most technologically sophisticated to have competed in Formula One. By 1992 the FW14B featured [[semi-automatic transmission]], [[active suspension]], [[traction control system|traction control]] and, for a brief period, [[anti-lock brakes]]. With the aerodynamics as designed by Newey and the active suspension invented by designer/aerodynamicist [[Frank Dernie]], the car was far ahead of its competitors, such as the [[McLaren MP4/7A]], [[Ferrari F92A]] or [[Lotus 107]], and it made for a strong package. The FW14B was so successful that its successor (the initial [[Williams FW15C#FW15|FW15]]), which was available mid-season in 1992, was never used.<ref>{{Cite web|url=https://www.autosport.com/f1/news/133502/what-made-the-1992-williams-fw14b-great|title=Patrick Head explains why the 1992 Williams FW14B was great|website=Autosport|date=9 December 2017 |access-date=6 December 2019}}</ref>
+
+== Williams FW14 ==
+[[File:Riccardo Patrese 1991 United States.jpg|thumb|left|[[Riccardo Patrese]] driving the FW14 at the [[1991 United States Grand Prix]]]]
+The FW14 made its debut at the [[1991 United States Grand Prix]]. The car was the most technically advanced car in competition, but various difficulties during the season stymied the team's early progress. [[Nigel Mansell]] and [[Riccardo Patrese]] recorded seven victories between them but the Drivers' Championship was wrapped up by [[Ayrton Senna]] in the [[McLaren MP4/6]], which had better reliability.
+
+Williams had the faster car throughout the balance of the season and it provided a run of good form in the midseason for both Mansell and Patrese. Mansell, in particular, had several retirements due to the then new-for-Williams semi-automatic transmission, with most of these retirements occurring while in a position to win races. Patrese was impressive on several occasions and retired while leading twice. McLaren's superior reliability told in the Constructors' Championship as well, as they narrowly took the title from Williams.<ref>{{Cite web|url=https://www.motorsportmagazine.com/opinion/f1/great-racing-cars-williams-f14-14b-and-fw15c|title=Great Racing cars: Williams F14, 14B and FW15C|date=9 November 2015|website=Motor Sport|access-date=15 December 2019}}</ref>
+
+A total of five chassis were built.
+
+== Williams FW14B ==
+[[File:Williams FW14B front suspension Donington Grand Prix Collection.jpg|thumb|left|Although there is little difference in appearance between the FW14 and FW14B, the FW14B has front suspension bulges on the body due to the addition of the active suspension system.]]
+In 1992, after further development work was done to the gearbox and aerodynamics, and electronics technology such as a traction control and active suspension system were added, the B-spec. FW14, known as the FW14B was introduced for the 1992 season. The FW14B was the dominant car that year and Mansell wrapped up the 1992 Drivers' Championship with a then-record nine wins in a season, whilst Patrese scored a further win at the Japanese Grand Prix. Patrese did not warm to the car as much as the FW14, as he preferred the passive suspension in that chassis, whereas the increased level of downforce generated by the FW14B suited Mansell's aggressive driving style much better. The main visible difference between the FW14 and FW14B were a pair of bulbous protrusions above the latter's front pushrods, which contained the active suspension technology.<ref>[http://www.formulapassion.it/wp-content/uploads/2011/04/Mansell-and-Senna-1991.jpg FW14] {{Webarchive|url=https://web.archive.org/web/20141023054014/http://www.formulapassion.it/wp-content/uploads/2011/04/Mansell-and-Senna-1991.jpg |date=2014-10-23 }}. Retrieved 18 October 2014.</ref><ref>[https://img.favcars.com/williams/fw14/williams_fw14_1992_images_1.jpg FW14B] Retrieved 18 October 2014.</ref> The FW14B also featured a longer nose section.<ref>{{cite web|url=https://imgur.com/1ioUSkG.jpg|title=FW14 side view|via=Imgur|access-date=16 July 2017}}</ref><ref>[https://imgur.com/jIZlzDo.jpg FW14B side view].</ref> The car had been present at the Australian Grand Prix the previous year, but Mansell had elected to use the regular FW14 in that race.
+
+The result was there were many races in the 1992 season where Mansell and Patrese would gain two seconds per lap on the rest of the field, especially in the early laps, which made the FW14B far superior to even the next best car, the [[McLaren MP4/7A]]. Another example of Williams's dominance that year was at qualifying at the [[1992 British Grand Prix|British Grand Prix]] at Silverstone, where Mansell's pole position-winning lap was a whole two seconds faster than Patrese, who in turn was a second faster than third placed [[Ayrton Senna]]. Williams were clear winners of the 1992 Constructors' Championship, but the season ended in acrimony as Mansell left the team after [[Alain Prost]] was signed, while Patrese moved to [[Benetton Formula|Benetton]] for his swansong season in 1993.
+
+Both versions of the FW14 won a combined 17 Grands Prix, 21 pole positions, and 289 points before being replaced with the [[Williams FW15C|FW15C]] for 1993. Given that current F1 regulations ban many of the technologies used by the FW14B and FW15C, these are considered among the most technologically advanced racing cars to have ever raced in Formula One.<ref>{{cite news |url=http://news.bbc.co.uk/sport2/hi/motorsport/formula_one/cars_guide/4272031.stm |title=The changing face of F1 |publisher=BBC Sport |date=2005-02-28 |access-date=2008-01-23}}</ref>
+
+On 2 June 2017, the Williams F1 team celebrated 40 years in Formula One with a media day at Silverstone race circuit. The FW14B was driven for the first time since 1992 for a number of laps by [[Karun Chandhok]]. The car did several laps on its own around the circuit; it then performed 3 laps accompanying the 2014 [[Williams FW36]] driven by [[Paul di Resta]].
+
+A total of six chassis were built. The numbering continued from the FW14, so FW14B serial numbers 6 through 11 were built.
+
+In 2020, it was revealed that [[Sebastian Vettel]] bought [[Nigel Mansell]]'s no. 5 FW14B, the same chassis that won the 1992 F1 world title.<ref>{{cite web |title=Vettel purchases Mansell's iconic championship-winning Williams |url=https://www.formula1.com/en/latest/article.vettel-purchases-mansells-iconic-championship-winning-williams.Ds1acKQ2f6BtqhrGp34EZ.html |publisher=Formula One |access-date=10 October 2021 |language=en}}</ref>
+
+{{Clear}}
+
+==Cultural legacy==
+The Williams FW14B appears in the video game ''[[F1 2013 (video game)|F1 2013]]'' as part of the "F1 Classics" [[downloadable content]]. In May 2017, [[Codemasters]] announced that the car will appear in ''[[F1 2017 (video game)|F1 2017]]'' as one of the classic cars. It also appears in ''[[F1 2018 (video game)|F1 2018]]'',<ref>{{Cite web|url=https://www.codemasters.com/full-list-of-f1-2018-classic-cars-revealed/|title=Full List Of F1® 2018 Classic Cars Revealed|date=2018-07-13|website=Codemasters|access-date=2020-03-27}}</ref> ''[[F1 2019 (video game)|F1 2019]]'',<ref>{{Cite web|url=https://www.motorsportmagazine.com/articles/e-sports/f1-2019-game-classic-car-list|title=F1 2019 game classic car list|date=2019-06-26|website=Motor Sport|language=en-GB|access-date=2020-03-27}}</ref> and ''[[F1 2020 (video game)|F1 2020]]''.
+
+On 5 July 2019, the Williams FW14B chassis number FW14/8 was sold for £2,703,000 at auction by [[Bonhams]] at the 2019 [[Goodwood Festival of Speed]].
+
+Retired four-time Formula One World Champion [[Sebastian Vettel]] drove [[Nigel Mansell]]'s Williams FW14B at the 2023 [[Goodwood Festival of Speed]] along with [[Ayrton Senna]]'s [[McLaren MP4/8]].<ref>{{cite news |date=3 May 2023 |title=Vettel to drive Mansell Williams and Senna McLaren at Goodwood Festival of Speed |publisher=Formula One |url=https://www.formula1.com/en/latest/article/vettel-to-drive-mansell-williams-and-senna-mclaren-at-goodwood-festival-of.2UblX9HT7xxX2V0qL3iVY5|access-date=22 May 2023}}</ref>
+
+Scale model kits of the FW14 and FW14B have been released by companies such as Hasegawa, Tamiya and Fujimi.
+
+[[File:WilliamsFW14b fujimi 120 scalemodel.jpg|thumb|Fujimi 1/20 scale model of the 1992 Williams FW14B F1 car]]
+
+The FW14B had a [[Lego Icons]] set (no. 10353) that was released on 1 March 2025. It also includes a Nigel Mansell minifigure.
+
+==Complete Formula One results==
+([[:Template:F1 driver results legend 2|key]]) (results shown in '''bold''' indicate pole position; results in ''italics'' indicate fastest lap)
+{| class="wikitable" style="text-align:center; font-size:95%"
+|-
+! Year
+! Entrant
+! Chassis
+! Engine
+! Tyres
+! Driver
+! 1
+! 2
+! 3
+! 4
+! 5
+! 6
+! 7
+! 8
+! 9
+! 10
+! 11
+! 12
+! 13
+! 14
+! 15
+! 16
+! Pts.
+! WCC
+|-
+|rowspan="3"| {{F1|1991}}
+|rowspan="3"| [[Canon (company)|Canon]] [[Williams Grand Prix Engineering|Williams Team]]
+|rowspan="3"| FW14
+|rowspan="3"| [[Renault in Formula One|Renault]] RS3C<br>[[V10 engine|V10]]
+|rowspan="3"| {{tire|Goodyear}}
+|
+| [[1991 United States Grand Prix|USA]]
+| [[1991 Brazilian Grand Prix|BRA]]
+| [[1991 San Marino Grand Prix|SMR]]
+| [[1991 Monaco Grand Prix|MON]]
+| [[1991 Canadian Grand Prix|CAN]]
+| [[1991 Mexican Grand Prix|MEX]]
+| [[1991 French Grand Prix|FRA]]
+| [[1991 British Grand Prix|GBR]]
+| [[1991 German Grand Prix|GER]]
+| [[1991 Hungarian Grand Prix|HUN]]
+| [[1991 Belgian Grand Prix|BEL]]
+| [[1991 Italian Grand Prix|ITA]]
+| [[1991 Portuguese Grand Prix|POR]]
+| [[1991 Spanish Grand Prix|ESP]]
+| [[1991 Japanese Grand Prix|JPN]]
+| [[1991 Australian Grand Prix|AUS]]
+| rowspan="3" style="background:#dfdfdf;"|'''125'''
+| rowspan="3" style="background:#dfdfdf;"|'''2nd'''
+|-
+|align="left"| [[Nigel Mansell]]
+|style="background:#efcfff;"| Ret
+|style="background:#efcfff;"| ''Ret''
+|style="background:#efcfff;"| Ret
+|style="background:#dfdfdf;"| 2
+|style="background:#dfffdf;"| ''6''
+|style="background:#dfdfdf;"| ''2''
+|style="background:#ffffbf;"| ''1''
+|style="background:#ffffbf;"| '''''1'''''
+|style="background:#ffffbf;"| '''1'''
+|style="background:#dfdfdf;"| 2
+|style="background:#efcfff;"| Ret
+|style="background:#ffffbf;"| 1
+|style="background:#000000; color:white"| ''DSQ''
+|style="background:#ffffbf;"| 1
+|style="background:#efcfff;"| Ret
+|style="background:#dfdfdf;"| 2
+|-
+|align="left"| [[Riccardo Patrese]]
+|style="background:#efcfff;"| Ret
+|style="background:#dfdfdf;"| 2
+|style="background:#efcfff;"| Ret
+|style="background:#efcfff;"| Ret
+|style="background:#ffdf9f;"| '''3'''
+|style="background:#ffffbf;"| '''1'''
+|style="background:#dfffdf;"| '''5'''
+|style="background:#efcfff;"| Ret
+|style="background:#dfdfdf;"| ''2''
+|style="background:#ffdf9f;"| 3
+|style="background:#dfffdf;"| 5
+|style="background:#efcfff;"| Ret
+|style="background:#ffffbf;"| '''1'''
+|style="background:#ffdf9f;"| ''3''
+|style="background:#ffdf9f;"| 3
+|style="background:#dfffdf;"| 5
+|-
+|rowspan="3"| {{F1|1992}}
+|rowspan="3"| [[Canon (company)|Canon]] [[Williams Grand Prix Engineering|Williams Team]]
+|rowspan="3"| FW14B
+|rowspan="3"| [[Renault in Formula One|Renault]] RS3C / RS4<br>[[V10 engine|V10]]
+|rowspan="3"| {{tire|Goodyear}}
+|
+| [[1992 South African Grand Prix|RSA]]
+| [[1992 Mexican Grand Prix|MEX]]
+| [[1992 Brazilian Grand Prix|BRA]]
+| [[1992 Spanish Grand Prix|ESP]]
+| [[1992 San Marino Grand Prix|SMR]]
+| [[1992 Monaco Grand Prix|MON]]
+| [[1992 Canadian Grand Prix|CAN]]
+| [[1992 French Grand Prix|FRA]]
+| [[1992 British Grand Prix|GBR]]
+| [[1992 German Grand Prix|GER]]
+| [[1992 Hungarian Grand Prix|HUN]]
+| [[1992 Belgian Grand Prix|BEL]]
+| [[1992 Italian Grand Prix|ITA]]
+| [[1992 Portuguese Grand Prix|POR]]
+| [[1992 Japanese Grand Prix|JPN]]
+| [[1992 Australian Grand Prix|AUS]]
+| rowspan="3" style="background:#ffffbf;"|'''164'''
+| rowspan="3" style="background:#ffffbf;"|'''1st'''
+|-
+|align="left"| [[Nigel Mansell]]
+|style="background:#ffffbf;"| '''''1'''''
+|style="background:#ffffbf;"| '''1'''
+|style="background:#ffffbf;"| '''1'''
+|style="background:#ffffbf;"| '''''1'''''
+|style="background:#ffffbf;"| '''1'''
+|style="background:#dfdfdf;"| '''''2'''''
+|style="background:#efcfff;"| Ret
+|style="background:#ffffbf;"| '''''1'''''
+|style="background:#ffffbf;"| '''''1'''''
+|style="background:#ffffbf;"| '''1'''
+|style="background:#dfdfdf;"| ''2''
+|style="background:#dfdfdf;"| '''2'''
+|style="background:#efcfff;"| '''''Ret'''''
+|style="background:#ffffbf;"| '''1'''
+|style="background:#efcfff;"| '''''Ret'''''
+|style="background:#efcfff;"| '''Ret'''
+|-
+|align="left"| [[Riccardo Patrese]]
+|style="background:#dfdfdf;"| 2
+|style="background:#dfdfdf;"| 2
+|style="background:#dfdfdf;"| ''2''
+|style="background:#efcfff;"| Ret
+|style="background:#dfdfdf;"| ''2''
+|style="background:#ffdf9f;"| 3
+|style="background:#efcfff;"| Ret
+|style="background:#dfdfdf;"| 2
+|style="background:#dfdfdf;"| 2
+|style="background:#cfcfff;"| ''8''
+|style="background:#efcfff;"| '''Ret'''
+|style="background:#ffdf9f;"| 3
+|style="background:#dfffdf;"| 5
+|style="background:#efcfff;"| Ret
+|style="background:#ffffbf;"| 1
+|style="background:#efcfff;"| Ret
+|}
+
+==Sponsors==
+
+{| class="wikitable"
+|-
+! Brand
+! Country
+! Placed on
+|-
+|[[Canon (company)|Canon]]
+|{{JPN}}
+|Sidepods, nose, front wing, rear wing
+|-
+|[[Save The Children]]
+|{{GBR}}
+|Side
+|-
+|[[Marelli Europe|Magnetti Marelli]]
+|{{ITA}}
+|Nose
+|-
+|[[Renault]]
+|{{FRA}}
+|Sides, nose
+|-
+|[[Elf Aquitaine|Elf]]
+|{{FRA}}
+|Sides, nose
+|-
+|[[Labatt Brewing Company|Labatt's]]
+|{{CAN}}
+|Sidepods, nose
+|-
+|[[Camel (cigarette)|Camel]]
+|{{USA}}
+|Fin, nose
+|-
+|[[Groupe Bull|Bull]]
+|{{FRA}}
+|Front wing end plate
+|}
+
+== References ==
+{{reflist}}
+
+{{s-start}}
+{{s-ach|aw}}
+{{succession box | before = [[Jordan 191]] | title = [[Autosport]]<br />Racing Car of the Year | after = [[Williams FW15C]]| years = 1992}}
+{{s-end}}
+
+{{Williams}}
+{{F1 cars 1991}}
+{{F1 cars 1992}}
+
+[[Category:Williams Formula One cars]]
+[[Category:1992 Formula One season cars]]
+[[Category:Formula One championship–winning cars]]

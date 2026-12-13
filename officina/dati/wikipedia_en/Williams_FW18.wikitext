@@ -1,0 +1,231 @@
+{{Short description|Formula one race car of 1996}}
+{{Infobox racing car
+| image            = 1996 Williams-Renault FW cropped.jpg
+| caption          = The FW18 of [[Damon Hill]] on display at the [[National Motor Museum, Beaulieu]]
+| category         = [[Formula One]]
+| name             = Williams FW18
+| constructor      = [[Williams Grand Prix Engineering|Williams]] {{smaller|(chassis, transmission)}}<br>[[Renault Sport]] {{smaller|(engine)}}
+| entrants         = [[WilliamsF1|Rothmans Williams Renault]]
+| designer         = [[Patrick Head]] (Technical Director)<br />[[Adrian Newey]] (Chief Designer)<br />[[Eghbal Hamidy]] (Chief Aerodynamicist)<br>[[Bernard Dudot]] {{smaller|(Chief Engine Designer (Renault))}}
+| predecessor      = [[Williams FW17]]
+| successor        = [[Williams FW19]]
+| drivers          = 5. {{flagicon|UK}} [[Damon Hill]]<br />6. {{flagicon|Canada}} [[Jacques Villeneuve]]
+| chassis          = [[Carbon]]/[[Epoxy]] composite [[monocoque]]
+| front_suspension = inboard torsion bars operated by pushrod bellcrank, unequal-length wishbones
+| rear_suspension  = inboard torsion bars operated by pushrod bellcrank, unequal-length wishbones
+| engine_position  = [[MR layout|mid-mounted]]
+| engine_name      = [[Renault RS engine|Renault RS8/RS8B]]
+| capacity         = {{convert|2998|cc|cuin|1|abbr=on}}
+| aspiration       = [[Naturally aspirated engine|naturally aspirated]]
+| configuration    = [[V10 engine|V10]] (67°)
+| power            = {{Convert|700|hp|kW PS|0|abbr=on}} @ 16,000 rpm<ref>{{cite web |title=3rd Naturally-Aspirated Era (3NA), Part 2, 1995-2000 (end of this review)|website=grandprixengines.co.uk| url=https://www.grandprixengines.co.uk/3rd_Naturally-Aspirated_Era_(3NA)_Part_2.pdf| access-date=4 May 2024}}</ref>
+| gearbox_name     = Williams
+| gears            = 6-speed
+| transmission_type = [[Sequential manual transmission|sequential]] [[Semi-automatic transmission|semi-automatic]]
+| differential     = 
+| tyres            = [[Goodyear Tire and Rubber Company|Goodyear]]
+| fuel             = [[Elf Aquitaine|Elf]]
+| debut            = [[1996 Australian Grand Prix]]
+| races            = 16 (all variants)
+| constructors_championships = 1 ([[1996 Formula One season|1996]])
+| drivers_championships = 1 ([[1996 Formula One season|1996]] - [[Damon Hill]])
+| wins             = 12
+| poles            = 12
+| fastest_laps     = 11
+| podiums          = 21
+| first_win=1996 Australian Grand Prix
+|last_win=[[1996 Japanese Grand Prix]]
+|last_event=1996 Japanese Grand prix
+| }}
+
+The '''Williams FW18''' is a [[Formula One car]] used by the  [[Williams F1]] team to compete in the [[1996 Formula One season]]. Designed by [[Adrian Newey]] and [[Patrick Head]], it is one of the most successful F1 designs of all time.
+
+The FW18s were driven by [[Damon Hill]] and [[Jacques Villeneuve]]. The car proved to be the most successful of the entire 1996 field; winning 12 of the 16 races during the season, with Hill winning 8 and Villeneuve winning 4. The FW18 was also the car in which Damon Hill won the Drivers' Championship title, making him the first son of a World Champion to become a Champion himself. The FW18 was also the second of three cars during the 1990s to enjoy a 1–2 finish on its Grand Prix debut, the first being the [[Williams FW14|Williams FW14B]] at the [[1992 South African Grand Prix]] and the third being the [[McLaren MP4/13]] at the [[1998 Australian Grand Prix]]. The FW18 scored 175 points in its time and was one of the most successful Formula One cars of the 1990s.<ref>{{Cite web|url=https://www.wi77iams.com/williams-fw18/|title=Williams FW18|date=14 June 2018|website=www.wi77iams.coms|access-date=30 January 2020}}</ref>
+
+== Design ==
+Powered by a 3.0 litre [[Renault F1|Renault]] [[V10 engine]], the FW18 drew heavily on the [[1995 Formula One season|1995]] Williams car, the [[Williams FW17|FW17]], but featured new driver protection as regulated by the FIA for the new season. The drivers sat lower in the cockpit, which lowered the car's centre of gravity, thus aiding the handling of the car.<ref>{{Cite web |date=21 April 1996 |title=Motor Racing close-up: Williams-Renault FW18 Why the car is the star |url=https://www.independent.co.uk/sport/motor-racing-close-up-williams-renault-fw18-why-the-car-is-the-star-1306027.html |access-date=30 January 2020 |website=The Independent}}</ref> Newey's aerodynamics placed the car well ahead of the [[Benetton B196]]s of [[Gerhard Berger]] and [[Jean Alesi]] and the [[Ferrari F310]]s that [[Michael Schumacher]] and [[Eddie Irvine]] had at their disposal.
+
+In pre-season testing, Hill covered over 9,000&nbsp;km refining the new car.<ref>{{Cite web |date=1 March 2017 |title=Williams FW18 – This Car Won the 5th Double for the Grove-based Team |url=https://www.snaplap.net/williams-fw18/ |access-date=30 January 2020 |website=www.snaplap.net}}</ref> It was well balanced and pleasant to drive, responded well to setup changes, and was comfortable to sit in.<ref>{{Cite web |date=19 October 2015 |title=Great racing cars: Williams FW18 and FW19 |url=https://www.motorsportmagazine.com/articles/single-seaters/f1/great-racing-cars-williams-fw18-and-fw19 |access-date=30 January 2020 |website=Motor Sport Magazine}}</ref>
+
+==Season performance==
+[[Image:Jacques Villeneuve 1996.jpg|thumb|left|Jacques Villeneuve driving the [[WilliamsF1|Williams]] FW18 Formula One car at the [[1996 Canadian Grand Prix]]. The [[Canada|Canadian]] would finish second, behind his teammate, [[Damon Hill]]. The Grand Prix was one of six occasions when the FW18s finished first and second.]]
+
+Williams retained [[Damon Hill]] for 1996, who helped to develop the FW18, and the car seemed to respond well to his smooth driving style,{{Citation needed|date=January 2009}} while his new teammate, Formula One rookie [[Jacques Villeneuve]], also quickly adapted to the FW18. The car was extremely reliable, as FW18s completed 1778 laps of a possible 2028, more than any other car that season.<ref>[http://www.f1db.com/exec/section/driver/action/statistic/value/1996/page/Driver_reliability Statistics -> Driver Reliability -> 1996] {{Webarchive|url=https://web.archive.org/web/20110716094208/http://www.f1db.com/exec/section/driver/action/statistic/value/1996/page/Driver_reliability |date=2011-07-16 }} ''F1db.com'' Retrieved 3 November 2006.</ref> The car responded well to set-up changes and was competitive on all types of circuits, with Hill qualifying on the front row at every track and at least one Williams driver finishing on the podium for every race except for the [[1996 Monaco Grand Prix|Monaco]] and [[1996 Italian Grand Prix|Italian]] Grands Prix, both of which saw Hill retire from the lead due to engine failure at the former and driver error at the latter. 
+
+The FW18's dominance was also due in part to the recent personnel changes at rival teams. [[Benetton Formula|Benetton]] (running the B196s of [[Gerhard Berger]] and [[Jean Alesi]] for 1996), which had previously bested Williams in the past two seasons, had lost [[Michael Schumacher]] and several key technical people to [[Scuderia Ferrari|Ferrari]]. However, the Ferrari F310s that Schumacher and [[Eddie Irvine]] had at their disposal were unreliable and it would not be until [[1997 Formula One World Championship|1997]] that they could challenge for the Constructors' title.
+
+The FW18 proved to be extremely successful during the season, as the car won twelve of the sixteen races and won the Constructors' Championship for Williams at the [[1996 Hungarian Grand Prix|Hungarian Grand Prix]] with four rounds to spare. Their eventual winning margin of 105 points over second placed Ferrari was the second largest recorded in history at the time, behind only the [[McLaren MP4/4]] that dominated the [[1988 Formula One World Championship|1988]] season.
+
+Hill and Villeneuve fought a good natured but close intra-team title fight, with Hill winning six of the opening nine races to open up a points cushion, which he successfully defended in the second half of the season after Villeneuve began to mount a title challenge, the foundations of which were built upon a run of seven consecutive mid-season podium finishes.  
+
+The Championship title was eventually decided in the Englishman's favour at the final round in Suzuka after Hill won the [[1996 Japanese Grand Prix|Japanese Grand Prix]] and Villeneuve's car lost its right-rear wheel. This was after Williams team principal, [[Frank Williams (Formula One)|Frank Williams]], took the controversial decision to not re-sign Hill for the 1997 season. Also before the season concluded, designer [[Adrian Newey]] had been placed on "[[gardening leave]]" as he would join McLaren for 1998. The departures of Hill and Newey would signal the beginning of the end of Williams dominance in Formula One, only narrowly winning the Driver's and Constructor's titles in 1997 and failing to win a race in [[1998 Formula One World Championship|1998]]; although they remained competitive up until [[2004 Formula One World Championship|2004]], with Patrick Head at the helm of engineering.
+
+[[Image:Damon Hill Williams FW18 2010 Bahrain.jpg|thumb|left|[[Damon Hill]] demonstrating the FW18 at the [[2010 Bahrain Grand Prix]].]]
+
+==Livery==
+Williams retained their title sponsorship from [[Rothmans International|Rothmans]] for a third season and with it kept the blue and white livery along with the company's racing stripes of gold and red along the bodywork. The cars showcased Rothmans logos, except at the [[1996 European Grand Prix|European]], [[1996 French Grand Prix|French]], [[1996 British Grand Prix|British]] and [[1996 German Grand Prix|German]] Grands Prix; which was replaced by either "Racing" or a barcode with a tricoloured generic rectangle that associated with the brand. In the French Grand Prix, the logo from sponsor Black Tower on the cars nosecone was removed.
+
+==Later uses==
+Hill was re-united with the FW18 14 years after his championship year, as he demonstrated the car at the [[2010 Bahrain Grand Prix]].
+
+{{Listen
+ |filename = Williams-Renault FW18 (1996).ogg
+ |title    = Williams FW18 at Goodwood Festival of Speed 2010
+ |type     = sound
+}}
+
+{{Clear}}
+
+== Other ==
+The car appears in the games ''[[TOCA Race Driver 3]]'', ''[[Formula One Championship Edition]]'' and [[F1 2013 (video game)|''F1 2013'']] as one of the classic cars in those games. In June 2017, it was announced that the car will reappear in [[F1 2017 (video game)|''F1 2017'']] along with the [[Williams FW14|FW14B]]. In July 2018, it was announced that the car will again reappear as one of the returning classic cars in [[F1 2018 (video game)|''F1 2018'']], ''[[F1 2019 (video game)|F1 2019]]'' and ''[[F1 2020 (video game)|F1 2020]]''.
+
+==Complete Formula One results==
+([[:Template:F1 driver results legend 2|key]]) (results in '''bold''' indicate pole position, results in ''italics'' indicate fastest lap) 
+{| class="wikitable" style="text-align:center; font-size:95%"
+! Year
+! Entrant
+! Engine
+! Tyres
+! Drivers
+! 1
+! 2
+! 3
+! 4
+! 5
+! 6
+! 7
+! 8
+! 9
+! 10
+! 11
+! 12
+! 13
+! 14
+! 15
+! 16
+! Points
+! WCC
+|- 
+| rowspan="3"| {{F1|1996}}
+| rowspan="3"| [[WilliamsF1|Rothmans Williams Renault]]
+| rowspan="3"| [[Renault F1|Renault]] [[V10 engine|V10]]
+| rowspan="3"| {{tire|Goodyear}}
+||
+|| [[1996 Australian Grand Prix|AUS]]
+|| [[1996 Brazilian Grand Prix|BRA]]
+|| [[1996 Argentine Grand Prix|ARG]]
+|| [[1996 European Grand Prix|EUR]]
+|| [[1996 San Marino Grand Prix|SMR]]
+|| [[1996 Monaco Grand Prix|MON]]
+|| [[1996 Spanish Grand Prix|ESP]]
+|| [[1996 Canadian Grand Prix|CAN]]
+|| [[1996 French Grand Prix|FRA]]
+|| [[1996 British Grand Prix|GBR]]
+|| [[1996 German Grand Prix|GER]]
+|| [[1996 Hungarian Grand Prix|HUN]]
+|| [[1996 Belgian Grand Prix|BEL]]
+|| [[1996 Italian Grand Prix|ITA]]
+|| [[1996 Portuguese Grand Prix|POR]]
+|| [[1996 Japanese Grand Prix|JPN]]
+|rowspan="3" style="background:#FBFFBF;"|'''175'''
+|rowspan="3" style="background:#FBFFBF;"|'''1st'''
+|-
+| [[Damon Hill]]
+|style="background:#FBFFBF;"| 1
+|style="background:#FBFFBF;"| '''''1'''''
+|style="background:#FBFFBF;"| '''1'''
+|style="background:#DFFFDF;"| '''''4'''''
+|style="background:#FBFFBF;"| ''1''
+|style="background:#EFCFFF;"| Ret
+|style="background:#EFCFFF;"| '''Ret'''
+|style="background:#FBFFBF;"| '''1'''
+|style="background:#FBFFBF;"| 1
+|style="background:#EFCFFF;"| '''Ret'''
+|style="background:#FBFFBF;"| '''''1'''''
+|style="background:#DFDFDF;"| ''2''
+|style="background:#DFFFDF;"| 5
+|style="background:#EFCFFF;"| '''Ret'''
+|style="background:#DFDFDF;"| '''2'''
+|style="background:#FBFFBF;"| 1
+|-
+| [[Jacques Villeneuve]]
+|style="background:#DFDFDF;"| '''''2'''''
+|style="background:#EFCFFF;"| Ret
+|style="background:#DFDFDF;"| 2
+|style="background:#FBFFBF;"| 1
+|style="background:#CFCFFF;"| 11
+|style="background:#EFCFFF;"| Ret
+|style="background:#FFDF9F;"| 3
+|style="background:#DFDFDF;"| ''2''
+|style="background:#DFDFDF;"| ''2''
+|style="background:#FBFFBF;"| ''1''
+|style="background:#FFDF9F;"| 3
+|style="background:#FBFFBF;"| 1
+|style="background:#DFDFDF;"| '''2'''
+|style="background:#CFCFFF;"| 7
+|style="background:#FBFFBF;"| ''1''
+|style="background:#EFCFFF;"| '''''Ret'''''
+|}
+
+==Sponsors==
+
+{| class="wikitable"
+|-
+! Brand
+! Country
+! Placed on
+|-
+|[[Rothmans International|Rothmans]]
+|{{GBR}}
+|Rear wing, fin, sidepods, front wing
+|-
+|[[Marelli Europe|Magnetti Marelli]]
+|{{ITA}}
+|Nose
+|-
+|[[Renault]]
+|{{FRA}}
+|Sides, nose
+|-
+|[[Elf Aquitaine|Elf]]
+|{{FRA}}
+|Sides, nose, mirrors, rear wing end plate
+|-
+|[[Sanyo]]
+|{{JPN}}
+|Front wing, barge board
+|-
+|[[Komatsu Limited|Komatsu]]
+|{{JPN}}
+|Side
+|-
+|[[Black Tower (wine)|Black Tower]]
+|{{GER}}
+|Nose
+|-
+|[[Mirage (models)|Mirage]]
+|{{ITA}}
+|Sidepods
+|-
+|[[Sonax]]
+|{{GER}}
+|Front wing end plate
+|}
+
+==Footnotes==
+{{reflist}}
+
+==External links==
+{{commons category-inline}}
+
+{{s-start}}
+{{s-ach|aw}}
+{{succession box | before = [[Williams FW17]] | title = [[Autosport]]<br />Racing Car Of The Year | after = [[Williams FW19]]| years = 1996}}
+{{s-end}}
+
+{{Williams}}
+{{F1 cars 1996}}
+
+[[Category:Williams Formula One cars]]
+[[Category:1996 Formula One season cars]]
+[[Category:Formula One championship–winning cars]]

@@ -1,0 +1,158 @@
+{{Short description|Formula One racing car}}
+{{Racing car
+| name = Williams FW35
+| image = Pastor Maldonado 2013 Malaysia FP2 2.jpg
+| caption = [[Pastor Maldonado]] driving the FW35 at the {{F1 GP|2013|Malaysian}}
+| image_size = 250px
+| category = [[Formula One]]
+| constructor = [[Williams F1|Williams]]
+| designer = [[Mike Coughlan]] {{smaller|(Technical Director)}}<br>[[Ed Wood (engineer)|Ed Wood]] {{smaller|(Chief Designer)}}<br />Clive Cooper {{smaller|(Head of Design - Composites and Structures)}}<br /> Christopher Brawn {{smaller|(Head of Design - Suspension, Steering, Breaks)}}<br /> Mark Loasby {{smaller|(Head of Design - Systems)}}<br>Richard Ashford {{smaller|(Head of Design - Transmission)}}<br/>[[Jason Somerville (engineer)|Jason Somerville]]  {{smaller|(Head of Aerodynamics)}}
+| predecessor = [[Williams FW34]]
+| successor = [[Williams FW36]]
+| entrants = [[Williams F1|Williams F1 Team]]
+| drivers = 16. {{flagicon|VEN}} [[Pastor Maldonado]]<ref name="Williams 2013">{{cite news|url=http://www.f1fanatic.co.uk/2012/11/28/bottas-williams-race-seat-2013|title=Bottas joins Maldonado at Williams for 2013|first=Keith|last=Collantine|work=F1 Fanatic|publisher=Keith Collantine|access-date=29 November 2012|date=28 November 2012}}</ref><br> 17. {{flagicon|FIN}} [[Valtteri Bottas]]<ref name="Williams 2013"/>
+| technical_ref = <ref>{{cite web|url=http://www.f1technical.net/f1db/cars/1004/williams-fw35|title=Williams FW35 - F1technical.net}}</ref>
+| chassis = Monocoque construction laminated from carbon epoxy and honeycomb surpassing FIA impact and strength requirements
+| front_suspension = Double wishbone, push-rod activated springs and anti-roll bar
+| rear_suspension = Double wishbone, pull-rod activated springs and anti-roll bar
+| length = {{convert|NNNN|mm|in|1|abbr=on}}
+| width = {{convert|NNNN|mm|in|1|abbr=on}}
+| height = {{convert|NNNN|mm|in|1|abbr=on}}
+| track = {{convert|NNNN|mm|in|1|abbr=on}}
+| wheelbase = {{convert|NNNN|mm|in|1|abbr=on}}
+| engine_name = [[Renault RS engine|Renault RS27-2013]]<ref name="Williams Renault">{{cite news|title=Williams to run Renault engines again from 2012|url=http://www.autosport.com/news/report.php/id/92843|first=Matt|last=Beer|work=[[Autosport]]|publisher=[[Haymarket Group|Haymarket Publications]]|date=4 July 2011|access-date=4 July 2011}}</ref>
+| capacity = {{convert|2.4|L|cuin|0|abbr=on}}
+| configuration = [[V8 engine|V8]] (90°).
+| aspiration = [[Naturally aspirated engine|Naturally aspirated]], 18,000 RPM limited with [[Kinetic energy recovery system|KERS]],
+| engine_position = [[Rear mid-engine, rear-wheel-drive layout|mid-mounted]].
+| gearbox_name = [[Williams F1]]
+| gears = seven speed
+| transmission_type = seamless sequential semi-automatic shift plus reverse gear, gear selection electro-hydraulically actuated
+| differential = 
+| power = {{convert|NNN|hp|kW PS|0|abbr=on}}
+| weight = {{convert|642|kg|lb|1|abbr=on}} (with driver)
+| fuel = [[TotalEnergies|Total]] Excellium with ATL Kevlar-reinforced rubber bladder fuel system
+| tyres = [[Pirelli]] P Zero (dry), Cinturato (wet)<ref>{{cite news|title=F1 teams expert enough to avoid early tyre struggles&nbsp;– Ross Brawn|url=http://www.autosport.com/news/report.php/id/104797|first1=Jonathan|last1=Noble|first2=Matt|last2=Beer|work=Autosport.com|publisher=[[Haymarket Group|Haymarket Publications]]|date=11 December 2013|access-date=7 January 2013}}</ref><br/>RAYS forged magnesium wheels
+| debut = [[2013 Australian Grand Prix]]
+| last_event = [[2013 Brazilian Grand Prix]]
+| races = 19
+| wins = 0
+| poles = 0
+| fastest_laps = 0
+| podiums = 0
+}}
+
+The '''Williams FW35'''<ref>{{cite news|title=No 'step nose' on Williams's 2013 car&nbsp;– Bottas|url=http://topcar.co.za/motorsport/f1/no-step-nose-on-williams-2013-car-bottas/|work=TopCar.za|date=9 January 2013|access-date=10 January 2013|url-status=dead|archive-url=https://web.archive.org/web/20130311051640/http://topcar.co.za/motorsport/f1/no-step-nose-on-williams-2013-car-bottas/|archive-date=11 March 2013}}</ref> was a [[Formula One]] [[auto racing|racing car]] designed and built by the [[Williams F1|Williams]] team for use in the [[2013 Formula One season]]. It was driven by [[Pastor Maldonado]] and [[2011 GP3 Series season|2011]] [[GP3 Series]] champion [[Valtteri Bottas]] in his Formula One debut.<ref name="Williams 2013"/>
+
+== Launch, engine and testing ==
+The car was launched on 19 February at the [[Circuit de Catalunya]] in [[Barcelona]], [[Spain]], with the team using an interim version of the [[Williams FW34|FW34]] for the first test in [[Circuito de Jerez|Jerez de la Frontera]].<ref>{{cite news|title=Williams to run 2012 car at first test|url=http://www.f1fanatic.co.uk/2013/01/18/williams-run-2012-car-test/|first=Keith|last=Collantine|work=F1 Fanatic|publisher=Keith Collantine|date=18 January 2012|access-date=29 January 2013}}</ref> This was also the team's last season using a [[Renault F1|Renault]] engine before a new long term deal with [[Mercedes AMG High Performance Powertrains|Mercedes]] was activated for 2014.
+
+==Competition history==
+The FW35 was faced with a difficult debut when the [[Fédération Internationale de l'Automobile]] declared its exhaust system to be illegal the day the car was launched, forcing the team to revise design.<ref>{{cite news|title=Williams and Caterham exhaust designs deemed 'illegal'|url=https://www.bbc.co.uk/sport/formula1/21508634|first=Andrew|last=Benson|work=BBC F1|publisher=[[BBC]]|date=19 February 2013|access-date=17 March 2013}}</ref> Despite this setback, [[Pastor Maldonado]] and [[Valtteri Bottas]] declared themselves to be happy with the development of the car after completing its winter testing programme.<ref>{{cite news|title=Maldonado says FW35 is "the best car I've had"|url=http://www.f1fanatic.co.uk/2013/02/20/maldonado-fw35-car/|first=Keith|last=Collantine|work=F1 Fanatic|publisher=Keith Collantine|date=20 February 2013|access-date=17 March 2013}}</ref>
+[[File:17 Bottas (9186363448).jpg|thumb|left|Bottas at Williams' home race, the {{F1 GP|2013|British}}]]
+However, the scheduled updates that the team introduced for the [[2013 Australian Grand Prix|first race]] in Australia did not work as planned, with Maldonado declaring the car to be "undriveable", and that the team had set themselves back three years,<ref>{{cite news|title=Maldonado: Williams car is undriveable|url=http://www.autosport.com/news/report.php/id/106074/|work=Autosport.com|publisher=[[Haymarket Media Group|Haymarket Publications]]|date=16 March 2013|access-date=17 March 2013}}</ref> though he did acknowledge that his struggles with the car may have been down to a combination of the characteristics of the [[Melbourne Grand Prix Circuit]] and the team's inability to find a proper car setup for the extreme conditions experienced over the race weekend.<ref>{{cite news|title=Maldonado: Williams are "back to three years ago"|url=http://www.f1fanatic.co.uk/2013/03/16/maldonado-williams-years/|first=Keith|last=Collantine|work=F1 Fanatic|publisher=[[Haymarket Media Group|Haymarket Publications]]|date=16 March 2013|access-date=17 March 2013}}</ref> Nevertheless, the team made the decision to revert the FW35 back to its launch specification before the race.<ref>{{cite news|title=Williams set to return to launch spec|url=http://www.autosport.com/news/report.php/id/106085/|work=Autosport.com|publisher=[[Haymarket Media Group|Haymarket Publications]]|date=16 March 2013|access-date=17 March 2013}}</ref>
+
+2013 was a massive disaster for the team, similar to [[2011 FIA Formula One World Championship|2011]]. The team was eliminated in Q1 mostly along with [[Marussia F1|Marussia]] and [[Caterham F1|Caterham]], and failed to score a point until [[2013 Hungarian Grand Prix|Hungary]], when Maldonado finished 10th. Bottas, on the other hand, qualified an impressive third in [[2013 Canadian Grand Prix|Canada]], but could only finish 14th, and he failed to score a point until [[2013 United States Grand Prix|Austin]], when he finished 8th. The team finished 9th in the Constructors’ Championship, with 5 points, their equal-worst season.
+
+==Livery==
+The livery are almost identical to the previous season with a subtle changes. [[PDVSA]] was retained for the third and final year until Maldonado moved to [[Renault in Formula One|Lotus]] the following season. As Bottas joined the team, he brought the Finnish welding equipment company [[Kemppi]].
+
+At the [[2013 German Grand Prix|German Grand Prix]], Williams celebrated their 600th Grand Prix entries; the logo was present on the sidepods.
+{{clear}}
+
+==Complete Formula One results==
+([[:Template:F1 driver results legend 2|key]]) (results in '''bold''' indicate pole position; results in ''italics'' indicate fastest lap)
+{| class="wikitable" style="text-align:center; font-size:95%"
+|-
+! rowspan="2" | Year
+! rowspan="2" | Entrant
+! rowspan="2" | Engine
+! rowspan="2" | Tyres
+! rowspan="2" | Drivers
+! colspan="19" | Grands Prix
+! rowspan="2" | Points
+! rowspan="2" | {{Tooltip|WCC|World Constructors' Championship position}}
+|-
+! [[2013 Australian Grand Prix|AUS]]
+! [[2013 Malaysian Grand Prix|MAL]]
+! [[2013 Chinese Grand Prix|CHN]]
+! [[2013 Bahrain Grand Prix|BHR]]
+! [[2013 Spanish Grand Prix|ESP]]
+! [[2013 Monaco Grand Prix|MON]]
+! [[2013 Canadian Grand Prix|CAN]]
+! [[2013 British Grand Prix|GBR]]
+! [[2013 German Grand Prix|GER]]
+! [[2013 Hungarian Grand Prix|HUN]]
+! [[2013 Belgian Grand Prix|BEL]]
+! [[2013 Italian Grand Prix|ITA]]
+! [[2013 Singapore Grand Prix|SIN]]
+! [[2013 Korean Grand Prix|KOR]]
+! [[2013 Japanese Grand Prix|JPN]]
+! [[2013 Indian Grand Prix|IND]]
+! [[2013 Abu Dhabi Grand Prix|ABU]]
+! [[2013 United States Grand Prix|USA]]
+! [[2013 Brazilian Grand Prix|BRA]]
+|-
+! rowspan=2 | {{F1|2013}}
+| rowspan=2 | [[Williams F1|Williams F1 Team]]
+| rowspan=2 | [[Renault Sport F1|Renault]] RS27-2013
+| rowspan=2 | {{tire|Pirelli}}
+| align="center" | [[Pastor Maldonado]]
+| style="background:#efcfff;" | Ret
+| style="background:#efcfff;" | Ret
+| style="background:#cfcfff;" | 14
+| style="background:#cfcfff;" | 11 
+| style="background:#cfcfff;" | 14  
+| style="background:#efcfff;" | Ret
+| style="background:#cfcfff;" | 16
+| style="background:#cfcfff;" | 11 
+| style="background:#cfcfff;" | 15
+| style="background:#dfffdf;" | 10
+| style="background:#cfcfff;" | 17
+| style="background:#cfcfff;" | 14 
+| style="background:#cfcfff;" | 11
+| style="background:#cfcfff;" | 13
+| style="background:#cfcfff;" | 16
+| style="background:#cfcfff;" | 12
+| style="background:#cfcfff;" | 11
+| style="background:#cfcfff;" | 17 
+| style="background:#cfcfff;" | 16
+| rowspan="2" | '''5'''
+| rowspan="2" | '''9th'''
+|-
+| align="center" | [[Valtteri Bottas]]
+| style="background:#CFCFFF;" | 14
+| style="background:#cfcfff;" | 11
+| style="background:#cfcfff;" | 13
+| style="background:#cfcfff;" | 14
+| style="background:#cfcfff;" | 16
+| style="background:#cfcfff;" | 12
+| style="background:#cfcfff;" | 14
+| style="background:#cfcfff;" | 12 
+| style="background:#cfcfff;" | 16
+| style="background:#efcfff;" | Ret
+| style="background:#cfcfff;" | 15
+| style="background:#cfcfff;" | 15
+| style="background:#cfcfff;" | 13
+| style="background:#cfcfff;" | 12
+| style="background:#cfcfff;" | 17
+| style="background:#cfcfff;" | 16
+| style="background:#cfcfff;" | 15
+| style="background:#dfffdf;" | 8
+| style="background:#efcfff;" | Ret
+|-
+! colspan="27" |Sources:<ref>{{cite web|title=All championship race entries, in a Williams FW35|url=https://www.chicanef1.com/query.pl?exact=on&carmodel=Williams+FW35&nc=0&sh_year=on&sh_gp=on&sh_carno=on&sh_driver=on&sh_entrant=on&sh_team=on&sh_car=on&sh_eng=on&sh_tyres=on&sh_qualpos=on&sh_gridpos=on&sh_racepos=on&sh_flappos=on&sh_dpts=on&sh_cpts=on&action=Display|publisher=ChicaneF1|accessdate=18 September 2021}}<br>{{cite web|title=Williams FW35|url=https://www.statsf1.com/en/williams-fw35.aspx|publisher=StatsF1|accessdate=18 September 2021}}<br>{{cite web|title=Classifications|url=http://www.fia.com/championship/fia-formula-1-world-championship/2013/classifications|publisher=Fédération Internationale de l'Automobile|access-date=19 September 2019|archive-url=https://web.archive.org/web/20131220223644/http://www.fia.com/championship/fia-formula-1-world-championship/2013/classifications|archive-date=20 December 2013|url-status=dead}}</ref>
+|}
+
+==References==
+{{reflist}}
+
+==External links==
+{{commons category}}
+* [http://www.williamsf1.com/portal#race-team The official Williams F1 website] {{Webarchive|url=https://web.archive.org/web/20120909014231/http://www.williamsf1.com/portal#race-team |date=2012-09-09 }}
+
+{{F1 cars 2013}}
+{{Williams}}
+
+{{DEFAULTSORT:Williams FW35}}
+[[Category:Williams Formula One cars]]
