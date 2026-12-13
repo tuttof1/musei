@@ -1,0 +1,24 @@
+{
+ "nota": "Abbinamento macchina -> gioco. Si cambia solo qui (poi si rimonta la pagina). Indirizzi relativi alla pagina della sala giochi.",
+ "base": "https://tuttof1.github.io/archivio/gioca/",
+ "macchine": {
+  "C01": {"gioco": "semaforo", "titolo": "Semaforo di partenza", "url": "semaforo.html", "insegna": "SEMAFORO"},
+  "C02": {"gioco": "pannello_luci", "titolo": "Il pannello delle luci", "url": "giochi/pannello_luci.html", "insegna": "PANNELLO LUCI"},
+  "C03": {"gioco": "casco_nascosto", "titolo": "Il casco nascosto", "url": "giochi/casco_nascosto.html", "insegna": "CASCO NASCOSTO"},
+  "C04": {"gioco": "che_pista", "titolo": "Che pista è?", "url": "giochi/che_pista.html", "insegna": "CHE PISTA È?"},
+  "C05": {"gioco": "pilota_misterioso", "titolo": "Il pilota misterioso", "url": "giochi/pilota_misterioso.html", "insegna": "PILOTA MISTERIOSO"},
+  "C06": {"gioco": "di_piu_di_meno", "titolo": "Di più o di meno?", "url": "giochi/di_piu_di_meno.html", "insegna": "DI PIÙ O DI MENO"},
+  "C07": {"gioco": "strada_campione", "titolo": "La strada del campione", "url": "giochi/strada_campione.html", "insegna": "STRADA DEL CAMPIONE"},
+  "C08": {"gioco": "quiz_campioni", "titolo": "I quiz dei campioni", "url": "index.html", "insegna": "QUIZ DEI CAMPIONI"},
+  "C09": {"gioco": "quiz_generali", "titolo": "Quiz generali", "url": "index.html", "insegna": "QUIZ F1"},
+  "C10": {"gioco": "replay", "titolo": "Replay di «Fai un giro»", "url": null, "insegna": "REPLAY", "stato": "Presto: qui rivedrai i replay salvati di «Fai un giro»."},
+  "C11": {"gioco": "prossimamente", "titolo": "Prossimamente", "url": null, "insegna": "PROSSIMAMENTE", "stato": "Un gioco nuovo arriverà qui."},
+  "C12": {"gioco": "prossimamente", "titolo": "Prossimamente", "url": null, "insegna": "PROSSIMAMENTE", "stato": "Un gioco nuovo arriverà qui."},
+  "S01": {"gioco": "fai_un_giro", "titolo": "Fai un giro", "url": null, "insegna": "FAI UN GIRO", "stato": "In arrivo: il gioco di guida a Imola è in preparazione."},
+  "S02": {"gioco": "fai_un_giro", "titolo": "Fai un giro", "url": null, "insegna": "FAI UN GIRO", "stato": "In arrivo: il gioco di guida a Imola è in preparazione."},
+  "S03": {"gioco": "fai_un_giro", "titolo": "Fai un giro", "url": null, "insegna": "FAI UN GIRO", "stato": "In arrivo: il gioco di guida a Imola è in preparazione."},
+  "S04": {"gioco": "fai_un_giro", "titolo": "Fai un giro", "url": null, "insegna": "FAI UN GIRO", "stato": "In arrivo: il gioco di guida a Imola è in preparazione."},
+  "F01": {"gioco": "flipper", "titolo": "Flipper «Gran Premio»", "url": null, "insegna": "", "stato": "Flipper da guardare: per ora non si gioca."},
+  "F02": {"gioco": "flipper", "titolo": "Flipper «Pit Stop»", "url": null, "insegna": "", "stato": "Flipper da guardare: per ora non si gioca."}
+ }
+}
