@@ -1,0 +1,22 @@
+#testata{background:linear-gradient(rgba(248,246,238,.92),rgba(248,246,238,0))}
+body.buio #testata{background:linear-gradient(rgba(20,8,10,.75),rgba(20,8,10,0))}
+body.buio #testata .marchio,body.buio #testata .titolo{color:#f3ead6}
+.tondo.attivo{background:var(--rosso);border-color:var(--rosso);color:#fff}
+#btnHD b{font-family:"Barlow Condensed";font-weight:700;font-size:15px;letter-spacing:.04em}
+#btnVista{left:50%;transform:translateX(-50%);bottom:calc(34px + var(--sa-b));background:var(--inchiostro);color:#fff;border-color:var(--inchiostro)}
+#btnChiudiVista{left:calc(12px + var(--sa-l));top:calc(64px + var(--sa-t));background:var(--inchiostro);color:#fff;border-color:var(--inchiostro)}
+#btnTorna{left:calc(12px + var(--sa-l));top:calc(64px + var(--sa-t));background:var(--inchiostro);color:#fff;border-color:var(--inchiostro)}
+#comandiSala{position:fixed;right:calc(14px + var(--sa-r));bottom:calc(30px + var(--sa-b));display:flex;flex-direction:column;gap:10px;align-items:flex-end;z-index:8}
+#comandiSala .pillola{position:static}
+#btnPlay{background:#7a0f2e;color:#fff;border-color:#7a0f2e}
+#schermoVideo{position:fixed;inset:0;background:#000;z-index:20;display:flex;align-items:center;justify-content:center}
+#schermoVideo video{width:100%;height:100%;object-fit:contain;background:#000}
+#btnSalta{right:calc(18px + var(--sa-r));bottom:calc(26px + var(--sa-b));background:rgba(255,255,255,.92)}
+#finestra{position:fixed;inset:0;background:rgba(20,10,12,.55);display:none;align-items:center;justify-content:center;z-index:25;padding:16px}
+#finestra.vis{display:flex}
+#finestra .f{background:var(--carta);border-radius:16px;max-width:560px;max-height:80vh;overflow:auto;padding:18px 20px;font-size:14px;line-height:1.45;box-shadow:0 10px 40px rgba(0,0,0,.3)}
+#finestra h3{font-family:"Barlow Condensed";font-weight:700;font-size:22px;margin:0 0 8px;letter-spacing:.03em}
+#finestra h4{font-family:"Barlow Condensed";font-weight:600;font-size:16px;margin:14px 0 4px;color:#7a0f2e;letter-spacing:.04em;text-transform:uppercase}
+#finestra ul{margin:0;padding-left:18px}#finestra li{margin:3px 0}
+#finestra .chiudi{margin-top:14px;font-family:"Barlow Condensed";font-weight:600;font-size:16px;background:var(--inchiostro);color:#fff;border:0;border-radius:999px;padding:8px 22px;cursor:pointer}
+@media (max-width:640px){#btnVista{bottom:calc(158px + var(--sa-b))}}

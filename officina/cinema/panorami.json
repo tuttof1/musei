@@ -1,0 +1,3 @@
+[{"id": "foyer_centro", "stanza": "foyer", "stato": "foyer", "x": 0, "y": 1.62, "z": 6.6, "yaw": 0, "nome": "Il foyer"},
+ {"id": "sala_fila", "stanza": "sala", "stato": "sala_accesa", "x": 0.0, "y": 2.32, "z": 18.68, "yaw": 0, "nome": "La sala dalla poltrona"},
+ {"id": "sala_palco", "stanza": "sala", "stato": "sala_accesa", "x": 0, "y": 2.52, "z": 24.4, "yaw": 3.14159, "nome": "La sala dal palco"}]

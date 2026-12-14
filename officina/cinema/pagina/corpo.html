@@ -1,0 +1,21 @@
+<canvas id="scena"></canvas>
+<div id="testata"><span class="marchio">TUTTO F1</span><span class="titolo" id="titolo">Cinema · Foyer</span><span class="spazio"></span>
+  <button class="tondo" id="btnFoto" aria-label="Scatta una foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></button><button class="tondo" id="btnHD" aria-label="Qualità alta"><b>HD</b></button><button class="tondo" id="btnCrediti" aria-label="Crediti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v6"/><circle cx="12" cy="7.6" r=".6" fill="currentColor"/></svg></button>
+</div>
+<div id="piccola"></div>
+<div id="sugg"></div>
+<button class="pillola" id="btnVista" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>Vista HD</button>
+<button class="pillola" id="btnChiudiVista" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>Chiudi vista HD</button>
+<div id="comandiSala" hidden>
+  <button class="pillola" id="btnPlay"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 5v14l12-7z"/></svg><span id="playT">Proietta</span></button>
+  <button class="pillola" id="btnLuci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><span id="luciT">Luci</span></button>
+  <button class="pillola" id="btnAlzati"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4.5" r="2"/><path d="M12 7v7M8 22l4-8 4 8M7 11h10"/></svg><span id="alzatiT">Alzati</span></button>
+</div>
+<button class="pillola" id="btnTorna" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg><span id="tornaT">Torna al foyer</span></button>
+<div id="joy" hidden><svg class="segni" viewBox="0 0 120 120" fill="currentColor"><path d="M60 9l7 9H53zM60 111l-7-9h14zM9 60l9-7v14zM111 60l-9 7V53z"/></svg><div id="pomello"></div></div>
+<button id="etichetta"><span class="e"><span class="n" id="eNome"></span><span class="t" id="eAzione">Tocca</span></span></button>
+<div id="schermoVideo" hidden><video id="vidCorr" playsinline preload="auto"></video><button class="pillola" id="btnSalta">Salta<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 5l7 7-7 7M13 5l7 7-7 7"/></svg></button></div>
+<div id="finestra"><div class="f" id="finestraCorpo"></div></div>
+<div id="carica"><div class="m">CINEMA</div><div class="righe"><i style="background:#7a0f2e"></i><i style="background:#b22222"></i><i style="background:#d4af37"></i></div><div class="s">Tutto F1 · il parco della Formula 1</div><div class="bar"><i id="barraCarica"></i></div><div id="caricaTesto">Preparazione…</div><div id="chiave" hidden><p>Il cinema usa la stessa password dell'archivio <b>Tutto F1</b>. Se su questo telefono hai già aperto l'archivio con il QR del libro, entri da solo.</p><input type="password" id="chiaveIn" autocomplete="current-password" placeholder="Password dell'archivio"><button id="chiaveOk">Entra</button><div id="chiaveErr"></div></div></div>
+<div id="errore"></div>
+<video id="vidFilm" playsinline preload="auto" crossorigin="anonymous" hidden></video>
