@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#f8f6ee">
+<title>Museo Alfa Romeo · esterno · Tutto F1</title>
+<style>
+html,body{margin:0;height:100%;background:#f8f6ee;font-family:Barlow,system-ui,sans-serif;overflow:hidden}
+canvas{display:block;touch-action:none}
+#barra{position:fixed;left:0;right:0;top:0;padding:calc(10px + env(safe-area-inset-top)) 14px 10px;background:rgba(248,246,238,.92);border-bottom:2px solid #9e1b20;font:700 20px "Barlow Condensed",sans-serif;letter-spacing:.04em;color:#1b1b1b}
+#barra small{display:block;font:500 13px Barlow,sans-serif;letter-spacing:0;color:#5b5850}
+#tasti{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom));display:flex;gap:8px}
+#tasti button{font:600 16px "Barlow Condensed",sans-serif;letter-spacing:.05em;padding:10px 16px;border-radius:22px;border:1px solid #1b1b1b;background:#fff;color:#1b1b1b}
+#tasti button.on{background:#1b1b1b;color:#fff}
+#msg{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;color:#5b5850;font-size:17px}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head><body>
+<div id="barra">MUSEO ALFA ROMEO · ESTERNO<small>La facciata per la piazza. Trascina per girare, pizzica per avvicinarti.</small></div>
+<div id="msg">Carico la facciata…</div>
+<div id="tasti"><button id="giorno" class="on">GIORNO</button><button id="sera">SERA</button></div>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+// ---- chiave dell'archivio (la password non è scritta da nessuna parte: si usa quella del QR del libro)
+const SALE_ARCHIVIO = 'cbd1226a5660d77224790cfa7681e40a';
+let CHIAVE = null;
+async function chiaveDa(h) { const d = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('tuttof1-musei:' + h)); return crypto.subtle.importKey('raw', d, 'AES-GCM', false, ['decrypt']); }
+const decifra = buf => crypto.subtle.decrypt({ name: 'AES-GCM', iv: new Uint8Array(buf, 0, 12) }, CHIAVE, new Uint8Array(buf, 12));
+const scarica = async u => { const r = await fetch(u); if (!r.ok) throw new Error(u + ' ' + r.status); return r.arrayBuffer(); };
+async function pbkdf2(pw, it, hash) { const k = await crypto.subtle.importKey('raw', new TextEncoder().encode(pw), 'PBKDF2', false, ['deriveBits']); const b = await crypto.subtle.deriveBits({ name: 'PBKDF2', hash, iterations: it, salt: new TextEncoder().encode(SALE_ARCHIVIO) }, k, 256); return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join(''); }
+async function hashArchivio(pw) { let h = await pbkdf2(pw, 1000, 'SHA-1'); h = await pbkdf2(h, 14000, 'SHA-256'); return pbkdf2(h, 585000, 'SHA-256'); }
+async function prova(h) { try { CHIAVE = await chiaveDa(h); return new TextDecoder().decode(await decifra(await scarica('./verifica.cif'))) === 'tuttof1-musei'; } catch (e) { CHIAVE = null; return false; } }
+async function sblocca() {
+  const m = location.hash.match(/staticrypt_pwd=([0-9a-f]{64})/); let h = m ? m[1] : null;
+  if (!h) try { h = localStorage.getItem('staticrypt_passphrase'); } catch (e) { }
+  if (h && await prova(h)) { try { localStorage.setItem('staticrypt_passphrase', h); } catch (e) { } return; }
+  const v = document.createElement('div'); v.style.cssText = 'position:fixed;inset:0;z-index:9;background:#f8f6ee;display:flex;align-items:center;justify-content:center;padding:24px';
+  v.innerHTML = '<form style="max-width:340px;width:100%;text-align:center"><div style="font:700 26px Barlow Condensed,sans-serif">ARCHIVIO TUTTO F1</div><p style="color:#5b5850">Scrivi la password dell\'archivio (quella del codice QR del libro).</p><input type="password" style="width:100%;box-sizing:border-box;font-size:18px;padding:12px;border:1px solid #bbb;border-radius:10px"><button style="margin-top:12px;width:100%;font:600 18px Barlow Condensed,sans-serif;padding:12px;border:0;border-radius:10px;background:#1b1b1b;color:#fff">ENTRA</button><p class="m" style="color:#b3121a;min-height:1.2em"></p></form>';
+  document.body.appendChild(v);
+  await new Promise(fine => { v.querySelector('form').onsubmit = async e => { e.preventDefault(); const mm = v.querySelector('.m'); mm.textContent = 'Controllo…'; const hh = await hashArchivio(v.querySelector('input').value); if (await prova(hh)) { try { localStorage.setItem('staticrypt_passphrase', hh); } catch (e2) { } v.remove(); fine(); } else mm.textContent = 'Password sbagliata, riprova.'; }; });
+}
+await sblocca();
+// ---- scena
+const r = new THREE.WebGLRenderer({ antialias: true }); r.setPixelRatio(Math.min(devicePixelRatio, 2)); r.setSize(innerWidth, innerHeight);
+r.toneMapping = THREE.ACESFilmicToneMapping; r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap; document.body.prepend(r.domElement);
+const s = new THREE.Scene(); const pm = new THREE.PMREMGenerator(r); s.environment = pm.fromScene(new RoomEnvironment(), 0.04).texture;
+const cam = new THREE.PerspectiveCamera(45, innerWidth / innerHeight, 0.1, 600); cam.position.set(-20, 6, 32);
+const ctl = new OrbitControls(cam, r.domElement); ctl.target.set(0, 4, 0); ctl.maxPolarAngle = 1.5; ctl.minDistance = 6; ctl.maxDistance = 90; ctl.enableDamping = true;
+const emi = 0x1;
+const hemi = new THREE.HemisphereLight(0xcfe3ff, 0x6a7a4a, 1.1); s.add(hemi);
+const sole = new THREE.DirectionalLight(0xfff1dc, 2.6); sole.position.set(-25, 40, 35); sole.castShadow = true; sole.shadow.mapSize.set(2048, 2048);
+Object.assign(sole.shadow.camera, { left: -30, right: 30, top: 30, bottom: -30, near: 1, far: 120 }); sole.shadow.bias = -0.0004; s.add(sole);
+const prato = new THREE.Mesh(new THREE.PlaneGeometry(300, 300), new THREE.MeshStandardMaterial({ color: 0x4f8a3a, roughness: 1 })); prato.rotation.x = -Math.PI / 2; prato.position.y = -0.01; prato.receiveShadow = true; s.add(prato);
+const strada = new THREE.Mesh(new THREE.PlaneGeometry(300, 7), new THREE.MeshStandardMaterial({ color: 0x3a3b3d, roughness: 0.9 })); strada.rotation.x = -Math.PI / 2; strada.position.set(0, 0, 15); strada.receiveShadow = true; s.add(strada);
+const luciSera = [];
+for (const x of [-16.3, 16.3]) { const l = new THREE.PointLight(0xffc27a, 30, 14, 2); l.position.set(x, 4.3, 2.2); luciSera.push(l); }
+{ const l = new THREE.PointLight(0xffd29a, 25, 10, 2); l.position.set(0, 4.3, 0.8); luciSera.push(l); }
+let modello = null;
+const L = new GLTFLoader(); L.setMeshoptDecoder(MeshoptDecoder);
+const buf = await decifra(await scarica('./facciata.cif'));
+L.parse(buf, './', g => { modello = g.scene; modello.traverse(o => { if (o.isMesh) { o.castShadow = !o.material.transparent; o.receiveShadow = true; } }); s.add(modello); document.getElementById('msg').remove(); imposta(false); }, e => { document.getElementById('msg').textContent = 'Errore: ' + e; });
+function imposta(sera) {
+  document.getElementById('giorno').classList.toggle('on', !sera); document.getElementById('sera').classList.toggle('on', sera);
+  s.background = new THREE.Color(sera ? 0x15224a : 0x9cc6ee); s.environmentIntensity = sera ? 0.12 : 0.55;
+  hemi.intensity = sera ? 0.35 : 1.1; sole.intensity = sera ? 0.25 : 2.6; r.toneMappingExposure = sera ? 0.9 : 1.0;
+  prato.material.color.set(sera ? 0x2a4a22 : 0x4f8a3a);
+  for (const l of luciSera) { if (sera) s.add(l); else s.remove(l); }
+  if (modello) modello.traverse(o => { if (o.isMesh && o.material.emissive) { if (o.material.emissiveMap) o.material.emissiveIntensity = sera ? 2.2 : 0.35; if (o.material.name === 'luce') o.material.emissiveIntensity = sera ? 3 : 1; } });
+}
+document.getElementById('giorno').onclick = () => imposta(false); document.getElementById('sera').onclick = () => imposta(true);
+addEventListener('resize', () => { r.setSize(innerWidth, innerHeight); cam.aspect = innerWidth / innerHeight; cam.updateProjectionMatrix(); });
+r.setAnimationLoop(() => { ctl.update(); r.render(s, cam); });
+</script></body></html>

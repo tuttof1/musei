@@ -7,7 +7,12 @@
 const PI = Math.PI;
 const ROSSO_A = '#9e1b20', ROSSO_AS = '#6e1014', OTTONE_A = '#b8924a', CREMA_A = '#f1e6cf';
 const MOD = {
-  // modelli 3D (si attivano quando il file c'è): [pagina, autore, nota, licenza, nome]
+  // modelli 3D: [pagina, autore, nota, licenza, nome]. Origine dubbia: solo per il museo, mai nel gioco (regola di Luca del 12/12/2026)
+  a177: ['https://fongugp4.blogspot.com/p/f1-pre-1980s.html', 'Kerleyf1 (base di btone, vetture aggiunte da Kanino)', 'stagione «F1 1979» v2.0 per Grand Prix 4', 'uso privato', 'Alfa Romeo 177'],
+  a179: ['https://fongugp4.blogspot.com/p/f1-pre-1980s.html', 'Kerleyf1 (base di btone, vetture aggiunte da Kanino)', 'stagione «F1 1979» v2.0 per Grand Prix 4', 'uso privato', 'Alfa Romeo 179'],
+  a182: ['https://www.assettoworld.com', 'autore indicato nel mod (non verificato)', 'mod per Assetto Corsa «F1 1982 Alfa Romeo 182» scaricato da assettoworld.com', 'uso privato', 'Alfa Romeo 182'],
+  a183t: ['https://www.assettoworld.com', 'autore indicato nel mod (non verificato)', 'mod per Assetto Corsa «Alfa Romeo 183T» scaricato da assettoworld.com', 'uso privato', 'Alfa Romeo 183T'],
+  a184t: ['https://www.assettoworld.com', 'autore indicato nel mod (non verificato)', 'mod per Assetto Corsa «Alfa Romeo 184T» scaricato da assettoworld.com', 'uso privato', 'Alfa Romeo 184T']
 };
 const FOTO_CREDITI = [
   ['L\'Alfa Romeo 158 del 1950', 'David Merrett, Wikimedia Commons, CC BY 4.0'],
@@ -48,23 +53,23 @@ const COLLEZIONE = [
     '<p class="nota">L\'ultima evoluzione dell\'Alfetta. Con la 158 fa 10 vittorie in 13 Gran Premi del mondiale; a fine 1951 l\'Alfa Romeo si ritira.</p>' + fonte('Alfa Romeo 158/159 Alfetta', '1951'),
     '159', 'Fangio campione 1951', ['7 Gran Premi, 4 vittorie', 'L\'ultima Alfetta'], ROSSO_A), { campione: 'CAMPIONE 1951' }) },
   // ================= LATO NORD: la squadra ufficiale 1979-1985
-  { posto: 'N0', glb: null, scheda: pann('Alfa Romeo 177 · 1979', 'Il ritorno della squadra', ['Bruno Giacomelli', 'Vittorio Brambilla', '1979'], 'Alfa Romeo 177 · 1979',
+  { posto: 'N0', glb: 'a177', metal: 0.35, scheda: pann('Alfa Romeo 177 · 1979', 'Il ritorno della squadra', ['Bruno Giacomelli', 'Vittorio Brambilla', '1979'], 'Alfa Romeo 177 · 1979',
     dl([['Progetto', 'Carlo Chiti e Robert Choulet'], ['Motore', 'Alfa Romeo 115-12, 12 cilindri contrapposti, 3 litri'], ['Debutto', 'GP del Belgio 1979, con Bruno Giacomelli'], ['In gara', '3 Gran Premi, nessun punto']]) +
     '<p class="nota">Con la 177 l\'Alfa Romeo torna nel mondiale come squadra, ventotto anni dopo l\'Alfetta.</p>' + fonte('Alfa Romeo 177'),
     '177', 'Il ritorno dopo 28 anni', ['3 Gran Premi nel 1979', 'Progetto di Carlo Chiti'], ROSSO_A) },
-  { posto: 'N1', glb: null, scheda: pann('Alfa Romeo 179 · 1979-1982', 'Una pole e un podio', ['Bruno Giacomelli', '63 Gran Premi', '1979-1982'], 'Alfa Romeo 179 · 1979-1982',
+  { posto: 'N1', glb: 'a179', metal: 0.35, scheda: pann('Alfa Romeo 179 · 1979-1982', 'Una pole e un podio', ['Bruno Giacomelli', '63 Gran Premi', '1979-1982'], 'Alfa Romeo 179 · 1979-1982',
     dl([['Progetto', 'Carlo Chiti e Robert Choulet'], ['Motore', 'Alfa Romeo 1260, V12 a 60°, 3 litri'], ['In gara', '63 Gran Premi (versioni 179, 179B, 179C, 179D), 1 pole'], ['Pole', 'Bruno Giacomelli, GP degli Stati Uniti 1980'], ['Podio', 'Giacomelli 3° al GP di Caesars Palace 1981'], ['Piloti', 'Giacomelli, Brambilla, Depailler, de Cesaris, Andretti']]) +
     fonte('Alfa Romeo 179', '1980-1981'),
     '179', 'Giacomelli in pole nel 1980', ['63 Gran Premi', '3° a Las Vegas nel 1981'], ROSSO_A) },
-  { posto: 'N2', glb: null, scheda: pann('Alfa Romeo 182 · 1982', 'Telaio in fibra di carbonio', ['Andrea de Cesaris', 'Bruno Giacomelli', '1982'], 'Alfa Romeo 182 · 1982',
+  { posto: 'N2', glb: 'a182', metal: 0.35, scheda: pann('Alfa Romeo 182 · 1982', 'Telaio in fibra di carbonio', ['Andrea de Cesaris', 'Bruno Giacomelli', '1982'], 'Alfa Romeo 182 · 1982',
     dl([['Progetto', 'Gérard Ducarouge (direttore tecnico) e Mario Tollentino'], ['Telaio', 'monoscocca in fibra di carbonio'], ['Motore', 'Alfa Romeo 1260, V12 a 60°, 3 litri'], ['In gara', '15 Gran Premi, 1 pole'], ['Pole', 'Andrea de Cesaris, GP degli Stati Uniti Ovest 1982'], ['Podio', 'de Cesaris 3° a Monaco 1982']]) +
     fonte('Alfa Romeo 182', '1982'),
     '182', 'De Cesaris in pole a Long Beach', ['15 Gran Premi', '3° a Monaco nel 1982'], ROSSO_A) },
-  { posto: 'N3', glb: null, scheda: pann('Alfa Romeo 183T · 1983', 'Il primo turbo Alfa Romeo', ['Andrea de Cesaris', 'Mauro Baldi', '1983'], 'Alfa Romeo 183T · 1983',
+  { posto: 'N3', glb: 'a183t', metal: 0.35, scheda: pann('Alfa Romeo 183T · 1983', 'Il primo turbo Alfa Romeo', ['Andrea de Cesaris', 'Mauro Baldi', '1983'], 'Alfa Romeo 183T · 1983',
     dl([['Progetto', 'Gérard Ducarouge e Mario Tollentino'], ['Motore', 'Alfa Romeo 890T, V8 turbo, 1,5 litri'], ['In gara', '15 Gran Premi, 1 giro più veloce'], ['Migliori risultati', 'de Cesaris 2° in Germania e in Sudafrica'], ['Punti della squadra', '18 nel 1983']]) +
     fonte('Alfa Romeo 183T', '1983'),
     '183T', 'Due secondi posti nel 1983', ['de Cesaris 2° in Germania', 'e in Sudafrica'], ROSSO_A) },
-  { posto: 'N4', glb: null, scheda: pann('Alfa Romeo 184T · 1984-1985', 'Patrese sul podio a Monza', ['Riccardo Patrese', 'Eddie Cheever', '1984-1985'], 'Alfa Romeo 184T · 1984',
+  { posto: 'N4', glb: 'a184t', metal: 0.35, scheda: pann('Alfa Romeo 184T · 1984-1985', 'Patrese sul podio a Monza', ['Riccardo Patrese', 'Eddie Cheever', '1984-1985'], 'Alfa Romeo 184T · 1984',
     dl([['Progetto', 'Luigi Marmiroli (direttore tecnico) e Mario Tollentino'], ['Motore', 'Alfa Romeo 890T, V8 turbo, 1,5 litri'], ['In gara', '25 Gran Premi (con la 184TB del 1985), 1 podio'], ['Podio', 'Riccardo Patrese 3° al GP d\'Italia 1984']]) +
     fonte('Alfa Romeo 184T', '1984'),
     '184T', 'Patrese 3° a Monza 1984', ['25 Gran Premi', 'Livrea Benetton'], ROSSO_A) },

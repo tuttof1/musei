@@ -3,7 +3,7 @@
 Facciata del Museo Alfa Romeo dalla tavola 1 di Luca (19/12/2026): 30 m di larghezza, corpo centrale alto 9,8 m, ali alte 7,75 m, crema e rosso Alfa, portale rosso al centro, scritta «MUSEO ALFA ROMEO» in rilievo e logo Alfa Romeo del 1950 sopra la porta. Ci sono due vetrine illuminate con le foto d'epoca, siepi basse davanti (la regola della piazza), faretti a terra e due lampioni.
 
 ## File
-- `facciata.cif`: il modello 3D (.glb cifrato), circa 0,4 MB, compressione meshopt e trame webp. **Va caricato con `MeshoptDecoder`.**
+- `facciata.cif`: il modello 3D (.glb cifrato), circa 1,6 MB (con le due vetture), compressione meshopt e trame webp. **Va caricato con `MeshoptDecoder`.**
 - `verifica.cif`: serve per controllare la chiave. Decifrato contiene `tuttof1-musei`.
 - `index.html`: pagina di prova che fa vedere la facciata da sola (giorno e sera). Si sblocca con la chiave dell'archivio.
 - `foto_giorno.cif`, `foto_sera.cif`: le 2 foto di prova (jpg cifrati).
@@ -31,9 +31,10 @@ Facciata del Museo Alfa Romeo dalla tavola 1 di Luca (19/12/2026): 30 m di largh
 - `insegna`: pannello della scritta, leggermente retroilluminato. `luce`: globi dei lampioni e faretti (emissivi).
 - `unlit_vetrine`: l'interno delle vetrine e dell'atrio dietro la porta (KHR_materials_unlit). Sono accesi anche di giorno.
 - `vetro`: trasparente (alpha blend). `rosso`, `lettere`, `ottone`, `infissi`, `crema`, `pietra_scura`, `siepe`, `tetto`, `pavimento`, `logo`.
-- In questa v1 le pedane delle vetrine sono vuote: le vetture arrivano nella v2 (cartella alfaromeo-esterno-v2).
+- Nelle vetrine: a sinistra l'Alfa Romeo 179, a destra la 182 (modelli dei musei alleggeriti: trame 512 px, metà dei triangoli).
 
 ## Fonti
+- Vetture: 179 dalla stagione «F1 1979» v2.0 per Grand Prix 4 (Kerleyf1, base di btone, vetture di Kanino); 182 da un mod per Assetto Corsa di assettoworld.com (autore da verificare). Origine dubbia: solo per i musei, mai nel gioco.
 - Trame: Poly Haven, `beige_wall_001` e `rectangular_paving` (CC0).
 - Carattere della scritta: Cinzel (SIL Open Font License).
 - Logo 1950: ritagliato dall'immagine dei loghi storici fornita da Luca.

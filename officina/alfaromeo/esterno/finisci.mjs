@@ -3,14 +3,14 @@
 // Uso: node finisci.mjs in.glb out.glb [auto.json]
 import { NodeIO } from '@gltf-transform/core';
 import { ALL_EXTENSIONS, KHRMaterialsUnlit, EXTMeshoptCompression } from '@gltf-transform/extensions';
-import { dedup, prune, weld, textureCompress, meshopt, resample, join, flatten, simplify } from '@gltf-transform/functions';
-import { MeshoptEncoder, MeshoptSimplifier } from 'meshoptimizer';
+import { dedup, prune, weld, textureCompress, meshopt, resample, join, flatten, simplify, unpartition } from '@gltf-transform/functions';
+import { MeshoptEncoder, MeshoptDecoder, MeshoptSimplifier } from 'meshoptimizer';
 import sharp from 'sharp';
 import fs from 'fs';
 
 const [, , IN, OUT, AUTO] = process.argv;
-await MeshoptEncoder.ready; await MeshoptSimplifier.ready;
-const io = new NodeIO().registerExtensions(ALL_EXTENSIONS).registerDependencies({ 'meshopt.encoder': MeshoptEncoder, 'meshopt.decoder': MeshoptEncoder });
+await MeshoptEncoder.ready; await MeshoptDecoder.ready; await MeshoptSimplifier.ready;
+const io = new NodeIO().registerExtensions(ALL_EXTENSIONS).registerDependencies({ 'meshopt.encoder': MeshoptEncoder, 'meshopt.decoder': MeshoptDecoder });
 const doc = await io.read(IN);
 const root = doc.getRoot();
 const unlit = doc.createExtension(KHRMaterialsUnlit);
@@ -36,7 +36,7 @@ if (AUTO && fs.existsSync(AUTO)) {
   }
 }
 await doc.transform(
-  dedup(), flatten(), join(), weld(), prune(),
+  unpartition(), dedup(), flatten(), join(), weld(), prune(),
   textureCompress({ encoder: sharp, targetFormat: 'webp', quality: 86, resize: [2048, 2048] }),
 );
 // le texture non della facciata scendono a 1024 (telefono)

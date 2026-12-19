@@ -178,11 +178,10 @@ for s in (-1, 1):
     quad('unlit_vetrine', [v0, VY1, zb], [v1, VY1, zb], [v1, VY1, VZ], [v0, VY1, VZ], uv=[(0.25, 0.25), (0.5, 0.25), (0.5, 0.5), (0.25, 0.5)], n=[0, -1, 0])
     quad('unlit_vetrine', [v0, VY0, VZ], [v0, VY0, zb], [v0, VY1, zb], [v0, VY1, VZ], uv=[(0, 0), (0.25, 0), (0.25, 0.25), (0, 0.25)], n=[1, 0, 0])
     quad('unlit_vetrine', [v1, VY0, zb], [v1, VY0, VZ], [v1, VY1, VZ], [v1, VY1, zb], uv=[(0, 0), (0.25, 0), (0.25, 0.25), (0, 0.25)], n=[-1, 0, 0])
-    # pedane basse per le due vetture (ottone + nero)
-    for k in (0.27, 0.73):
-        cx = v0 + (v1 - v0) * k; cz = VZ - VP * 0.52
-        cilindro('infissi', cx, cz, VY0, VY0 + 0.08, 1.85, seg=32)
-        cilindro('ottone', cx, cz, VY0 + 0.08, VY0 + 0.1, 1.9, seg=32, top=False)
+    # pedana bassa per la vettura (nero con il filo d'ottone)
+    cx = (v0 + v1) / 2; cz = VZ - VP * 0.5
+    box('infissi', cx - 2.75, cx + 2.75, VY0, VY0 + 0.1, cz - 1.35, cz + 1.35)
+    box('ottone', cx - 2.8, cx + 2.8, VY0, VY0 + 0.04, cz - 1.4, cz + 1.4, facce='xXzZ')
     # siepe bassa davanti (regola della piazza: davanti solo siepi basse)
     box('siepe', lo + 0.4, hi - 0.4, 0, 0.55, 0.35, 1.15, scala=1.0, facce='xXYZ')
     # luci a terra (faretti) davanti ai pilastri e al centro dei muri
@@ -299,6 +298,4 @@ for k, g in G.items():
     scena.add_geometry(mesh, node_name='alfa_' + k, geom_name='alfa_' + k)
 scena.export(OUT + 'facciata_grezza.glb')
 print('triangoli', sum(len(g['f']) for g in G.values()))
-json.dump({'vetrine': {'sinistra': [-(VX0 + VX1) / 2, VY0 + 0.1, VZ - VP * 0.52], 'destra': [(VX0 + VX1) / 2, VY0 + 0.1, VZ - VP * 0.52]},
-           'posti_auto_x': [[-VX1 + (VX1 - VX0) * 0.27, -VX1 + (VX1 - VX0) * 0.73], [VX0 + (VX1 - VX0) * 0.27, VX0 + (VX1 - VX0) * 0.73]],
-           'y_pedana': VY0 + 0.1, 'z_pedana': VZ - VP * 0.52}, open(OUT + 'posti.json', 'w'), indent=1)
+json.dump({'auto': [[-(VX0 + VX1) / 2, VY0 + 0.1, VZ - VP * 0.5], [(VX0 + VX1) / 2, VY0 + 0.1, VZ - VP * 0.5]]}, open(OUT + 'posti.json', 'w'))
