@@ -1,0 +1,9 @@
+[
+ {"nome": "01_ingresso", "js": ["museo.apriSubito(0)"], "attendi": "window.saleTuttePronte === true", "passi": 3},
+ {"nome": "02_centrale", "js": ["museo.guarda(6.5, 13, 40, 1.4, 13)"], "passi": 2},
+ {"nome": "03_nord", "js": ["museo.guarda(24, 17.5, 24, 3.2, 0)"], "passi": 2},
+ {"nome": "04_sud", "js": ["museo.guarda(28, 8.5, 28, 3.2, 26)"], "passi": 2},
+ {"nome": "05_est", "js": ["museo.guarda(34, 13, 52, 3.0, 13)"], "passi": 2},
+ {"nome": "06_ovest", "js": ["museo.guarda(14, 13, 0, 3.0, 13)"], "passi": 2},
+ {"nome": "07_isola", "js": ["museo.guarda(25.5, 9, 20, 0.6, 13)"], "passi": 2}
+]

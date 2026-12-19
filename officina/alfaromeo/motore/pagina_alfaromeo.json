@@ -1,0 +1,13 @@
+{
+ "titolo": "Museo Alfa Romeo",
+ "accento": "#9e1b20",
+ "titolo_carica": "MUSEO ALFA ROMEO · 1950 – 2023",
+ "righe": ["#9e1b20", "#f1e6cf", "#b8924a", "#1b1b1b"],
+ "qualita": {
+  "opzioni": {"guadagno_arredo": 1.0, "forza_riflesso": 0.45, "file_foto": "alfaromeo"},
+  "pbr": {
+   "pav": {"diff": "/home/claude/lavoro/ph/tex/marble_01/diff.jpg", "nor": "/home/claude/lavoro/ph/tex/marble_01/nor.jpg", "rough": "/home/claude/lavoro/ph/tex/marble_01/rough.jpg", "rip": 0.35, "tinta": "#f2e7d2", "rilievo": 0.25, "ruvido": 0.55, "px": 2048},
+   "muro": {"diff": "/home/claude/musei/officina/ph/pronte/pbr_muro.webp", "rip": 0.4, "px": 1024}
+  }
+ }
+}
