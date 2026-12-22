@@ -1,0 +1,155 @@
+{
+"luoghi": [
+{
+"n": "Museo Ferrari",
+"id": "ferrari",
+"x": -51.8,
+"z": 112.1
+},
+{
+"n": "Museo Mercedes",
+"id": "mercedes",
+"x": -100.7,
+"z": 79.7
+},
+{
+"n": "Museo McLaren",
+"id": "mclaren",
+"x": -131,
+"z": 37.7
+},
+{
+"n": "Museo Williams",
+"id": "williams",
+"x": -134.8,
+"z": -10.1
+},
+{
+"n": "Museo Lotus",
+"id": "lotus",
+"x": -121.4,
+"z": -51.8
+},
+{
+"n": "Museo Red Bull",
+"id": "redbull",
+"x": -89.6,
+"z": -86.7
+},
+{
+"n": "Museo Renault",
+"id": "renault",
+"x": -48.4,
+"z": -106.3
+},
+{
+"n": "Museo Brabham",
+"id": "brabham",
+"x": -8.4,
+"z": -112
+},
+{
+"n": "Museo Tyrrell",
+"id": "tyrrell",
+"x": 26.7,
+"z": -110
+},
+{
+"n": "Galleria Brawn GP",
+"id": "brawn",
+"x": 54.7,
+"z": -99.9
+},
+{
+"n": "Museo Benetton",
+"id": "benetton",
+"x": 88,
+"z": -85.3
+},
+{
+"n": "Sala d'onore dei pionieri",
+"id": "pionieri",
+"x": 116.8,
+"z": -53.7
+},
+{
+"n": "Museo Alfa Romeo",
+"id": "alfaromeo",
+"x": 131.6,
+"z": -13.6
+},
+{
+"n": "Museo dei caschi",
+"id": "caschi",
+"x": 128.1,
+"z": 22.9
+},
+{
+"n": "La ruota panoramica",
+"id": "ruota",
+"x": 101,
+"z": 57.4
+},
+{
+"n": "Il muro delle squadre",
+"id": "muro",
+"x": 66.7,
+"z": 85.2
+},
+{
+"n": "Museo dei vincitori senza titolo",
+"id": "vincitori",
+"x": 37.5,
+"z": 109.6
+},
+{
+"n": "Cinema",
+"id": "cinema",
+"x": -45.6,
+"z": 40.4
+},
+{
+"n": "Biblioteca della F1",
+"id": "biblioteca",
+"x": 45.9,
+"z": -40.6
+},
+{
+"n": "Sala giochi",
+"id": "giochi",
+"x": 58.6,
+"z": 27.5
+},
+{
+"n": "Negozio dei poster",
+"id": "poster",
+"x": 31.1,
+"z": 51.6
+},
+{
+"n": "Museo delle gomme",
+"id": "gomme",
+"x": -31.1,
+"z": -51.6
+},
+{
+"n": "Edicola",
+"id": "edicola",
+"x": -12.5,
+"z": 9.5
+},
+{
+"n": "Info point",
+"id": "infopoint",
+"x": 13.1,
+"z": 10.0
+},
+{
+"n": "Fontana",
+"id": "fontana",
+"x": 0,
+"z": 0
+}
+],
+"nota": "posizioni dalla piazza-v20 (metri, x verso est, z verso sud)"
+}
