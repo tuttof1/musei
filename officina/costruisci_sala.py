@@ -103,7 +103,7 @@ def srgb(c):
 DATI = {'versione': CONF['versione'], 'sale': 'cbd1226a5660d77224790cfa7681e40a', 'luce': luce, 'colori': {k: srgb(v) for k, v in CONF['colori'].items()},
         'trame': {k: {'trama': t, 'rep': r} for k, (t, r) in CONF['mat_trame'].items()}, 'metalli': CONF['metalli'], 'emissivi': CONF['emissivi'],
         'posti': posti, 'lim': CONF['lim'], 'ostacoli': CONF['ostacoli'](posti), 'panorami': PANO, 'mb_sala': MB_SALA, 'ingresso': CONF['ingresso'],
-        'testi': CONF['testi'], 'stile': CONF['stile'], 'cubo_y': CONF.get('cubo_y', 2.0), 'piazza': CONF['piazza']}
+        'testi': CONF['testi'], 'stile': CONF['stile'], 'cubo_y': CONF.get('cubo_y', 2.0), 'piazza': CONF['piazza'], 'emi': CONF.get('emi')}
 testa = open(os.environ.get('TESTA', '/home/claude/musei/caschi-v2/index.html'), encoding='utf8').read().split('\n')[:125]
 testa = '\n'.join(testa).replace('<title>Museo dei caschi · Tutto F1</title>', '<title>' + CONF['testi']['titolo'] + ' · Tutto F1</title>').replace('<meta name="theme-color" content="#f8f6ee">', '<meta name="theme-color" content="#1c1e22">')
 corpo = open(os.path.join(QUI, 'corpo_sala.html'), encoding='utf8').read().replace('/*@DATI@*/', json.dumps(DATI, ensure_ascii=False, separators=(',', ':')))

@@ -121,7 +121,15 @@ async function chiediChiave() {
 }
 
 // ------------------------------------------------------------------ giorno o sera: segue l'ora vera, il tasto cambia a mano
-let MOMENTO = (() => { const p = parametri.get('luce'); if (p === 'giorno' || p === 'sera') return p; const h = new Date().getHours() + new Date().getMinutes() / 60; return (h >= 7 && h < 17.5) ? 'giorno' : 'sera'; })();
+// alba e tramonto veri a Roma per la data di oggi (calcolo solare semplice, ore locali del telefono)
+function soleRoma(d) {
+  const r = Math.PI / 180, lat = 41.9, lon = 12.5, n = Math.floor((d - new Date(d.getFullYear(), 0, 0)) / 864e5);
+  const decl = 23.44 * Math.sin(r * 360 / 365 * (n - 81)), B = r * 360 / 365 * (n - 81), eot = 9.87 * Math.sin(2 * B) - 7.53 * Math.cos(B) - 1.5 * Math.sin(B);
+  const ha = Math.acos((Math.sin(-0.833 * r) - Math.sin(lat * r) * Math.sin(decl * r)) / (Math.cos(lat * r) * Math.cos(decl * r))) / r;
+  const mezzodi = 12 - lon / 15 - eot / 60 - d.getTimezoneOffset() / 60;
+  return [mezzodi - ha / 15, mezzodi + ha / 15];
+}
+let MOMENTO = (() => { const p = parametri.get('luce'); if (p === 'giorno' || p === 'sera') return p; const d = new Date(), h = d.getHours() + d.getMinutes() / 60, [alba, tram] = soleRoma(d); return (h >= alba && h < tram) ? 'giorno' : 'sera'; })();
 const LM = { giorno: null, sera: null };
 const MAT_LUCE = [];          // [materiale, gruppo, fattore]
 const EMISSIVI = [];          // [materiale, colore di giorno, colore di sera]
@@ -141,7 +149,7 @@ function applicaLuce() {
   LAMPADINE.visible = sera;
   scene.background = new THREE.Color(sera ? 0x0d1626 : 0xd6e4f2);
   for (const [m, giorno, notte] of FUORI.mat) m.color.setHex(sera ? notte : giorno);
-  emi.color.setHex(sera ? 0xffd7a8 : 0xfff6ea); emi.groundColor.setHex(sera ? 0x3a2a1c : 0x6b5a48); emi.intensity = sera ? 0.9 : 1.2;
+  emi.color.setHex(sera ? 0xffd7a8 : 0xfff6ea); emi.groundColor.setHex(sera ? 0x3a2a1c : 0x6b5a48); emi.intensity = DATI.emi ? DATI.emi[sera ? 1 : 0] : (sera ? 0.8 : 1.0);
   for (const [m, giorno, sera_] of EMISSIVI) m.color.copy(sera ? sera_ : giorno);
   $('btnLuce').innerHTML = sera
     ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg>'
@@ -513,7 +521,7 @@ async function preparaEffetti() {
     const ao = new n8.N8AOPostPass(scene, camera, w, h);
     Object.assign(ao.configuration, { aoRadius: 0.9, distanceFalloff: 0.6, intensity: 1.8, aoSamples: 16, denoiseSamples: 8, denoiseRadius: 10, halfRes: true, gammaCorrection: false, color: new THREE.Color(0x120a04) });
     comp.addPass(ao);
-    const bloom = new pp.BloomEffect({ intensity: 0.7, luminanceThreshold: 0.9, luminanceSmoothing: 0.15, mipmapBlur: true, radius: 0.7 });
+    const bloom = new pp.BloomEffect({ intensity: 0.22, luminanceThreshold: 1.15, luminanceSmoothing: 0.1, mipmapBlur: true, radius: 0.55 });   // v2: alone leggero, solo sulle luci vere
     const toni = new pp.ToneMappingEffect({ mode: pp.ToneMappingMode.NEUTRAL });
     comp.addPass(new pp.EffectPass(camera, bloom, toni));
     renderer.toneMapping = THREE.NoToneMapping; comp.setSize(w, h, false);

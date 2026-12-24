@@ -2,7 +2,7 @@ function aCapo(x, t, w) { const p = String(t).split(' '), r = []; let l = ''; fo
 function disegnaPannello(d) { return (x, W, H) => {
   const S = DATI.stile;
   x.fillStyle = d.fondo || S.fondo; x.fillRect(0, 0, W, H);
-  const larga = W / H > 3.2, piccola = Math.max(W, H) < 700;
+  const larga = W / H > 3.2, piccola = Math.max(W, H) < 700 || d.grande;
   if (larga) {                                      // fasce dei titoli
     x.fillStyle = S.accento; x.fillRect(0, H * 0.9, W, H * 0.1);
     x.fillStyle = S.titolo; x.textBaseline = 'middle'; x.textAlign = 'left';
@@ -41,6 +41,6 @@ function disegnaPannello(d) { return (x, W, H) => {
       y += fs * 0.45; if (y > H - fs * 1.6) break;
     }
   }
-  if (d.html) { x.fillStyle = S.testo2; x.font = `600 ${H * (piccola ? 0.055 : 0.03)}px "Barlow Condensed"`; x.textBaseline = 'bottom'; x.textAlign = 'right'; x.fillText('TOCCA PER LEGGERE', W - M_, H * 0.975); }
+  if (d.link || d.html) { x.fillStyle = S.testo2; x.font = `600 ${H * (piccola ? 0.055 : 0.03)}px "Barlow Condensed"`; x.textBaseline = 'bottom'; x.textAlign = 'right'; x.fillText(d.link ? 'TOCCA PER APRIRE' : 'TOCCA PER LEGGERE', W - M_, H * 0.975); }
 }; }
 const DIS = new Proxy({}, { get: (_, id) => CONT && CONT.pannelli[id] ? disegnaPannello(CONT.pannelli[id]) : undefined });
